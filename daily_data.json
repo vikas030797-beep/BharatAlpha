@@ -1,125 +1,183 @@
 {
-  "updated_at_ist": "30 Nov 2026, 02:03 PM IST",
+  "updated_at_ist": "30 Nov 2026, 03:27 PM IST",
   "market_total_listed": 5861,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1091.0,
+      "cmp": 1095.9,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": 1.01
+      "chg": 1.47
     },
     "BEL": {
-      "cmp": 419.5,
+      "cmp": 418.0,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2095.6,
+      "cmp": 2090.0,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 1.34
+      "chg": 1.07
     },
     "GOLDBEES": {
-      "cmp": 102.59,
+      "cmp": 102.28,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5255.0,
+      "cmp": 5273.0,
       "high52": 5306.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1435.6,
+      "cmp": 1444.2,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 0.81
+      "chg": 1.41
     },
     "HDFCBANK": {
-      "cmp": 870.35,
+      "cmp": 870.05,
       "high52": 1000.94,
       "low52": 669.2,
-      "chg": 1.53
+      "chg": 1.49
     },
     "HINDUNILVR": {
-      "cmp": 2175.1,
+      "cmp": 2166.7,
       "high52": 2439.81,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1629.9,
+      "cmp": 1637.0,
       "high52": 1652.0,
       "low52": 1177.67,
-      "chg": 2.3
+      "chg": 2.74
     },
     "INFY": {
-      "cmp": 1179.7,
+      "cmp": 1189.6,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 2.47
+      "chg": 3.33
     },
     "ITC": {
-      "cmp": 310.0,
+      "cmp": 310.7,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4166.6,
+      "cmp": 4172.1,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 1.41
+      "chg": 1.55
     },
     "M&M": {
-      "cmp": 3500.1,
+      "cmp": 3490.0,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13676.0,
+      "cmp": 13760.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 324.55,
+      "cmp": 326.25,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1386.8,
+      "cmp": 1386.1,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.33
+      "chg": 0.25
     },
     "RVNL": {
-      "cmp": 190.24,
+      "cmp": 190.4,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1142.25,
+      "cmp": 1145.0,
       "high52": 1212.84,
       "low52": 927.73,
-      "chg": 1.63
+      "chg": 1.88
     },
     "SUNPHARMA": {
-      "cmp": 1927.1,
+      "cmp": 1923.1,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2587.8,
+      "cmp": 2604.8,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 0.59
+      "chg": 1.26
     },
     "TITAN": {
-      "cmp": 4730.9,
+      "cmp": 4755.0,
       "high52": 5186.7,
       "low52": 3738.73
     }
   },
   "news": [
+    {
+      "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+      "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 550 crore, while Tata Steel\u2019s rose 55% to",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
+      "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technolog",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Healthcare",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "European shares gain on tech boost, Spain election optimism",
+      "summary": "European shares experienced gains following a significant weekly rise that was last observed in mid-May. The STOXX 600 index increased by 0.6%, boosted by technology and banking stocks. Spain's financial market outperformed others after the",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+      "summary": "US stock exchanges Nasdaq and NYSE Arca are preparing to introduce 23-hour trading, five days a week, from December 6, 2026. The extended hours could allow Indian investors to trade US stocks during daytime hours. Here is how the new schedu",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+      "summary": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
     {
       "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
       "summary": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
@@ -133,60 +191,38 @@
       ]
     },
     {
-      "title": "India\u2019s richest state said to file $1 billion utility IPO soon",
-      "summary": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be entirely an offer for sale, with its state",
-      "source": "Economic Times Markets",
+      "title": "Small-cap IT stock under 100 jumps 17% after receipt of multi-million-dollar deal from Fortune 500 company; do you own?",
+      "summary": "Small-cap stock under  \u20b9100 today announced that it has secured a multi-year, multi-million-dollar contract to modernise enterprise service delivery for a Fortune 500 global healthcare company",
+      "source": "Livemint Markets",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Power"
-      ]
-    },
-    {
-      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
-      "summary": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-100-jumps-17-after-receipt-of-multi-million-dollar-deal-from-fortune-500-company-do-you-own-11796028179142.html",
       "sentiment": "Bullish",
       "sectors": [
+        "Healthcare",
         "Information Technology"
       ]
     },
     {
-      "title": "Smallcap mutual funds score big with old-economy stock bets",
-      "summary": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
-      "source": "Economic Times Markets",
+      "title": "Gold and silver ETFs decline amid precious metals selloff: Key things and levels investors should watch",
+      "summary": "Gold and silver ETFs fell amid a sharp precious-metals correction, though MCX silver futures edged higher. Analysts see potential for gradual accumulation but advise against lump-sum buying, leverage and attempts to time the market. Gold is",
+      "source": "Livemint Markets",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Trident among 7 stocks showing RSI trending up",
-      "summary": "Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge\u2019s RSI Trending Up scan, with their Relative Strength Index (RSI) crossing above 50 from below, indicating strengthening price momentum.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Gold slips marginally, silver gain 0.5% on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms",
+      "url": "https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html",
       "sentiment": "Bullish",
       "sectors": [
         "Automobiles",
         "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Bull trend on Dalal Street! Sensex rises 1200 points, Nifty near 26K \u2014 why is market rising today? 3 reasons to explain",
+      "summary": "Stock market today: The Sensex had surged more than 1,300 points to 84,651, while the Nifty 50 climbed over 350 points to trade above the 25,950 mark.",
+      "source": "Livemint Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -226,37 +262,26 @@
       ]
     },
     {
-      "title": "Multibagger stock to buy: Up 130% in 6 months! Chemical stock hits 52-week high logging 6% intraday gain; do you own?",
-      "summary": "Multibagger chemical stock today opened with an upside gap at  \u20b9112 and touched an intraday high of  \u20b9117.66 per share, logging an intraday gain of over 6%",
-      "source": "Livemint Markets",
+      "title": "Marriott sees long-term India opportunity but refuses to chase scale",
+      "summary": "The hotel chain has 242 properties open and over 200 in the pipeline; rising room rates and domestic travel are driving demand, but supply is also catching up",
+      "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-130-in-6-months-chemical-stock-hits-52-week-high-logging-6-intraday-gain-do-you-own-11796023027810.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/marriott-sees-long-term-india-opportunity-but-refuses-to-chase-scale-11796021818069.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "New launches rekindle realty stocks even as interest rates climb",
-      "summary": "New launches, coupled with traction in existing projects, would give the required impetus to the sector's pre-sales trajectory.",
-      "source": "Livemint Markets",
+      "title": "Mercedes-Benz reactivates exit scheme, offers employees severance packages of up to  \u20b94.3 crore: Report",
+      "summary": "Mercedes-Benz is offering more than 30,000 employees in Germany voluntary exit packages of up to \u20ac422,000 (around  \u20b94.3 crore) as it steps up workforce restructuring amid cost pressures and weaker earnings.",
+      "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/nifty-realty-index-real-estate-stocks-godrej-prestige-dlf-11796021553634.html",
+      "url": "https://www.livemint.com/companies/news/mercedesbenz-reactivates-exit-scheme-offers-employees-severance-packages-of-up-to-rs-4-3-crore-11796028788996.html",
       "sentiment": "Watch",
       "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views",
-      "summary": "Tech Mahindra share price opened at  \u20b9914 apiece on NSE today, as compared to previous close of  \u20b91,813.90 on Friday last week. The IT stock touched an intraday high of  \u20b9920.75 on 30 November.",
-      "source": "Livemint Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/did-tech-mahindra-shares-crash-50-today-heres-whats-behind-the-fall-buy-sell-or-hold-experts-views-11796020873486.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
@@ -305,28 +330,6 @@
       ]
     },
     {
-      "title": "Madras HC clears way for Lakshmi Venu\u2019s suit over TVS family assets",
-      "summary": "Madras HC asks the parties to complete the necessary legal formalities before scheduling a hearing.",
-      "source": "Livemint Companies",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/madras-hc-clears-way-for-lakshmi-venu-suit-over-family-assets-tvs-family-dispute-11796017293410.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal",
-      "summary": "Coal India is vying for Actis-owned BluPine Energy alongside Blackstone, Brookfield and others, as the state-run miner accelerates its renewable energy expansion through acquisitions.",
-      "source": "Livemint Companies",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Power"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -354,33 +357,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,944.75",
-      "chg": 1.32
+      "val": "25,971.55",
+      "chg": 1.42
     },
     {
       "name": "SENSEX",
-      "val": "84,618.25",
-      "chg": 1.53
+      "val": "84,701.57",
+      "chg": 1.63
     },
     {
       "name": "BANK NIFTY",
-      "val": "63,999.75",
-      "chg": 1.52
+      "val": "64,091.60",
+      "chg": 1.67
     },
     {
       "name": "INDIA VIX",
-      "val": "16.22",
-      "chg": -2.02
+      "val": "16.15",
+      "chg": -2.4
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.59",
-      "chg": -1.15
+      "val": "\u20b9102.28",
+      "chg": -1.45
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.47",
-      "chg": 0.02
+      "val": "\u20b992.33",
+      "chg": -0.13
     }
   ],
   "history": {
@@ -427,8 +430,8 @@
         928.95,
         1115.0
       ],
-      "dma50": 1010.2,
-      "dma200": 982.72
+      "dma50": 1010.3,
+      "dma200": 982.74
     },
     "BEL": {
       "dates": [
@@ -473,7 +476,7 @@
         362.0,
         404.8
       ],
-      "dma50": 387.38,
+      "dma50": 387.35,
       "dma200": 412.7
     },
     "BHARTIARTL": {
@@ -519,8 +522,8 @@
         1892.1,
         2096.0
       ],
-      "dma50": 1941.9,
-      "dma200": 1885.29
+      "dma50": 1941.79,
+      "dma200": 1885.26
     },
     "GOLDBEES": {
       "dates": [
@@ -565,7 +568,7 @@
         115.9,
         112.71
       ],
-      "dma50": 116.5,
+      "dma50": 116.49,
       "dma200": 122.44
     },
     "HAL": {
@@ -611,8 +614,8 @@
         4725.0,
         4843.4
       ],
-      "dma50": 4834.62,
-      "dma200": 4489.04
+      "dma50": 4834.98,
+      "dma200": 4489.13
     },
     "HCLTECH": {
       "dates": [
@@ -657,8 +660,8 @@
         1422.2,
         1380.8
       ],
-      "dma50": 1332.98,
-      "dma200": 1274.86
+      "dma50": 1333.16,
+      "dma200": 1274.9
     },
     "HDFCBANK": {
       "dates": [
@@ -749,8 +752,8 @@
         1797.65,
         1974.0
       ],
-      "dma50": 1921.16,
-      "dma200": 2080.65
+      "dma50": 1920.99,
+      "dma200": 2080.61
     },
     "ICICIBANK": {
       "dates": [
@@ -795,8 +798,8 @@
         1394.2,
         1590.0
       ],
-      "dma50": 1435.3,
-      "dma200": 1365.18
+      "dma50": 1435.44,
+      "dma200": 1365.21
     },
     "INFY": {
       "dates": [
@@ -841,8 +844,8 @@
         1127.96,
         1151.2
       ],
-      "dma50": 1082.76,
-      "dma200": 1133.45
+      "dma50": 1082.96,
+      "dma200": 1133.5
     },
     "ITC": {
       "dates": [
@@ -887,7 +890,7 @@
         257.9,
         284.05
       ],
-      "dma50": 273.88,
+      "dma50": 273.89,
       "dma200": 285.5
     },
     "LT": {
@@ -933,8 +936,8 @@
         3647.0,
         4159.2
       ],
-      "dma50": 3887.27,
-      "dma200": 3939.52
+      "dma50": 3887.38,
+      "dma200": 3939.54
     },
     "M&M": {
       "dates": [
@@ -979,8 +982,8 @@
         2861.2,
         3399.0
       ],
-      "dma50": 3069.54,
-      "dma200": 3164.3
+      "dma50": 3069.34,
+      "dma200": 3164.25
     },
     "MARUTI": {
       "dates": [
@@ -1025,8 +1028,8 @@
         11230.0,
         13024.0
       ],
-      "dma50": 12171.4,
-      "dma200": 13151.4
+      "dma50": 12173.08,
+      "dma200": 13151.82
     },
     "NTPC": {
       "dates": [
@@ -1071,8 +1074,8 @@
         295.18,
         323.0
       ],
-      "dma50": 315.9,
-      "dma200": 347.44
+      "dma50": 315.93,
+      "dma200": 347.45
     },
     "RELIANCE": {
       "dates": [
@@ -1117,7 +1120,7 @@
         1190.0,
         1339.7
       ],
-      "dma50": 1255.92,
+      "dma50": 1255.91,
       "dma200": 1319.33
     },
     "RVNL": {
@@ -1163,7 +1166,7 @@
         181.31,
         205.4
       ],
-      "dma50": 194.87,
+      "dma50": 194.88,
       "dma200": 241.41
     },
     "SBIN": {
@@ -1209,8 +1212,8 @@
         958.6,
         1086.5
       ],
-      "dma50": 1010.44,
-      "dma200": 1036.93
+      "dma50": 1010.49,
+      "dma200": 1036.95
     },
     "SUNPHARMA": {
       "dates": [
@@ -1255,8 +1258,8 @@
         1748.0,
         1885.0
       ],
-      "dma50": 1821.98,
-      "dma200": 1825.58
+      "dma50": 1821.9,
+      "dma200": 1825.56
     },
     "TCS": {
       "dates": [
@@ -1301,8 +1304,8 @@
         2530.0,
         2442.4
       ],
-      "dma50": 2328.98,
-      "dma200": 2335.98
+      "dma50": 2329.32,
+      "dma200": 2336.06
     },
     "TITAN": {
       "dates": [
@@ -1347,8 +1350,8 @@
         4299.7,
         4921.9
       ],
-      "dma50": 4639.29,
-      "dma200": 4501.48
+      "dma50": 4639.77,
+      "dma200": 4501.6
     }
   },
   "corp_actions": {
@@ -1379,57 +1382,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 1.52,
-      "note": "Close 63,999.75 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.67,
+      "note": "Close 64,091.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 0.9,
-      "note": "Close 33,053.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.68,
+      "note": "Close 33,309.85 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 0.62,
-      "note": "Close 28,374.20 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.83,
+      "note": "Close 28,433.65 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 1.13,
-      "note": "Close 29,301.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.98,
+      "note": "Close 29,256.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 1.32,
-      "note": "Close 49,859.75 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.11,
+      "note": "Close 49,758.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": 0.87,
-      "note": "Close 37,256.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.79,
+      "note": "Close 37,226.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": 0.74,
-      "note": "Close 9,603.20 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.73,
+      "note": "Close 9,602.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.76,
-      "note": "Close 12,364.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.72,
+      "note": "Close 12,360.10 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 81,
+    "score": 83,
     "label": "Extreme Greed",
-    "nifty_chg": 1.32,
-    "bank_chg": 1.52,
-    "vix": 16.22
+    "nifty_chg": 1.42,
+    "bank_chg": 1.67,
+    "vix": 16.15
   }
 }
