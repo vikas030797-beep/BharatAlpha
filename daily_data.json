@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "30 Nov 2026, 04:49 PM IST",
-  "market_total_listed": 5981,
+  "updated_at_ist": "30 Nov 2026, 08:48 PM IST",
+  "market_total_listed": 5996,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,29 @@
   },
   "news": [
     {
+      "title": "US stocks edge higher as AI recovery continues after choppy run: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
+      "summary": "Six BSE 100 stocks, including Bajaj Holdings, Divi's Laboratories and ICICI Bank, hit fresh 52-week highs as the Sensex rallied 1,682 points, with monthly gains reaching 24%.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-holdings-and-investments-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-24-in-a-month/slideshow/136296341.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
       "summary": "In November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments. Over $16 billion entered Indian equities as investors rotated from AI-driven markets amidst declining oil prices. The Reserve Ban",
       "source": "Economic Times Markets",
@@ -168,26 +191,49 @@
       ]
     },
     {
-      "title": "European shares gain on tech boost, Spain election optimism",
-      "summary": "European shares experienced gains following a significant weekly rise that was last observed in mid-May. The STOXX 600 index increased by 0.6%, boosted by technology and banking stocks. Spain's financial market outperformed others after the",
-      "source": "Economic Times Markets",
+      "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
+      "summary": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December.",
+      "source": "Livemint Markets",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
+        "Power"
+      ]
+    },
+    {
+      "title": "5 bold predictions on AI, gold prices, Anthropic, Nvidia and real estate - Interesting forecast by ex-OpenAI Researcher",
+      "summary": "In a 167-page investor letter dated November 28, Aschenbrenner shared his outlook on the rapid advancement of AI, including the possibility of Artificial General Intelligence (AGI) emerging as early as 2027-2028.",
+      "source": "Livemint Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/5-bold-predictions-on-ai-gold-prices-anthropic-nvidia-and-real-estate-interesting-forecast-by-ex-openai-researcher-11796041340275.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Street roars back in November, but will the rally survive December?",
+      "summary": "Foreign buyers poured  \u20b91.6 trillion into reasonably valued Indian equities as global AI trades cooled, though crude oil and US tariff threats could still test the momentum. Will the rally survive December?",
+      "source": "Livemint Markets",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://www.livemint.com/market/indian-markets-roar-back-in-november-investors-fpi-gdp-ai-11796038311551.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
-      "summary": "US stock exchanges Nasdaq and NYSE Arca are preparing to introduce 23-hour trading, five days a week, from December 6, 2026. The extended hours could allow Indian investors to trade US stocks during daytime hours. Here is how the new schedu",
-      "source": "Economic Times Markets",
+      "title": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
+      "summary": "Bosch stock split, bonus issue 2026: Bosch share price opened at  \u20b949,955 apiece on NSE today, as compared to previous close of  \u20b949,170 on Friday last week.",
+      "source": "Livemint Markets",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
@@ -214,117 +260,70 @@
       ]
     },
     {
-      "title": "Small-cap IT stock under 100 jumps 17% after receipt of multi-million-dollar deal from Fortune 500 company; do you own?",
-      "summary": "Small-cap stock under  \u20b9100 today announced that it has secured a multi-year, multi-million-dollar contract to modernise enterprise service delivery for a Fortune 500 global healthcare company",
-      "source": "Livemint Markets",
+      "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
+      "summary": "Five of six Tata Sons directors backed a plan to list the company and rejected Tata Trusts\u2019 alternative restructuring proposal. The Trusts, which hold about 66% of the company, may be able to block the listing at an extraordinary general me",
+      "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-100-jumps-17-after-receipt-of-multi-million-dollar-deal-from-fortune-500-company-do-you-own-11796028179142.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Healthcare",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Adani Airport can't pick winners and losers in Mumbai skies, says IATA in letter to Civil Aviation Min",
+      "summary": "The global airline body has challenged Adani Airport\u2019s decision to deny historical slots to 12 international carriers, questioning the neutrality and credibility of the allocation process, urging the civil aviation ministry to intervene.",
+      "source": "Livemint Companies",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://www.livemint.com/companies/news/adani-airport-cant-pick-winners-and-losers-in-mumbai-skies-says-iata-in-letter-to-union-civil-aviation-ministry-11796034148159.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
         "Information Technology"
       ]
     },
     {
-      "title": "Gold and silver ETFs decline amid precious metals selloff: Key things and levels investors should watch",
-      "summary": "Gold and silver ETFs fell amid a sharp precious-metals correction, though MCX silver futures edged higher. Analysts see potential for gradual accumulation but advise against lump-sum buying, leverage and attempts to time the market. Gold is",
-      "source": "Livemint Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Bull trend on Dalal Street! Sensex rises 1,682 points, Nifty at 26K \u2014 why is market rising today? 3 reasons to explain",
-      "summary": "Stock market today: The Sensex had surged 1682 points to 84,651, while the Nifty 50 climbed over 350 points to trade above the 25,950 mark.",
-      "source": "Livemint Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Zydus Lifesciences\u2019 US ambition faces a clearance test for saroglitazar",
-      "summary": "A prolonged remediation cycle would defer revenue, prompting investors to assign a lower value to Zydus\u2019s specialty drug pipeline.",
-      "source": "Livemint Markets",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/zydus-lifesciences-saroglitazar-usfda-approval-delay-11796023860701.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Healthcare",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "IPO-bound Encube Ethicals bets on acquisitions, R&amp;D to drive growth",
-      "summary": "The Soframycin maker\u2019s IPO is expected to open for subscription on Thursday and close next Monday. At a price band of  \u20b9625-657 per share, the company seeks a valuation of  \u20b920,033.7 crore.",
+      "title": "British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal",
+      "summary": "British American Tobacco said its subsidiary Tobacco Manufacturers (India) Ltd completed the transaction through an accelerated book-building process involving institutional investors",
       "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/encube-ethicals-bets-on-acquisitions-r-d-to-drive-next-phase-of-growth-11796026906382.html",
+      "url": "https://www.livemint.com/companies/news/british-american-tobacco-sells-remaining-6-3-stake-in-itc-hotels-through-block-deal-11796040787478.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+      "summary": "Noel Tata, the patriarch who leads Tata Trusts, dissented from this board decision. The group of charities owns 66% of Tata Sons and has been steadfastly opposing this.",
+      "source": "Livemint Companies",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://www.livemint.com/companies/news/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit-11796038859763.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Marriott sees long-term India opportunity but refuses to chase scale",
-      "summary": "The hotel chain has 242 properties open and over 200 in the pipeline; rising room rates and domestic travel are driving demand, but supply is also catching up",
-      "source": "Livemint Companies",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/marriott-sees-long-term-india-opportunity-but-refuses-to-chase-scale-11796021818069.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Mercedes-Benz reactivates exit scheme, offers employees severance packages of up to  \u20b94.3 crore: Report",
-      "summary": "Mercedes-Benz is offering more than 30,000 employees in Germany voluntary exit packages of up to \u20ac422,000 (around  \u20b94.3 crore) as it steps up workforce restructuring amid cost pressures and weaker earnings.",
-      "source": "Livemint Companies",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/mercedesbenz-reactivates-exit-scheme-offers-employees-severance-packages-of-up-to-rs-4-3-crore-11796028788996.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
         "Information Technology"
       ]
     },
     {
-      "title": "Mint Explainer: Why Astrotalk\u2019s app-scanning practice has sparked privacy concerns",
-      "summary": "Astrotalk is facing scrutiny after researchers and digital rights advocates alleged its Android app scans users\u2019 phones for hundreds of installed apps and sends the results to its servers. The controversy has raised questions around transpa",
+      "title": "General Atlantic-backed Ujala Cygnus acquires majority stake in Deep Hospital",
+      "summary": "The partnership combines Deep Hospital's clinical legacy and understanding of the region's healthcare needs with Ujala Cygnus' experience in building and running hospitals.",
       "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/astrotalk-app-phone-scanning-user-data-privacy-11796019197221.html",
+      "url": "https://www.livemint.com/companies/general-atlantic-backed-ujala-cygnus-acquires-majority-stake-in-deep-hospital-11796031316009.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Healthcare"
       ]
     },
     {
-      "title": "Tata Sons board meet: Noel Tata withholds approval of minutes over Chandrasekaran\u2019s reappointment record",
-      "summary": "Tata Trusts Chairman Noel Tata has reportedly withheld his approval of the minutes of a September 17 Tata Sons board meeting, seeking changes to the record of N Chandrasekaran\u2019s reappointment for another five-year term.",
+      "title": "OmniActive Health picks bankers for $300 mn IPO",
+      "summary": "Nutraceutical ingredients maker OmniActive Health, backed by TA Associates, is exploring a listing after earlier attempts to raise private capital were hindered by weak market sentiment.",
       "source": "Livemint Companies",
       "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/tata-sons-board-meet-noel-tata-withholds-approval-of-minutes-over-chandrasekaran-s-reappointment-record-11796024706052.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "TVS family succession row: Who is Mallika Srinivasan and why is she challenging Venu's claim of a fair asset division",
-      "summary": "Mallika Srinivasan has challenged husband Venu Srinivasan's claim of a fair asset division, alleging she was kept out of succession decisions that favoured their son Sudarshan over daughter Lakshmi.",
-      "source": "Livemint Companies",
-      "date": "Mon, 30 Nov 2026",
-      "url": "https://www.livemint.com/companies/news/tvs-family-succession-row-who-is-mallika-srinivasan-and-why-is-she-challenging-venus-claim-of-a-fair-asset-division-11796018814665.html",
+      "url": "https://www.livemint.com/companies/omniactive-health-picks-bankers-for-300-mn-ipo-11796034503237.html",
       "sentiment": "Watch",
       "sectors": [
-        "Capital Goods"
+        "Financial Services"
       ]
     },
     {
