@@ -1,120 +1,120 @@
 {
-  "updated_at_ist": "01 Dec 2026, 10:40 AM IST",
+  "updated_at_ist": "01 Dec 2026, 11:41 AM IST",
   "market_total_listed": 5996,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1087.6,
+      "cmp": 1083.2,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -0.92
+      "chg": -1.3
     },
     "BEL": {
-      "cmp": 417.45,
+      "cmp": 415.6,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2112.5,
+      "cmp": 2102.1,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -1.57
+      "chg": -2.06
     },
     "GOLDBEES": {
-      "cmp": 101.64,
+      "cmp": 101.58,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5393.0,
+      "cmp": 5343.0,
       "high52": 5422.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1423.5,
+      "cmp": 1420.9,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -0.77
+      "chg": -1.02
     },
     "HDFCBANK": {
-      "cmp": 863.85,
+      "cmp": 865.75,
       "high52": 1000.94,
       "low52": 669.2,
-      "chg": -1.19
+      "chg": -0.98
     },
     "HINDUNILVR": {
-      "cmp": 2162.9,
+      "cmp": 2158.9,
       "high52": 2439.81,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1647.2,
+      "cmp": 1646.9,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -2.26
+      "chg": -2.27
     },
     "INFY": {
-      "cmp": 1162.1,
+      "cmp": 1160.5,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -1.88
+      "chg": -2.02
     },
     "ITC": {
-      "cmp": 308.7,
+      "cmp": 308.65,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4175.0,
+      "cmp": 4161.0,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.58
+      "chg": -0.9
     },
     "M&M": {
-      "cmp": 3496.8,
+      "cmp": 3386.2,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13870.0,
+      "cmp": 13702.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 325.95,
+      "cmp": 326.05,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1378.2,
+      "cmp": 1369.1,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.38
+      "chg": -1.03
     },
     "RVNL": {
-      "cmp": 193.75,
+      "cmp": 192.15,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1137.4,
+      "cmp": 1141.3,
       "high52": 1212.84,
       "low52": 927.73,
-      "chg": -2.33
+      "chg": -1.98
     },
     "SUNPHARMA": {
-      "cmp": 1919.7,
+      "cmp": 1912.8,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2570.6,
+      "cmp": 2578.3,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -1.12
+      "chg": -0.86
     },
     "TITAN": {
-      "cmp": 4720.4,
+      "cmp": 4666.6,
       "high52": 5186.7,
       "low52": 3738.73
     }
@@ -189,6 +189,30 @@
       ]
     },
     {
+      "title": "Jio Platforms shares jump 27% so far from IPO price band after a month of listing; buy, sell or hold? What experts say",
+      "summary": "Jio Platforms share price today opened lower at  \u20b91,405.20 per share, but soon aught bulls' attention witnessing value buying at the lower levels, and touched an intraday high of  \u20b91,429.70",
+      "source": "Livemint Markets",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-jump-27-so-far-from-ipo-price-band-after-a-month-of-listing-buy-sell-or-hold-what-experts-say-11796100635556.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Telecommunication",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Afcons Infrastructure share price jumps 13%, gains 10% in a month: Can the stock sustain its gains? Key levels to watch",
+      "summary": "Afcons Infrastructure shares rose nearly 13% amid reported Tata Sons plans to submit a listing implementation plan and explore liquidity measures for the Shapoorji Pallonji Group. Investor sentiment was also supported by  \u20b93,469 crore in ne",
+      "source": "Livemint Markets",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/afcons-infrastructure-share-price-jumps-13-gains-10-in-a-month-can-the-stock-sustain-its-gains-key-levels-to-watch-11796100516414.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Construction"
+      ]
+    },
+    {
       "title": "Up 172% in 1 yr, MTAR Technologies shares jump 20% today: SpaceX-Bloom Energy connection is driving multibagger stock",
       "summary": "MTAR Technologies shares rose as much as 20% after reports that SpaceX plans to use Bloom Energy fuel cells at a proposed Texas AI data centre. MTAR supplies key components to Bloom, so potential new orders could benefit the company, which ",
       "source": "Livemint Markets",
@@ -235,30 +259,30 @@
       ]
     },
     {
-      "title": "MCX Gold prices crash 20% in 3 months: What should investors do amid rate fluctuations? Average, hold or book losses?",
-      "summary": "MCX gold has fallen sharply in recent months amid a stronger dollar, elevated bond yields and uncertainty over US interest rates. Analysts advise long-term investors to avoid panic selling and consider gradual purchases, while warning that ",
-      "source": "Livemint Markets",
+      "title": "Stablecoin probe: ED raids 4 Bengaluru premises; Aspora\u2019s alleged  \u20b94,000-cr remittances, Dodo Payments under scanner -",
+      "summary": "The ED searched four premises in Bengaluru over alleged FEMA violations involving Aspora, Dodo Payments and two individuals. The agency estimates that transactions allegedly routed through Aspora could amount to  \u20b94,000 crore and is also pr",
+      "source": "Livemint Companies",
       "date": "Tue, 01 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/mcx-gold-prices-crash-20-in-3-months-what-should-investors-do-amid-rate-fluctuations-average-hold-or-book-losses-11796094177685.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
-      "summary": "Morgan Stanley warned that tougher US chip curbs could dent Southeast Asia\u2019s economic growth through 2028, but said the resulting slowdown could offer buying opportunities in regional stocks.",
-      "source": "Livemint Markets",
-      "date": "Tue, 01 Dec 2026",
-      "url": "https://www.livemint.com/market/morgan-stanley-sees-asean-stock-opportunity-despite-us-chip-curb-11796093837003.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/stablecoin-probe-ed-raids-4-bengaluru-premises-aspora-s-alleged-rs-4-000-cr-remittances-dodo-payments-under-scanner-11796101569264.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Willie Walsh and his workplace affairs: What happened at IAG and IATA?",
+      "title": "Surprise inspection at Swiggy Instamart store in Visakhapatnam, 69 tonnes of rice seized: Report reveals what went wrong",
+      "summary": "During the inspection, officials examined rice stocks, stock registers, online inventory records, price lists and selling prices.",
+      "source": "Livemint Companies",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://www.livemint.com/companies/surprise-inspection-at-swiggy-instamart-store-in-visakhapatnam-69-tonnes-of-rice-seized-report-reveals-what-went-wrong-11796101580250.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "IndiGo CEO Willie Walsh and his workplace affairs: What happened at IAG and IATA?",
       "summary": "Walsh, 65, left the IATA in July 2026 to take the helm at IndiGo. He and the woman are reportedly still understood to be in a relationship. This is not the first time the former pilot and aviation executive has faced scrutiny over an allege",
       "source": "Livemint Companies",
       "date": "Tue, 01 Dec 2026",
@@ -302,28 +326,6 @@
       ]
     },
     {
-      "title": "Tata Sons board meeting: Group to infuse  \u20b911,500 crore capital in Air India amid mounting losses | What we know",
-      "summary": "Tata Sons has approved an  \u20b911,500-crore capital infusion into Air India, its largest since acquiring the airline in 2022. The investment comes as the carrier reports mounting losses and its new management focuses on cost discipline and pro",
-      "source": "Livemint Companies",
-      "date": "Tue, 01 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-group-to-infuse-rs-11-500-crore-capital-in-air-india-amid-mounting-losses-what-we-know-11796096081214.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "IndiGo CEO Willie Walsh faces IATA probe over alleged relationship with subordinate: What are the allegations?",
-      "summary": "IndiGo CEO Willie Walsh faces an independent IATA probe over an alleged relationship with a subordinate during his tenure at the aviation body and concerns about possible preferential treatment and conflicts of interest.",
-      "source": "Livemint Companies",
-      "date": "Tue, 01 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/indigo-ceo-willie-walsh-faces-iata-probe-over-alleged-relationship-with-subordinate-what-are-the-allegations-11796094327318.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -351,33 +353,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,942.55",
-      "chg": -0.8
+      "val": "25,876.40",
+      "chg": -1.05
     },
     {
       "name": "SENSEX",
-      "val": "84,463.48",
-      "chg": -0.66
+      "val": "84,296.33",
+      "chg": -0.85
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,198.35",
-      "chg": -0.91
+      "val": "64,288.90",
+      "chg": -0.77
     },
     {
       "name": "INDIA VIX",
-      "val": "16.09",
-      "chg": -0.45
+      "val": "15.97",
+      "chg": -1.21
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9101.64",
-      "chg": -2.06
+      "val": "\u20b9101.59",
+      "chg": -2.11
     },
     {
       "name": "USD/INR",
-      "val": "\u20b991.77",
-      "chg": -1.31
+      "val": "\u20b991.94",
+      "chg": -1.12
     }
   ],
   "history": {
@@ -424,8 +426,8 @@
         928.95,
         1115.0
       ],
-      "dma50": 1011.96,
-      "dma200": 983.4
+      "dma50": 1011.87,
+      "dma200": 983.37
     },
     "BEL": {
       "dates": [
@@ -470,8 +472,8 @@
         362.0,
         404.8
       ],
-      "dma50": 387.84,
-      "dma200": 412.59
+      "dma50": 387.8,
+      "dma200": 412.58
     },
     "BHARTIARTL": {
       "dates": [
@@ -516,8 +518,8 @@
         1892.1,
         2096.0
       ],
-      "dma50": 1948.46,
-      "dma200": 1886.26
+      "dma50": 1948.26,
+      "dma200": 1886.21
     },
     "GOLDBEES": {
       "dates": [
@@ -608,8 +610,8 @@
         4725.0,
         4843.4
       ],
-      "dma50": 4848.96,
-      "dma200": 4496.13
+      "dma50": 4847.96,
+      "dma200": 4495.88
     },
     "HCLTECH": {
       "dates": [
@@ -654,8 +656,8 @@
         1422.2,
         1380.8
       ],
-      "dma50": 1336.6,
-      "dma200": 1274.22
+      "dma50": 1336.55,
+      "dma200": 1274.21
     },
     "HDFCBANK": {
       "dates": [
@@ -700,8 +702,8 @@
         692.8,
         812.3
       ],
-      "dma50": 749.9,
-      "dma200": 771.23
+      "dma50": 749.94,
+      "dma200": 771.24
     },
     "HINDUNILVR": {
       "dates": [
@@ -746,8 +748,8 @@
         1797.65,
         1974.0
       ],
-      "dma50": 1924.98,
-      "dma200": 2079.78
+      "dma50": 1924.9,
+      "dma200": 2079.76
     },
     "ICICIBANK": {
       "dates": [
@@ -793,7 +795,7 @@
         1590.0
       ],
       "dma50": 1442.17,
-      "dma200": 1366.77
+      "dma200": 1366.76
     },
     "INFY": {
       "dates": [
@@ -838,8 +840,8 @@
         1127.96,
         1151.2
       ],
-      "dma50": 1085.37,
-      "dma200": 1132.01
+      "dma50": 1085.34,
+      "dma200": 1132.0
     },
     "ITC": {
       "dates": [
@@ -930,8 +932,8 @@
         3647.0,
         4159.2
       ],
-      "dma50": 3895.28,
-      "dma200": 3940.44
+      "dma50": 3895.0,
+      "dma200": 3940.37
     },
     "M&M": {
       "dates": [
@@ -976,8 +978,8 @@
         2861.2,
         3399.0
       ],
-      "dma50": 3078.08,
-      "dma200": 3164.11
+      "dma50": 3075.86,
+      "dma200": 3163.55
     },
     "MARUTI": {
       "dates": [
@@ -1022,8 +1024,8 @@
         11230.0,
         13024.0
       ],
-      "dma50": 12175.28,
-      "dma200": 13152.37
+      "dma50": 12171.92,
+      "dma200": 13151.53
     },
     "NTPC": {
       "dates": [
@@ -1114,8 +1116,8 @@
         1190.0,
         1339.7
       ],
-      "dma50": 1258.62,
-      "dma200": 1319.02
+      "dma50": 1258.44,
+      "dma200": 1318.97
     },
     "RVNL": {
       "dates": [
@@ -1160,7 +1162,7 @@
         181.31,
         205.4
       ],
-      "dma50": 194.8,
+      "dma50": 194.77,
       "dma200": 240.8
     },
     "SBIN": {
@@ -1206,8 +1208,8 @@
         958.6,
         1086.5
       ],
-      "dma50": 1013.8,
-      "dma200": 1037.46
+      "dma50": 1013.88,
+      "dma200": 1037.48
     },
     "SUNPHARMA": {
       "dates": [
@@ -1252,8 +1254,8 @@
         1748.0,
         1885.0
       ],
-      "dma50": 1824.16,
-      "dma200": 1826.9
+      "dma50": 1824.02,
+      "dma200": 1826.87
     },
     "TCS": {
       "dates": [
@@ -1298,8 +1300,8 @@
         2530.0,
         2442.4
       ],
-      "dma50": 2337.1,
-      "dma200": 2334.29
+      "dma50": 2337.25,
+      "dma200": 2334.33
     },
     "TITAN": {
       "dates": [
@@ -1344,8 +1346,8 @@
         4299.7,
         4921.9
       ],
-      "dma50": 4639.08,
-      "dma200": 4501.43
+      "dma50": 4638.0,
+      "dma200": 4501.16
     }
   },
   "corp_actions": {
@@ -1376,57 +1378,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -0.91,
-      "note": "Close 64,198.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.77,
+      "note": "Close 64,288.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -1.5,
-      "note": "Close 32,942.50 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.61,
+      "note": "Close 32,905.20 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.19,
-      "note": "Close 28,685.75 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.59,
+      "note": "Close 28,283.20 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.45,
-      "note": "Close 29,578.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.67,
+      "note": "Close 29,513.50 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.13,
-      "note": "Close 49,566.75 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.23,
+      "note": "Close 49,516.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.27,
-      "note": "Close 37,413.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.53,
+      "note": "Close 37,316.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.75,
-      "note": "Close 9,610.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.11,
+      "note": "Close 9,575.05 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.36,
-      "note": "Close 12,407.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.0,
+      "note": "Close 12,327.85 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 28,
+    "score": 26,
     "label": "Extreme Fear",
-    "nifty_chg": -0.8,
-    "bank_chg": -0.91,
-    "vix": 16.09
+    "nifty_chg": -1.05,
+    "bank_chg": -0.77,
+    "vix": 15.97
   }
 }
