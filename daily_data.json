@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "02 Dec 2026, 04:30 PM IST",
-  "market_total_listed": 5849,
+  "updated_at_ist": "02 Dec 2026, 05:47 PM IST",
+  "market_total_listed": 5836,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,28 @@
   },
   "news": [
     {
+      "title": "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month",
+      "summary": "Five BSE 1000 stocks, including Kaynes Technology, KEC International and Navneet Education, hit fresh 52-week lows on Wednesday as the Sensex slumped 852 points amid broad-based market weakness.",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "9 stocks that turned legendary investor and \u2018Oracle of Omaha\u2019 Warren Buffett into a billionaire",
+      "summary": "Warren Buffett built his billionaire fortune by investing in businesses with strong brands, loyal customers and lasting competitive advantages. Here are nine companies that shaped the Oracle of Omaha's legacy.",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/9-stocks-that-turned-legendary-investor-and-oracle-of-omaha-warren-buffett-into-a-billionaire/slideshow/136372209.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
       "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dol",
       "source": "Economic Times Markets",
@@ -166,26 +188,26 @@
       ]
     },
     {
-      "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
-      "summary": "The Indian rupee has dipped near 93 to the dollar due to shifts in portfolio investments by foreign players. With state-run oil refiners back in the market, the demand for dollars surged. After hitting an eight-month peak, the rupee fell ne",
-      "source": "Economic Times Markets",
+      "title": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
+      "summary": "Adani Enterprises shares will remain in focus in Thursday's trading session after US-based foreign institutional investor GQG Partners trimmed its stake in the Gautam Adani led conglomerate.",
+      "source": "Livemint Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
-        "Automobiles"
+        "Financial Services"
       ]
     },
     {
-      "title": "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
-      "summary": "Fifteen Nifty Smallcap 250 companies with market caps above Rs 25,000 crore are trading over 20% below their 52-week highs. Cholamandalam Financial Holdings leads the decline.",
-      "source": "Economic Times Markets",
+      "title": "Raymond vs PTC Industries: Both aerospace stocks show resilience against market crash; which defence stock to buy?",
+      "summary": "PTC Industries offers deeper upstream specialization in aerospace superalloys and titanium with higher trailing profitability, while Raymond offers higher top-line revenue, say experts",
+      "source": "Livemint Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-sun-life-amc-and-apollo-tyres-among-15-smallcap-stocks-down-over-20-from-their-52-week-high/slideshow/136360937.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/raymond-vs-ptc-industries-both-aerospace-stocks-show-resilience-against-market-crash-which-defence-stock-to-buy-11796206354351.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods"
+        "Capital Goods",
+        "Automobiles"
       ]
     },
     {
@@ -236,23 +258,12 @@
       ]
     },
     {
-      "title": "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel \u2014 which is a better share? What experts say?",
-      "summary": "Vodafone Idea vs Jio Platforms vs Bharti Airtel: On the basis of Q2 Results 2026, Vodafone Idea shares are a high risk turnaround, say experts",
-      "source": "Livemint Markets",
+      "title": "Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why",
+      "summary": "Pernod Ricard has moved the Allahabad High Court against India's hefty bank guarantee demands for releasing bulk Scotch shipments, calling the conditions arbitrary and burdensome. The dispute centres on India's refusal to extend India-UK tr",
+      "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/best-telecom-stock-to-buy-vodafone-idea-vs-jio-platforms-vs-bharti-airtel-which-is-a-better-share-what-experts-say-11796200559653.html",
+      "url": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html",
       "sentiment": "Bullish",
-      "sectors": [
-        "Telecommunication"
-      ]
-    },
-    {
-      "title": "RIP Warren Buffett! From Raamdeo Agrawal to Ramesh Damani, Indian market veterans share lessons from investment magnate",
-      "summary": "Indian stock market experts have paid tribute to Warren Buffett, remembering him as a teacher whose investment principles influenced generations. Raamdeo Agrawal, Ramesh Damani and Ravi Dharamshi praised his focus on business quality, patie",
-      "source": "Livemint Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rip-warren-buffett-from-raamdeo-agrawal-to-ramesh-damani-indian-market-veterans-share-lessons-from-investment-magnate-11796201113608.html",
-      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
@@ -307,17 +318,6 @@
       "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
       "url": "https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Amazon layoffs: E-commerce giant cuts jobs across Kindle, books, Amazon Business and HR teams",
-      "summary": "Amazon has laid off employees across books, Kindle, Amazon Business and HR teams in its latest workforce restructuring. The cuts affected fewer than 1,000 workers.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/amazon-layoffs-e-commerce-giant-cuts-jobs-across-kindle-books-amazon-business-and-hr-teams-11796195875186.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
@@ -1055,7 +1055,7 @@
         361.7,
         372.97,
         370.81,
-        385.7,
+        385.71,
         392.32,
         381.88,
         341.12,
