@@ -1,98 +1,98 @@
 {
-  "updated_at_ist": "02 Dec 2026, 10:41 AM IST",
+  "updated_at_ist": "02 Dec 2026, 11:33 AM IST",
   "market_total_listed": 5907,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1083.9,
+      "cmp": 1078.3,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -0.19
+      "chg": -0.71
     },
     "BEL": {
-      "cmp": 414.25,
+      "cmp": 415.15,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2060.6,
+      "cmp": 2059.0,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -1.75
+      "chg": -1.83
     },
     "GOLDBEES": {
-      "cmp": 101.83,
+      "cmp": 101.76,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5425.0,
+      "cmp": 5430.0,
       "high52": 5448.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1407.3,
+      "cmp": 1401.1,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -1.83
+      "chg": -2.29
     },
     "HDFCBANK": {
-      "cmp": 852.15,
+      "cmp": 853.95,
       "high52": 991.6,
       "low52": 669.2,
-      "chg": -1.83
+      "chg": -1.66
     },
     "HINDUNILVR": {
-      "cmp": 2141.3,
+      "cmp": 2137.6,
       "high52": 2436.77,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1638.5,
+      "cmp": 1641.1,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.46
+      "chg": -0.28
     },
     "INFY": {
-      "cmp": 1153.8,
+      "cmp": 1151.0,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -1.93
+      "chg": -2.2
     },
     "ITC": {
-      "cmp": 304.6,
+      "cmp": 303.6,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4118.0,
+      "cmp": 4114.2,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.35
+      "chg": -0.43
     },
     "M&M": {
-      "cmp": 3402.9,
+      "cmp": 3409.2,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13590.0,
+      "cmp": 13581.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 325.2,
+      "cmp": 326.65,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1346.0,
+      "cmp": 1351.6,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -1.68
+      "chg": -1.31
     },
     "RVNL": {
-      "cmp": 188.83,
+      "cmp": 188.19,
       "high52": 398.2,
       "low52": 177.86
     },
@@ -103,15 +103,15 @@
       "chg": -0.73
     },
     "SUNPHARMA": {
-      "cmp": 1896.8,
+      "cmp": 1900.8,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2526.5,
+      "cmp": 2521.7,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -3.75
+      "chg": -3.94
     },
     "TITAN": {
       "cmp": 4608.9,
@@ -120,6 +120,28 @@
     }
   },
   "news": [
+    {
+      "title": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
+      "summary": "Australian BNPL firm Zip plans to separate its US and Australian businesses, with the US unit pursuing a Nasdaq listing. The proposed demerger aims to unlock shareholder value, enable independent growth strategies and attract investors. Zip",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
+      "summary": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett\u2019s annual shareholder meetings drew large crowds who learne",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
     {
       "title": "Marvell stock falls after earnings: 6 key things investors need to know",
       "summary": "Marvell Technology shares fell nearly 4% in extended trading despite reporting record third-quarter fiscal 2027 revenue growth of 52%. Strong data centre demand, declining gross margins, the proposed $115-billion Lumentum acquisition and fo",
@@ -167,25 +189,15 @@
       ]
     },
     {
-      "title": "4 Nifty200 stocks show White Marubozu pattern",
-      "summary": "Four Nifty200 stocks, including Kalyan Jewellers India, JSW Energy, Glenmark Pharmaceuticals and Page Industries, featured in StockEdge's White Marubozu bullish scanner on December 2. The candlestick pattern indicates strong buying momentum",
-      "source": "Economic Times Markets",
+      "title": "This multibagger small-cap stock rallies 12% today on heavy volumes; soars over 300% in 5 years. Do you own?",
+      "summary": "Techno Electric shares surged as much as 12.3% on heavy trading, with more than 62 lakh shares changing hands. Investor interest followed a 52% rise in quarterly net profit, a 31% increase in revenue and an order book of about  \u20b91.01 lakh c",
+      "source": "Livemint Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-nifty200-stocks-show-white-marubozu-pattern/slideshow/136357457.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/this-multibagger-small-cap-stock-rallies-12-today-on-heavy-volumes-soars-over-300-in-5-years-do-you-own-11796189869688.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Gold & Commodities"
+        "Capital Goods",
+        "Automobiles"
       ]
     },
     {
@@ -201,8 +213,8 @@
       ]
     },
     {
-      "title": "Warren Buffett dies: Top 5 rules that ace investor used to check before adding a stock in his portfolio",
-      "summary": "Warren Buffett top 10 investing lessons: One of the most important investing lessons that Oracle of Omaha followed through his life while investing in stocks was not mixing price and value of a share",
+      "title": "Warren Buffett dies: Top 5 rules that ace investor used to apply before adding a stock in his portfolio",
+      "summary": "Warren Buffett top 5 investing lessons: One of the most important investing lessons that Oracle of Omaha followed through his life while investing in stocks was not mixing price and value of a share",
       "source": "Livemint Markets",
       "date": "Wed, 02 Dec 2026",
       "url": "https://www.livemint.com/market/stock-market-news/warren-buffett-dies-top-5-rules-that-ace-investor-used-to-check-before-adding-a-stock-in-his-portfolio-11796181605922.html",
@@ -248,14 +260,47 @@
       ]
     },
     {
-      "title": "FII and DII raise stake by up to 73% in this packaging stock: what's behind the move?",
-      "summary": "FII and DII investors have increased their stake in this packaging stock. Explore the latest shareholding changes and the company's position in the packaging industry.",
-      "source": "Livemint Markets",
+      "title": "CVC, Temasek circle Cronus Pharma in $200-250 mn deal",
+      "summary": "A successful deal would allow the Cronus Pharma promoter to partially monetize their stake while raising capital to fund the company\u2019s growth plans.",
+      "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/fii-and-dii-raise-stake-in-epl-packaging-company-india-11796119896486.html",
+      "url": "https://www.livemint.com/companies/news/cronus-pharma-stake-sale-temasek-cvc-capital-11796179827577.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "Canadian fried chicken chain Mary Brown\u2019s plans fundraise to fuel India expansion",
+      "summary": "The Canadian fried-chicken chain\u2019s India master franchise owner has invested  \u20b920 crore so far and is seeking debt and equity as it targets 30 outlets next year in a market where larger rivals are using value offers to drive traffic.",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/canadian-fried-chicken-chain-mary-browns-plans-fundraise-india-expansion-11796184275085.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Two top execs leave Vedanta\u2019s US company CopperTech after IPO delay",
+      "summary": "CopperTech Metals has lost its CEO and the head of its key Zambian asset in quick succession, months after postponing its $429 million US IPO. The company has yet to name their successors.",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "Warren Buffett's final letter to shareholders: 'Decide what you would like your obituary to say'",
+      "summary": "Millions of investors around the world followed his annual letters and his advice on patient, long-term investing. For more than six decades, Buffett used his annual letters to Berkshire Hathaway shareholders to explain how he invested, eva",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/warren-buffetts-final-letter-to-shareholders-decide-what-you-would-like-your-obituary-to-say-11796187475643.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
       ]
     },
     {
@@ -278,51 +323,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
-      ]
-    },
-    {
-      "title": "Warren Buffett dies at 96: How the billionaire became \u2018Oracle of Omaha\u2019 \u2014 He shunned  luxuries, loved fast food",
-      "summary": "Over seven decades, Warren Buffett earned the nickname \u201cOracle of Omaha\u201d for his ability to identify undervalued companies and generate extraordinary long-term returns.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/warren-buffett-dies-at-96-how-the-billionaire-became-oracle-of-omaha-he-shunned-luxuries-loved-fast-food-11796185068162.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "\u2018A man of extraordinary wisdom\u2019: Tim Cook, Bill Gates, Satya Nadella pay tribute to Warren Buffett",
-      "summary": "From Tim Cook and Bill Gates to Jamie Dimon and Melinda French Gates, business leaders and philanthropists paid tribute to Warren Buffett, remembering his investment wisdom, generosity, humility and the lasting personal impact he had on tho",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "'Huang's national security credibility has taken a hit': US lawmakers criticise Nvidia CEO after marathon questioning",
-      "summary": "Nvidia CEO Jensen Huang faced nearly 12 hours of questioning by US lawmakers over China chip exports and his ties to a woman suspected of spying for Beijing. Lawmakers said his answers raised serious national security concerns, which Huang ",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/huangs-national-security-credibility-has-taken-a-hit-us-lawmakers-criticise-nvidia-ceo-after-marathon-questioning-11796180164020.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "DGCA directs crisis-hit SpiceJet to revise winter schedule flights, keeps close vigil on operations. Here\u2019s why",
-      "summary": "Sources on Tuesday said a team from the DGCA is keeping a close watch on the operations of the struggling airline to ensure operational safety.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/dgca-directs-crisis-hit-spicejet-to-revise-winter-schedule-flights-keeps-close-vigil-on-operations-here-s-why-11796179414540.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
       ]
     },
     {
@@ -353,33 +353,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,601.15",
-      "chg": -1.13
-    },
-    {
-      "name": "SENSEX",
-      "val": "83,466.13",
-      "chg": -1.2
-    },
-    {
-      "name": "BANK NIFTY",
-      "val": "63,464.95",
+      "val": "25,609.05",
       "chg": -1.1
     },
     {
+      "name": "SENSEX",
+      "val": "83,404.31",
+      "chg": -1.28
+    },
+    {
+      "name": "BANK NIFTY",
+      "val": "63,432.25",
+      "chg": -1.15
+    },
+    {
       "name": "INDIA VIX",
-      "val": "16.04",
-      "chg": 1.7
+      "val": "16.08",
+      "chg": 1.97
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9101.83",
-      "chg": -0.58
+      "val": "\u20b9101.75",
+      "chg": -0.65
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.87",
-      "chg": 0.65
+      "val": "\u20b992.90",
+      "chg": 0.69
     }
   ],
   "history": {
@@ -426,8 +426,8 @@
         918.7,
         1117.0
       ],
-      "dma50": 1013.3,
-      "dma200": 983.93
+      "dma50": 1013.19,
+      "dma200": 983.9
     },
     "BEL": {
       "dates": [
@@ -472,7 +472,7 @@
         363.0,
         400.85
       ],
-      "dma50": 388.26,
+      "dma50": 388.28,
       "dma200": 412.54
     },
     "BHARTIARTL": {
@@ -518,8 +518,8 @@
         1917.5,
         2106.0
       ],
-      "dma50": 1952.65,
-      "dma200": 1886.43
+      "dma50": 1952.62,
+      "dma200": 1886.42
     },
     "GOLDBEES": {
       "dates": [
@@ -610,8 +610,8 @@
         4775.0,
         4809.8
       ],
-      "dma50": 4862.04,
-      "dma200": 4503.22
+      "dma50": 4862.14,
+      "dma200": 4503.24
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +656,8 @@
         1417.0,
         1378.0
       ],
-      "dma50": 1340.0,
-      "dma200": 1273.64
+      "dma50": 1339.88,
+      "dma200": 1273.6
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +702,8 @@
         688.05,
         804.0
       ],
-      "dma50": 752.77,
-      "dma200": 770.88
+      "dma50": 752.8,
+      "dma200": 770.89
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +748,8 @@
         1801.51,
         1992.9
       ],
-      "dma50": 1929.58,
-      "dma200": 2078.66
+      "dma50": 1929.51,
+      "dma200": 2078.65
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +794,8 @@
         1403.0,
         1583.6
       ],
-      "dma50": 1447.97,
-      "dma200": 1367.98
+      "dma50": 1448.02,
+      "dma200": 1367.99
     },
     "INFY": {
       "dates": [
@@ -840,8 +840,8 @@
         1139.89,
         1141.5
       ],
-      "dma50": 1088.04,
-      "dma200": 1130.64
+      "dma50": 1087.98,
+      "dma200": 1130.63
     },
     "ITC": {
       "dates": [
@@ -886,8 +886,8 @@
         260.5,
         285.0
       ],
-      "dma50": 275.54,
-      "dma200": 285.47
+      "dma50": 275.52,
+      "dma200": 285.46
     },
     "LT": {
       "dates": [
@@ -932,8 +932,8 @@
         3680.0,
         4143.8
       ],
-      "dma50": 3900.06,
-      "dma200": 3940.67
+      "dma50": 3899.99,
+      "dma200": 3940.65
     },
     "M&M": {
       "dates": [
@@ -978,8 +978,8 @@
         2853.1,
         3333.0
       ],
-      "dma50": 3083.11,
-      "dma200": 3163.04
+      "dma50": 3083.23,
+      "dma200": 3163.08
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +1024,8 @@
         11220.0,
         12854.0
       ],
-      "dma50": 12203.96,
-      "dma200": 13145.82
+      "dma50": 12203.78,
+      "dma200": 13145.78
     },
     "NTPC": {
       "dates": [
@@ -1057,7 +1057,7 @@
         361.7,
         372.97,
         370.81,
-        385.7,
+        385.71,
         392.32,
         381.88,
         341.12,
@@ -1070,7 +1070,7 @@
         297.16,
         319.1
       ],
-      "dma50": 316.16,
+      "dma50": 316.18,
       "dma200": 347.19
     },
     "RELIANCE": {
@@ -1116,8 +1116,8 @@
         1201.8,
         1339.7
       ],
-      "dma50": 1260.48,
-      "dma200": 1318.48
+      "dma50": 1260.59,
+      "dma200": 1318.51
     },
     "RVNL": {
       "dates": [
@@ -1162,7 +1162,7 @@
         182.65,
         199.46
       ],
-      "dma50": 194.53,
+      "dma50": 194.51,
       "dma200": 240.18
     },
     "SBIN": {
@@ -1254,8 +1254,8 @@
         1740.0,
         1880.0
       ],
-      "dma50": 1824.62,
-      "dma200": 1827.9
+      "dma50": 1824.7,
+      "dma200": 1827.92
     },
     "TCS": {
       "dates": [
@@ -1300,8 +1300,8 @@
         2535.0,
         2407.5
       ],
-      "dma50": 2345.15,
-      "dma200": 2332.84
+      "dma50": 2345.05,
+      "dma200": 2332.82
     },
     "TITAN": {
       "dates": [
@@ -1378,57 +1378,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -1.1,
-      "note": "Close 63,464.95 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.15,
+      "note": "Close 63,432.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -2.17,
-      "note": "Close 32,572.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": -2.43,
+      "note": "Close 32,484.75 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.38,
-      "note": "Close 28,070.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.35,
+      "note": "Close 28,079.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.47,
-      "note": "Close 29,464.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.29,
+      "note": "Close 29,517.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -1.32,
-      "note": "Close 48,971.20 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.55,
+      "note": "Close 48,858.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.87,
-      "note": "Close 37,130.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.98,
+      "note": "Close 37,091.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -1.14,
-      "note": "Close 9,454.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.11,
+      "note": "Close 9,456.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -1.03,
-      "note": "Close 12,198.10 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.06,
+      "note": "Close 12,195.00 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
     "score": 23,
     "label": "Extreme Fear",
-    "nifty_chg": -1.13,
-    "bank_chg": -1.1,
-    "vix": 16.04
+    "nifty_chg": -1.1,
+    "bank_chg": -1.15,
+    "vix": 16.08
   }
 }
