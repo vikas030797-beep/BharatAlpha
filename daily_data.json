@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "02 Dec 2026, 05:47 PM IST",
+  "updated_at_ist": "02 Dec 2026, 09:57 PM IST",
   "market_total_listed": 5836,
   "my_holdings": [],
   "prices": {
@@ -121,67 +121,115 @@
   },
   "news": [
     {
-      "title": "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month",
-      "summary": "Five BSE 1000 stocks, including Kaynes Technology, KEC International and Navneet Education, hit fresh 52-week lows on Wednesday as the Sensex slumped 852 points amid broad-based market weakness.",
+      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than",
       "source": "Economic Times Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
       "sentiment": "Caution",
       "sectors": [
+        "Financial Services",
         "Information Technology"
       ]
     },
     {
-      "title": "9 stocks that turned legendary investor and \u2018Oracle of Omaha\u2019 Warren Buffett into a billionaire",
-      "summary": "Warren Buffett built his billionaire fortune by investing in businesses with strong brands, loyal customers and lasting competitive advantages. Here are nine companies that shaped the Oracle of Omaha's legacy.",
+      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India\u2019s anti-money laundering laws. The company reportedly failed to meet essential reporting req",
       "source": "Economic Times Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/9-stocks-that-turned-legendary-investor-and-oracle-of-omaha-warren-buffett-into-a-billionaire/slideshow/136372209.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
-      "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dol",
-      "source": "Economic Times Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Warren Buffett\u2019s top 10 quotes about life, investing and everything under the sun",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "RBI Deputy Governor calls for broader bond market liquidity",
-      "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital",
-      "source": "Economic Times Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
-      "sentiment": "Watch",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+      "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economical",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Construction",
         "Automobiles"
       ]
     },
     {
-      "title": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
-      "summary": "Global business leaders and prominent investors paid tribute to Warren Buffett following his death at 96, remembering his investment acumen, integrity and mentorship. Bill Gates, Tim Cook, Jamie Dimon, Michael Burry and Ray Dalio recalled h",
+      "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+      "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks\u2014Ipca Laboratories, Trent and V-Mart\u2014with technical breakouts indica",
       "source": "Economic Times Markets",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+      "summary": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misallocation of funds. NAREDCO's Parveen Jain c",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+      "summary": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of their mutual fund sponsors' group compani",
+      "source": "Economic Times Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now?",
+      "summary": "Gold price prediction: The US Federal Reserve's interest rate decision is expected to be the biggest near-term trigger for gold prices. Higher interest rates generally weigh on gold because the precious metal does not offer interest income.",
+      "source": "Livemint Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-how-us-fed-fomc-meeting-outcome-will-impact-precious-metal-rates-right-time-to-buy-now-11796222058625.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure",
+      "summary": "Resilient Asset Management plans to offload a 1.98% stake in Paytm, with proceeds going to Antfin. Sharma's direct holding will remain unchanged.",
+      "source": "Livemint Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Why Varun Beverages shares will remain in focus on Thursday, December 3? Buy or sell? Check target price, stock returns",
+      "summary": "Varun Beverages shares will remain in focus on Thursday, December 3, after the company announced the settlement of disclosure violation case with markets regulator Securities and Exchange Board of India (SEBI).",
+      "source": "Livemint Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/why-varun-beverages-shares-will-remain-in-focus-on-thursday-december-3-buy-or-sell-check-target-price-stock-returns-11796216812287.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "RBI MPC meeting: 25 bps or 50 bps \u2014 what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations",
+      "summary": "RBI MPC meeting: RBI Governor Sanjay Malhotra is expected to announce the monetary policy decision on Friday, December 4, at 10 am IST.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
@@ -211,116 +259,73 @@
       ]
     },
     {
-      "title": "Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy",
-      "summary": "After steep November sell-off, Tata Mutual Fund remains positive on gold and silver over the medium to long term, recommending a 70:30 allocation. It suggests staggered investing as prices remain volatile, with gold offering diversification",
-      "source": "Livemint Markets",
+      "title": "Meet Aaron Monroe, $300M fund manager who skipped butter to save 20 cents. Now hunts for bargains Wall Street overlooks",
+      "summary": "Aaron Monroe once skipped butter to save 20 cents. Today, he manages a $300 million fund that has beaten 93% of its small-cap value peers by finding overlooked stocks.",
+      "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Back with a bang! After 14% fall in a year, Redtape shares jump 7% defying Sensex, Nifty crash - Rally reason explained",
-      "summary": "The stock has also advanced 7.95% over the past two weeks and 4.28% over the past month.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/back-with-a-bang-after-14-fall-in-a-year-redtape-shares-jump-7-defying-sensex-nifty-crash-rally-reason-explained-11796205817463.html",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/companies/people/meet-aaron-monroe-300m-fund-manager-who-skipped-butter-to-save-20-cents-now-hunts-for-bargains-wall-street-overlooks-11796213127630.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "IPO lock-in expiry: ESDS, Purple Style, Rentomojo, and more - Anchor lock-ins ends for these 18 stocks by Dec 15 | List",
-      "summary": "Anchor lock-in periods for 18 recently listed companies expire from December 1 to 15, making some previously restricted shares eligible to trade. Eleven stocks are above their IPO prices and seven below. ESDS Software Solution leads gains a",
-      "source": "Livemint Markets",
+      "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
+      "summary": "The equal partnership will develop AI-powered enterprise products, using Reliance's businesses to test them before taking the technology to customers in the US and Europe.",
+      "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-esds-purple-style-rentomojo-and-more-anchor-lock-ins-ends-for-these-18-stocks-by-dec-15-list-11796205724260.html",
+      "url": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power",
+        "Telecommunication"
+      ]
+    },
+    {
+      "title": "Varun Beverages settles SEBI case for  \u20b921.94 lakh over disclosure violations: What were the lapses?",
+      "summary": "Varun Beverages has settled a case with SEBI by paying  \u20b921.94 lakh over alleged disclosure violations under listing regulations. The case involved delayed disclosures about the termination of share purchase agreements with SBC Beverages Ta",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/varun-beverages-settles-sebi-case-for-21-94-lakh-over-disclosure-violations-what-were-the-lapses-11796216019165.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don",
+      "summary": "Coca-Cola is partnering with Mankind Pharma to launch men's wellness and vitality drinks under the Nyte Don brand in India. The move marks Coca-Cola's first entry into the category globally, as companies look to tap demand for premium and f",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/cocacola-partners-with-mankind-pharma-to-enter-indias-mens-wellness-drinks-market-with-nyte-don-11796218162467.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Healthcare",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "China\u2019s AI race: Why Tencent may shift half of its $4.2 billion Nvidia budget and what's its Alibaba, TikTok connection",
+      "summary": "China's AI giants are shifting spending towards domestic chips as US restrictions threaten Nvidia access. Tencent, Alibaba and ByteDance face growing pressure over AI costs and computing capacity.",
+      "source": "Livemint Companies",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/chinas-ai-race-why-tencent-may-shift-half-of-its-4-2-billion-nvidia-budget-and-whats-its-alibaba-tiktok-connection-11796211701786.html",
       "sentiment": "Watch",
       "sectors": [
         "Capital Goods",
-        "Information Technology"
+        "Construction"
       ]
     },
     {
-      "title": "Small-cap stock under  \u20b950 hits 20% upper circuit despite stock market crash; Do you own?",
-      "summary": "Small-cap stock under  \u20b950: The small-cap stock opened at  \u20b940.45 apiece on BSE today, as compared to previous close of  \u20b938.57 on Tuesday and touched an intraday high of  \u20b946.28 on December 2.",
-      "source": "Livemint Markets",
+      "title": "Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail &amp; energy",
+      "summary": "Jio Platforms and Accenture will invest $480 million in an AI venture to build autonomous products for businesses across telecom, retail and energy.",
+      "source": "Livemint Companies",
       "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-bhatia-communications-retail-hits-20-upper-circuit-despite-stock-market-crash-do-you-o-11796201187675.html",
+      "url": "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why",
-      "summary": "Pernod Ricard has moved the Allahabad High Court against India's hefty bank guarantee demands for releasing bulk Scotch shipments, calling the conditions arbitrary and burdensome. The dispute centres on India's refusal to extend India-UK tr",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "'I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning",
-      "summary": "In the marathon closed-door questioning session, Huang also agreed under oath that some Nvidia chips had been diverted to China. However, there were several questions when Huang couldn't recall key details.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/i-dont-recall-what-nvidia-ceo-jensen-huang-couldnt-answer-in-over-11-hours-of-questioning-11796208057887.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Nvidia Blackwell\u2019s $3.6 billion deals: How Megaspeed linked China\u2019s Alibaba unit to AI chips amid US curbs",
-      "summary": "Singapore's Megaspeed recorded $13.3 billion in Nvidia AI chip contracts, including $3.6 billion in Blackwell deals involving Alibaba's subsidiary, as US export restrictions tighten.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/nvidia-blackwell-s-3-6-billion-deals-how-megaspeed-linked-china-s-alibaba-unit-to-ai-chips-amid-us-curbs-11796206539892.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Why this 57-year-old said yes to Microsoft\u2019s buyout: He wanted a break, and the vacation policy didn\u2019t help",
-      "summary": "A former Microsoft employee in New Jersey said he wouldn't have left if the voluntary retirement program hadn't been offered to him. But the more he thought about the offer, the more he felt like he had a chance to take the break he'd never",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/why-this-57-year-old-said-yes-to-microsoft-s-buyout-he-wanted-a-break-and-the-vacation-policy-didn-t-help-11796202600086.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Warren Buffett's 90/10 rule: Can ordinary investors withstand a market crash?",
-      "summary": "Warren Buffett recommended a 90/10 portfolio for ordinary investors who prefer low-cost index funds over picking stocks. Financial advisers, however, warn that steep market losses could make the strategy difficult for many to sustain.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/warren-buffetts-90-10-rule-can-ordinary-investors-withstand-a-market-crash-11796202701078.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Sunil Kant Munjal-backed Lifelong explores IPO at  \u20b96,000 crore valuation",
-      "summary": "The planned offering is expected to comprise an offer for sale alongside a fresh issue of shares.",
-      "source": "Livemint Companies",
-      "date": "Wed, 02 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
+        "Telecommunication"
       ]
     },
     {
@@ -376,8 +381,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.98",
-      "chg": 0.77
+      "val": "\u20b992.97",
+      "chg": 0.76
     }
   ],
   "history": {
