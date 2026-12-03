@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "03 Dec 2026, 04:39 PM IST",
-  "market_total_listed": 5828,
+  "updated_at_ist": "03 Dec 2026, 05:58 PM IST",
+  "market_total_listed": 5834,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,18 @@
   },
   "news": [
     {
+      "title": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
+      "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
       "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a ",
       "source": "Economic Times Markets",
@@ -179,15 +191,38 @@
       ]
     },
     {
-      "title": "Why did Salesforce shares plunge 11% despite Q3 earnings beat?",
-      "summary": "Salesforce shares plunged 11% after its weaker-than-expected quarterly outlook overshadowed earnings and revenue beats. Concerns over AI monetisation, slowing growth and declining cash flow weighed on investor sentiment.",
-      "source": "Economic Times Markets",
+      "title": "Bitcoin price forecast: World's most traded crypto falls 9%, lowest since Sept 2024 | Can it rise to $65,000 mark again?",
+      "summary": "Bitcoin price forecast: Bitcoin, the world's largest and most actively traded cryptocurrency, plunged more than 9% to nearly $53,500, its lowest level since September 2024.",
+      "source": "Livemint Markets",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-did-salesforce-shares-plunge-11-despite-q3-earnings-beat/slideshow/136403707.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-price-forecast-worlds-most-traded-crypto-falls-9-lowest-since-sept-2024-can-it-rise-to-65-000-mark-again-11796295322263.html",
+      "sentiment": "Caution",
       "sectors": [
         "Information Technology",
         "Automobiles"
+      ]
+    },
+    {
+      "title": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
+      "summary": "NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?",
+      "summary": "Shiprocket shares jumped 10.3% to  \u20b9124.30, marking their biggest intraday rise in three months, as trading volumes surged to nearly 11 times the weekly average. The stock has gained 12.5% in December and trades about 28% above its IPO pric",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/shiprocket-shares-jump-10-as-winning-streak-extends-to-4th-day-why-is-the-newly-listed-stock-rallying-11795802218230.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -224,37 +259,14 @@
       ]
     },
     {
-      "title": "Tesla-SpaceX merger: StoneX maintains 'Buy' rating, sets $475 target as deal talks gather momentum: Report",
-      "summary": "StoneX retained its Buy rating and $475 price target on Tesla while examining a possible all-stock merger with SpaceX. The brokerage highlighted shifting valuation dynamics and significant shareholder-approval hurdles, according to Investin",
-      "source": "Livemint Markets",
+      "title": "Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over  \u20b9134 crore",
+      "summary": "The acquisitions are part of Physicswallah\u2019s broader strategy to expand its presence in the higher education and online skilling segments",
+      "source": "Livemint Companies",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/teslaspacex-merger-stonex-maintains-buy-rating-sets-475-target-as-deal-talks-gather-momentum-report-11796289094621.html",
+      "url": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
-      ]
-    },
-    {
-      "title": "Can Aditya Birla Capital\u2019s AI-based transformation aid in meeting growth goals?",
-      "summary": "Aditya Birla Capital is betting on AI to drive growth, improve productivity and reduce costs across lending, insurance and asset management.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/can-aditya-birla-capital-s-ai-based-transformation-aid-in-meeting-growth-goals-11796284197998.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Banks, autos, and realty: where rate-sensitive stocks stand ahead of RBI policy",
-      "summary": "The RBI's Monetary Policy Committee is meeting 2-4 December to decide on the benchmark repo rate. How will the stock market react to a rate hike by the RBI?&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-rbi-interest-rate-hike-repo-rate-hike-impact-on-stock-market-11796286801392.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Automobiles"
       ]
     },
     {
@@ -311,17 +323,6 @@
       "date": "Thu, 03 Dec 2026",
       "url": "https://www.livemint.com/companies/news/tamara-leisure-raise-debt-first-time-fund-600-crore-hotel-expansion-11796277166358.html",
       "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Puma lands 15-year-old sensation Vaibhav Sooryavanshi on multi-year deal a year after parting ways with Virat Kohli",
-      "summary": "Vaibhav Sooryavanshi already has four world records to his name in List A Cricket - reaching 50 in 11 balls, 100 in 28, 150 in 40 and 200 in just 52 balls. He is also the youngest centurion in men\u2019s T20 cricket, having scored a 35-ball hund",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/puma-lands-15-year-old-sensation-vaibhav-sooryavanshi-on-multi-year-deal-a-year-after-parting-ways-with-virat-kohli-11796284427983.html",
-      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
