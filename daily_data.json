@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "03 Dec 2026, 05:58 PM IST",
+  "updated_at_ist": "03 Dec 2026, 10:06 PM IST",
   "market_total_listed": 5834,
   "my_holdings": [],
   "prices": {
@@ -121,73 +121,126 @@
   },
   "news": [
     {
-      "title": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
-      "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month.",
+      "title": "Mapping the Market: Goldman shares ready to rebound",
+      "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
       "source": "Economic Times Markets",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-      "sentiment": "Watch",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Information Technology",
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
-      "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a ",
+      "title": "American Eagle falls as concerns around women's denim business linger",
+      "summary": "Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday after the apparel retailer missed quarterly sales expectations, bogged down by weakness in its",
       "source": "Economic Times Markets",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-      "sentiment": "Bullish",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "IEX incorporates wholly-owned subsidiary for mineral trading",
+      "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+      "summary": "Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785, citing a faster-than-expected recovery in trading a",
+      "source": "Economic Times Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "From Covid-era cuts to inflation battles: RBI\u2019s repo rate journey since 2020",
-      "summary": "The RBI has shifted between monetary easing and tightening since 2020, taking the repo rate from 4% during the pandemic to 6.50% in 2023 before a series of cuts and a subsequent hike.",
+      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+      "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased the unitholder approval norms for the conversion of privately listed Infrastructure Investment Trusts (InvITs) into public InvITs by making the mandatory 75 per cent approv",
       "source": "Economic Times Markets",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Construction"
+      ]
+    },
+    {
+      "title": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+      "summary": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing mu",
+      "source": "Economic Times Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Meta shares fall over 3% as EU escalates probe into Facebook, Instagram AI scams; could a hefty fine follow?",
+      "summary": "The European Commission accused Meta of failing to adequately protect Facebook and Instagram users from financial scams, escalating its investigation under the Digital Services Act.",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/meta-shares-fall-over-3-as-eu-escalates-probe-into-facebook-instagram-ai-scams-could-a-hefty-fine-follow-11796313001030.html",
       "sentiment": "Caution",
       "sectors": [
-        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
+      "summary": "Nasdaq and NYSE Arca plan to introduce 23-hour trading, five days a week, from December 2026. The expanded schedule could let Indian investors trade eligible US-listed shares during local business hours.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "BEML bags  \u20b9767 crore order for indigenous mine burier; stock up 75% from March lows \u2014 can the rally sustain?",
+      "summary": "BEML secured a  \u20b9767.54 crore Ministry of Defence order to produce India\u2019s first indigenous Self-Propelled Mine Burier, designed by DRDO. The win follows a  \u20b9320 crore Coal India contract for electric mining trucks, marking BEML\u2019s second ma",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now",
+      "summary": "Households in India often treat gold as a safe haven, yet the metal has still suffered sharp and sometimes prolonged declines. International prices have at times fallen more than 50 per cent, with some downturns stretching across several ye",
+      "source": "Livemint Markets",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-falls-nearly-31-from-january-peak-what-past-bear-markets-tell-investors-about-buying-now-11796302640442.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm",
-      "summary": "Bitcoin plunged 11% to a two-year low, falling below $54,000, while ether and other major cryptocurrencies also declined sharply. The sell-off followed a joint call by OpenAI, Anthropic, Microsoft and Google urging organisations to adopt po",
-      "source": "Economic Times Markets",
+      "title": "VIP Industries approves  \u20b9400 crore rights issue as stock languishes 70% below peak; what's next for investors?",
+      "summary": "VIP Industries has approved a rights issue of up to  \u20b9400 crore, offering fully paid-up shares with a face value of  \u20b92 each to eligible existing shareholders. The issue price, entitlement ratio, record date and subscription timeline are ye",
+      "source": "Livemint Markets",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Capital Goods",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "India bonds steady before RBI policy verdict",
-      "summary": "Indian government bonds exhibited stability as traders prepared for the Reserve Bank of India's upcoming policy decision. The Reserve Bank is expected to raise rates for the second consecutive meeting in the near future. Global market condi",
-      "source": "Economic Times Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "\u200bKalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
-      "summary": "Seven Nifty Midcap 150 stocks with market capitalisations above Rs 70,000 crore have recorded consistent sales growth over five years, including Kalyan Jewellers, Persistent Systems and Indian Hotels Company.",
-      "source": "Economic Times Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
+      "url": "https://www.livemint.com/market/vip-industries-approves-rs-400-crore-rights-issue-as-stock-languishes-70-below-peak-whats-next-for-investors-11796301569667.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Automobiles"
+        "Capital Goods"
       ]
     },
     {
@@ -203,128 +256,72 @@
       ]
     },
     {
-      "title": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
-      "summary": "NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday",
-      "source": "Livemint Markets",
+      "title": "Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators",
+      "summary": "Nvidia CEO Jensen Huang tells US lawmakers its chips are being smuggled into China, while facing questions over Megaspeed and Elizabeth Warren's allegations.",
+      "source": "Livemint Companies",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html",
+      "url": "https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world\u2019s best for inflight entertainment",
+      "summary": "Emirates won three 2027 APEX Awards, including Best Global Entertainment and an innovation award for integrating Starlink-powered live TV into seatback screens. Its ice system offers up to 6,500 channels, while Starlink is installed on 84 a",
+      "source": "Livemint Companies",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/2027-apex-awards-emirates-with-starlink-powered-live-tv-service-named-world-s-best-for-inflight-entertainment-11796311655480.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Power"
+      ]
+    },
+    {
+      "title": "SpiceJet operates no scheduled flights on Thursday as financial crisis deepens - Report",
+      "summary": "The airline\u2019s board previously approved plans to raise up to  \u20b95,500 crore, but fresh capital has not yet resolved the immediate liquidity strain.",
+      "source": "Livemint Companies",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Who is the mystery trader Kenobi? How he turned Jensen Huang\u2019s Nvidia return prediction into a $928,000 payday",
+      "summary": "Who is Kenobi? Meet Edwin Dorsey, the 28-year-old Kalshi trader who made $928,000 betting on Jensen Huang's return to Nvidia.",
+      "source": "Livemint Companies",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/who-is-the-mystery-trader-kenobi-how-he-turned-jensen-huang-s-nvidia-return-prediction-into-a-928-000-payday-11796306247935.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Mehli Mistry challenges Noel Tata\u2019s eligibility as trustee, seeks affidavit on practising Zoroastrianism",
+      "summary": "Citing a 1923 trust deed that restricts trusteeship to practising Zoroastrians, Mistry has questioned the eligibility of Noel Tata, Venu Srinivasan and Vijay Singh.",
+      "source": "Livemint Companies",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/mehli-mistry-challenges-noel-tata-s-eligibility-as-trustee-seeks-affidavit-on-practising-zoroastrianism-11796301446229.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
         "Information Technology"
       ]
     },
     {
-      "title": "Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?",
-      "summary": "Shiprocket shares jumped 10.3% to  \u20b9124.30, marking their biggest intraday rise in three months, as trading volumes surged to nearly 11 times the weekly average. The stock has gained 12.5% in December and trades about 28% above its IPO pric",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/shiprocket-shares-jump-10-as-winning-streak-extends-to-4th-day-why-is-the-newly-listed-stock-rallying-11795802218230.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Gold price prediction:  \u20b91 lakh or  \u20b91.50 lakh? Where may rates go in India on MCX after the US Fed meeting? Explained",
-      "summary": "Gold price prediction: The MCX gold rate today is facing major resistance at  \u20b91,32,000 per gm, whereas the COMEX gold price today is facing major resistance at $3,800 per ounce",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-rs-1-lakh-or-rs-1-50-lakh-where-may-rates-go-in-india-on-mcx-after-the-us-fed-meeting-explained-11796290470373.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Salesforce stock crashes 11% in pre-market trade despite Q3 earnings beat; what's worrying investors?",
-      "summary": "Salesforce shares fell about 11% in pre-market trading after its fourth-quarter revenue and earnings forecasts missed expectations, despite beating estimates for third-quarter results.",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/salesforce-stock-crashes-11-in-pre-market-trade-despite-q3-earnings-beat-whats-worrying-investors-11796292990240.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch",
-      "summary": "RBI MPC meeting: According to market experts, the central bank is widely expected to increase the benchmark repo rate by 25 basis points (bps), following a similar hike in October.",
-      "source": "Livemint Markets",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over  \u20b9134 crore",
-      "summary": "The acquisitions are part of Physicswallah\u2019s broader strategy to expand its presence in the higher education and online skilling segments",
+      "title": "Anthropic to open AI lab in India by early 2027, plans to work with government and local institutions",
+      "summary": "Anthropic plans setting up an applied frontier AI lab in India by early 2027.",
       "source": "Livemint Companies",
       "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Who wants to invest in SpiceJet? Airline names two suitors; government officials remain sceptical",
-      "summary": "SpiceJet is under pressure to align its published schedule with the capacity it can actually operate. Earlier this week, the Centre had asked SpiceJet to submit a revised schedule that it can run without cancellations while remaining within",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-investors-airline-names-two-suitors-government-officials-remain-sceptical-11796291061229.html",
+      "url": "https://www.livemint.com/companies/anthropic-to-open-ai-lab-in-india-by-early-2027-plans-to-work-with-government-and-local-institutions-11796302308172.html",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Why did Zoho Schools stop software training? Sridhar Vembu clarifies whether students in other fields still get stipends",
-      "summary": "Zoho founder and chief scientist Sridhar Vembu said, \u201cZoho Schools is not taking new students to train in software development because job prospects are poor.\u201d",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/why-did-zoho-schools-stop-software-training-sridhar-vembu-clarifies-whether-students-in-other-fields-still-get-stipends-11796291635572.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Madras HC proposes mediation in Lakshmi Venu's bid to split TVS assets",
-      "summary": "The row concerns the division of assets within the Venu Srinivasan branch of TVS Group. Lakshmi Venu has sought partition of assets covered by the 2020 family arrangement, including interests in listed firms TVS Motor, TVS Holdings, and Sun",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Who is Shyam Sankar? Palantir CTO\u2019s resurfaced remarks on India\u2019s reservation system spark row online",
-      "summary": "Shyam Sankar recounted how his father missed out on a medical seat and eventually moved to Nigeria before settling in the United States.",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/who-is-shyam-sankar-palantir-cto-s-resurfaced-remarks-on-india-s-reservation-system-spark-row-online-11796286959154.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Tamara Leisure may raise debt for first time to fund  \u20b9600 crore hotel expansion",
-      "summary": "The debt-free hospitality group is looking to balance owned hotels with asset-light partnerships, aiming for a 50:50 portfolio mix over the next five years",
-      "source": "Livemint Companies",
-      "date": "Thu, 03 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/tamara-leisure-raise-debt-first-time-fund-600-crore-hotel-expansion-11796277166358.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
       ]
     },
     {
@@ -380,8 +377,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.96",
-      "chg": 0.47
+      "val": "\u20b992.87",
+      "chg": 0.38
     }
   ],
   "history": {
