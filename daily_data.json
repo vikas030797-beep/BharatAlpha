@@ -1,74 +1,74 @@
 {
-  "updated_at_ist": "04 Dec 2026, 01:56 PM IST",
+  "updated_at_ist": "04 Dec 2026, 03:19 PM IST",
   "market_total_listed": 5834,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1065.6,
+      "cmp": 1066.0,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -2.33
+      "chg": -2.3
     },
     "BEL": {
-      "cmp": 419.8,
+      "cmp": 420.2,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2057.1,
+      "cmp": 2046.9,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 0.16
+      "chg": -0.34
     },
     "GOLDBEES": {
-      "cmp": 102.79,
+      "cmp": 102.68,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5475.0,
+      "cmp": 5472.0,
       "high52": 5508.5,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1431.2,
+      "cmp": 1440.0,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 3.82
+      "chg": 4.46
     },
     "HDFCBANK": {
-      "cmp": 867.8,
+      "cmp": 866.05,
       "high52": 991.6,
       "low52": 669.2,
-      "chg": 0.7
+      "chg": 0.47
     },
     "HINDUNILVR": {
-      "cmp": 2211.2,
+      "cmp": 2208.7,
       "high52": 2434.91,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1660.1,
+      "cmp": 1663.6,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 1.04
+      "chg": 1.25
     },
     "INFY": {
-      "cmp": 1164.2,
+      "cmp": 1169.9,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 1.08
+      "chg": 1.57
     },
     "ITC": {
-      "cmp": 303.45,
+      "cmp": 303.3,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4113.0,
+      "cmp": 4128.0,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.41
+      "chg": -0.05
     },
     "M&M": {
       "cmp": 3387.0,
@@ -76,45 +76,45 @@
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13525.0,
+      "cmp": 13579.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 323.5,
+      "cmp": 323.2,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1337.1,
+      "cmp": 1336.5,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.13
+      "chg": 0.06
     },
     "RVNL": {
-      "cmp": 185.5,
+      "cmp": 185.9,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1126.9,
+      "cmp": 1130.0,
       "high52": 1212.84,
       "low52": 927.73,
-      "chg": 0.98
+      "chg": 1.25
     },
     "SUNPHARMA": {
-      "cmp": 1890.4,
+      "cmp": 1886.6,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2544.2,
+      "cmp": 2553.8,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 1.77
+      "chg": 2.15
     },
     "TITAN": {
-      "cmp": 4563.0,
+      "cmp": 4576.5,
       "high52": 5186.7,
       "low52": 3738.73
     }
@@ -190,6 +190,53 @@
       ]
     },
     {
+      "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
+      "summary": "Fintech stocks traded mixed on 4 December after the RBI raised its repo rate to 6% and announced measures for the sector. Paytm, PB Fintech and Angel One fell, while Groww gained. Analysts said higher funding costs may weigh on lending plat",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months",
+      "summary": "Multibagger stock has been hitting upper circuit since 26th October 2026",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know",
+      "summary": "Bitcoin plunged to a two-year low after a US government warning over digital security, making the cryptocurrency an early gauge of Wall Street\u2019s anxiety that AI advances could undermine the technology that secures everything from global ban",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/cryptocurrency/crypto-market-cap-slips-below-2-trillion-mark-bitcoin-sinks-over-10-pc-50000-level-investors-know-impact-ai-tech-stocks-11796356279506.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "iValue Infosolutions shares hit 20% upper circuit, gain 29% in a month: Analyst sees more upside; key level to watch",
+      "summary": "iValue Infosolutions shares surged 20% on Friday as trading volume exceeded 150 times its one-week average. The rally followed a technical breakout and came ahead of an investor conference, though no major company announcement was made that",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/ivalue-infosolutions-shares-hit-20-upper-circuit-gain-29-in-a-month-analyst-sees-more-upside-key-level-to-watch-11796371394710.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
       "summary": "Sensex and Nifty rebounded after the RBI raised its repo rate by 50 basis points to 6%, while realty stocks weakened. Technical analyst Amol Athawale recommends Hindalco, Axis Bank and Nykaa for the next one to two weeks, with specified tar",
       "source": "Livemint Markets",
@@ -211,53 +258,6 @@
       "sectors": [
         "Automobiles",
         "Consumer Services"
-      ]
-    },
-    {
-      "title": "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM \u2014 IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
-      "summary": "RBI's repo rate hike by 50 bps is expected to srengthen Indian Rupee, a scenario, which may bebefit IT stocks, say experts",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-tcs-wipro-hcl-tech-to-wipro-it-stocks-rise-up-to-4-which-one-to-buy-target-prices-stoploss-11796366666225.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Chart beat: Gold NBFCs' pain has a contagion risk",
-      "summary": "A sharp fall in gold prices is putting pressure on gold-loan lenders as the value of pledged jewellery declines, raising concerns over delinquencies, auctions and regulatory scrutiny.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/chart-beat-gold-nbfcs-pain-has-a-contagion-risk-11796364063741.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Consumer Services",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?",
-      "summary": "HEG Advanced Materials shares have climbed 25% in a week amid a proposed battery partnership between subsidiary Replus Engitech and EKA Mobility. The companies are exploring battery supplies of up to 3 GWh for electric buses and trucks.",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/heg-advanced-materials-share-price-surges-25-in-a-week-what-is-fueling-the-small-cap-stock-rally-buy-or-avoid-11796365745121.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Why is PC Jeweller share price rising 5% today? Stock up 55% in 2026; will rally sustain? Key levels to watch",
-      "summary": "PC Jeweller shares rose nearly 5% on Friday as the company pursued a  \u20b91,000-crore QIP and outlined plans to open up to 100 showrooms. The company said it had repaid dues to all 14 consortium banks, achieved debt-free status and begun recov",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/why-is-pc-jeweller-share-price-rising-5-today-stock-up-55-in-2026-will-rally-sustain-key-levels-to-watch-11796365969449.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
       ]
     },
     {
@@ -356,28 +356,28 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,726.85",
-      "chg": 0.31
+      "val": "25,741.50",
+      "chg": 0.36
     },
     {
       "name": "SENSEX",
-      "val": "83,948.62",
-      "chg": 0.7
+      "val": "83,862.69",
+      "chg": 0.59
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,157.40",
-      "chg": 1.39
+      "val": "64,241.60",
+      "chg": 1.53
     },
     {
       "name": "INDIA VIX",
-      "val": "15.27",
-      "chg": -0.23
+      "val": "15.10",
+      "chg": -1.39
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.79",
-      "chg": 0.56
+      "val": "\u20b9102.65",
+      "chg": -0.95
     },
     {
       "name": "USD/INR",
@@ -429,7 +429,7 @@
         917.25,
         1121.1
       ],
-      "dma50": 1015.22,
+      "dma50": 1015.23,
       "dma200": 985.03
     },
     "BEL": {
@@ -521,8 +521,8 @@
         1948.1,
         2138.3
       ],
-      "dma50": 1960.19,
-      "dma200": 1886.93
+      "dma50": 1959.99,
+      "dma200": 1886.88
     },
     "GOLDBEES": {
       "dates": [
@@ -567,8 +567,8 @@
         117.13,
         109.92
       ],
-      "dma50": 115.13,
-      "dma200": 122.08
+      "dma50": 114.69,
+      "dma200": 121.96
     },
     "HAL": {
       "dates": [
@@ -613,8 +613,8 @@
         4850.0,
         4727.0
       ],
-      "dma50": 4889.11,
-      "dma200": 4517.04
+      "dma50": 4889.05,
+      "dma200": 4517.03
     },
     "HCLTECH": {
       "dates": [
@@ -659,8 +659,8 @@
         1400.5,
         1355.7
       ],
-      "dma50": 1345.79,
-      "dma200": 1272.34
+      "dma50": 1345.97,
+      "dma200": 1272.38
     },
     "HDFCBANK": {
       "dates": [
@@ -705,8 +705,8 @@
         685.3,
         814.95
       ],
-      "dma50": 758.07,
-      "dma200": 770.37
+      "dma50": 758.04,
+      "dma200": 770.36
     },
     "HINDUNILVR": {
       "dates": [
@@ -751,8 +751,8 @@
         1798.74,
         2009.9
       ],
-      "dma50": 1940.49,
-      "dma200": 2076.63
+      "dma50": 1940.44,
+      "dma200": 2076.62
     },
     "ICICIBANK": {
       "dates": [
@@ -797,8 +797,8 @@
         1377.6,
         1598.7
       ],
-      "dma50": 1460.58,
-      "dma200": 1370.66
+      "dma50": 1460.65,
+      "dma200": 1370.67
     },
     "INFY": {
       "dates": [
@@ -843,8 +843,8 @@
         1098.0,
         1130.0
       ],
-      "dma50": 1093.54,
-      "dma200": 1127.9
+      "dma50": 1093.66,
+      "dma200": 1127.93
     },
     "ITC": {
       "dates": [
@@ -935,8 +935,8 @@
         3801.3,
         4155.5
       ],
-      "dma50": 3908.97,
-      "dma200": 3940.83
+      "dma50": 3909.27,
+      "dma200": 3940.91
     },
     "M&M": {
       "dates": [
@@ -1027,8 +1027,8 @@
         11579.0,
         12625.0
       ],
-      "dma50": 12287.38,
-      "dma200": 13126.28
+      "dma50": 12288.46,
+      "dma200": 13126.55
     },
     "NTPC": {
       "dates": [
@@ -1073,7 +1073,7 @@
         300.87,
         321.8
       ],
-      "dma50": 316.27,
+      "dma50": 316.26,
       "dma200": 346.86
     },
     "RELIANCE": {
@@ -1119,7 +1119,7 @@
         1158.0,
         1367.0
       ],
-      "dma50": 1264.52,
+      "dma50": 1264.51,
       "dma200": 1317.33
     },
     "RVNL": {
@@ -1166,7 +1166,7 @@
         195.5
       ],
       "dma50": 193.47,
-      "dma200": 238.87
+      "dma200": 238.88
     },
     "SBIN": {
       "dates": [
@@ -1211,8 +1211,8 @@
         956.8,
         1108.6
       ],
-      "dma50": 1021.68,
-      "dma200": 1037.85
+      "dma50": 1021.74,
+      "dma200": 1037.86
     },
     "SUNPHARMA": {
       "dates": [
@@ -1257,8 +1257,8 @@
         1757.5,
         1870.0
       ],
-      "dma50": 1826.29,
-      "dma200": 1829.83
+      "dma50": 1826.21,
+      "dma200": 1829.82
     },
     "TCS": {
       "dates": [
@@ -1303,8 +1303,8 @@
         2460.0,
         2406.6
       ],
-      "dma50": 2361.72,
-      "dma200": 2329.09
+      "dma50": 2361.92,
+      "dma200": 2329.14
     },
     "TITAN": {
       "dates": [
@@ -1349,8 +1349,8 @@
         4337.9,
         4908.0
       ],
-      "dma50": 4620.23,
-      "dma200": 4510.28
+      "dma50": 4620.5,
+      "dma200": 4510.35
     }
   },
   "corp_actions": {
@@ -1381,57 +1381,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 1.39,
-      "note": "Close 64,157.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.53,
+      "note": "Close 64,241.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 1.59,
-      "note": "Close 32,809.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": 2.02,
+      "note": "Close 32,948.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.71,
-      "note": "Close 27,927.85 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.53,
+      "note": "Close 27,978.65 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.19,
-      "note": "Close 29,834.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.04,
+      "note": "Close 29,903.05 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 1.04,
-      "note": "Close 49,311.10 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.03,
+      "note": "Close 49,304.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.68,
-      "note": "Close 37,004.45 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.62,
+      "note": "Close 37,024.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.4,
-      "note": "Close 9,428.10 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.44,
+      "note": "Close 9,424.20 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.23,
-      "note": "Close 12,227.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.14,
+      "note": "Close 12,238.15 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 66,
+    "score": 65,
     "label": "Greed",
-    "nifty_chg": 0.31,
-    "bank_chg": 1.39,
-    "vix": 15.27
+    "nifty_chg": 0.36,
+    "bank_chg": 1.53,
+    "vix": 15.1
   }
 }
