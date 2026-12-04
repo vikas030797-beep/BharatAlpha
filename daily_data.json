@@ -1,95 +1,95 @@
 {
-  "updated_at_ist": "04 Dec 2026, 03:19 PM IST",
-  "market_total_listed": 5834,
+  "updated_at_ist": "04 Dec 2026, 04:38 PM IST",
+  "market_total_listed": 5773,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1066.0,
+      "cmp": 1060.5,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -2.3
+      "chg": -2.8
     },
     "BEL": {
-      "cmp": 420.2,
+      "cmp": 420.55,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2046.9,
+      "cmp": 2049.0,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -0.34
+      "chg": -0.24
     },
     "GOLDBEES": {
-      "cmp": 102.68,
+      "cmp": 102.56,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5472.0,
+      "cmp": 5452.0,
       "high52": 5508.5,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1440.0,
+      "cmp": 1438.8,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 4.46
+      "chg": 4.37
     },
     "HDFCBANK": {
-      "cmp": 866.05,
+      "cmp": 862.1,
       "high52": 991.6,
       "low52": 669.2,
-      "chg": 0.47
+      "chg": 0.01
     },
     "HINDUNILVR": {
-      "cmp": 2208.7,
+      "cmp": 2207.0,
       "high52": 2434.91,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1663.6,
+      "cmp": 1663.0,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 1.25
+      "chg": 1.22
     },
     "INFY": {
-      "cmp": 1169.9,
+      "cmp": 1171.3,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 1.57
+      "chg": 1.69
     },
     "ITC": {
-      "cmp": 303.3,
+      "cmp": 302.15,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4128.0,
+      "cmp": 4110.7,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.05
+      "chg": -0.47
     },
     "M&M": {
-      "cmp": 3387.0,
+      "cmp": 3385.0,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13579.0,
+      "cmp": 13521.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 323.2,
+      "cmp": 322.0,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1336.5,
+      "cmp": 1341.6,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.06
+      "chg": 0.44
     },
     "RVNL": {
       "cmp": 185.9,
@@ -97,29 +97,41 @@
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1130.0,
+      "cmp": 1126.9,
       "high52": 1212.84,
       "low52": 927.73,
-      "chg": 1.25
+      "chg": 0.98
     },
     "SUNPHARMA": {
-      "cmp": 1886.6,
+      "cmp": 1872.4,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2553.8,
+      "cmp": 2546.0,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 2.15
+      "chg": 1.84
     },
     "TITAN": {
-      "cmp": 4576.5,
+      "cmp": 4575.0,
       "high52": 5186.7,
       "low52": 3738.73
     }
   },
   "news": [
+    {
+      "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+      "summary": "The Indian rupee closed nearly unchanged against the dollar following a larger than expected rate hike. The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary press",
+      "source": "Economic Times Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Gold & Commodities"
+      ]
+    },
     {
       "title": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
       "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases r",
@@ -179,14 +191,38 @@
       ]
     },
     {
-      "title": "Rupee jumps against dollar after RBI\u2019s surprise 50 bps repo rate hike. What are experts saying?",
-      "summary": "The Reserve Bank of India raised its policy rate by 50 basis points, surprising many economists expecting a smaller increase. This rate hike led the rupee to appreciate against the dollar, reaching 92.76 per dollar. Traders are assessing wh",
-      "source": "Economic Times Markets",
+      "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls  \u20b93500, silver crashes  \u20b99500 ahead of US Fed meeting; key levels",
+      "summary": "MCX gold rate today in India is around  \u20b91,26,250 per 10 gm, down by more than  \u20b93,500 from the previous close of  \u20b91,29,813/10 gm",
+      "source": "Livemint Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-forward-premiums-dip-amid-competing-bets-on-rbi-rate-verdict/articleshow/136440120.cms",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Automobiles",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?",
+      "summary": "Shree Renuka Sugars rose 6.7% on Friday, extending its weekly gain to 10% as trading volumes surged. The rally came amid expectations of tighter sugar supplies after industry estimates forecast lower Indian production for 2026\u201327. Despite r",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/shree-renuka-sugars-shares-jump-7-today-gain-10-this-week-whats-driving-the-rally-despite-long-term-losses-11796377797721.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
+      "summary": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against the RBI\u2019s proposed bond-funding route, w",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
@@ -225,39 +261,26 @@
       ]
     },
     {
-      "title": "iValue Infosolutions shares hit 20% upper circuit, gain 29% in a month: Analyst sees more upside; key level to watch",
-      "summary": "iValue Infosolutions shares surged 20% on Friday as trading volume exceeded 150 times its one-week average. The rally followed a technical breakout and came ahead of an investor conference, though no major company announcement was made that",
-      "source": "Livemint Markets",
+      "title": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
+      "summary": "When an IPO is delayed, employees holding large amounts of stock have few ways to cash out. A buyback gives them a chance to convert at least part of their holdings into money without waiting for the listing.",
+      "source": "Livemint Companies",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ivalue-infosolutions-shares-hit-20-upper-circuit-gain-29-in-a-month-analyst-sees-more-upside-key-level-to-watch-11796371394710.html",
+      "url": "https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology",
-        "Automobiles"
+        "Financial Services"
       ]
     },
     {
-      "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
-      "summary": "Sensex and Nifty rebounded after the RBI raised its repo rate by 50 basis points to 6%, while realty stocks weakened. Technical analyst Amol Athawale recommends Hindalco, Axis Bank and Nykaa for the next one to two weeks, with specified tar",
-      "source": "Livemint Markets",
+      "title": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
+      "summary": "The US retailer will buy back as much as 14% of the eligible shares, depending on when they were granted to Flipkart staff. The relatively limited offer could disappoint Flipkart\u2019s top leadership, who\u2019ve been banking on a much bigger liquid",
+      "source": "Livemint Companies",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
-      "summary": "Gold\u2019s sharp decline from its January peak is pushing some gold loans above permitted loan-to-value limits, even when borrowers have not missed payments. Lenders may demand partial repayment or extra collateral; failing that, pledged jewell",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles",
-        "Consumer Services"
       ]
     },
     {
@@ -307,28 +330,6 @@
       ]
     },
     {
-      "title": "SpiceJet cancels all scheduled flights today as DGCA curbs daily quota; sudden cancellations spark outrage",
-      "summary": "SpiceJet is struggling to maintain regular services as unpaid dues, grounded aircraft and a reduced regulatory schedule compound its cash crisis. Passengers say flights are being cancelled with little notice and that refunds are pending.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-cancels-all-scheduled-flights-today-as-dgca-curbs-daily-quota-sudden-cancellations-spark-outrage-11796355687919.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
-      "summary": "Anthropic debuted on Nasdaq at $83 per share, raising about $81.3 billion, and will join the Nasdaq 100 on December 21. Index-tracking funds could bring billions in new demand.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/anthropic-to-join-nasdaq-100-artificial-intelligence-company-goes-elite-along-with-tech-giants-like-apple-nvidia-11796357821545.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -356,33 +357,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,741.50",
-      "chg": 0.36
+      "val": "25,698.90",
+      "chg": 0.2
     },
     {
       "name": "SENSEX",
-      "val": "83,862.69",
-      "chg": 0.59
+      "val": "83,796.94",
+      "chg": 0.52
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,241.60",
-      "chg": 1.53
+      "val": "64,118.75",
+      "chg": 1.33
     },
     {
       "name": "INDIA VIX",
-      "val": "15.10",
-      "chg": -1.39
+      "val": "15.06",
+      "chg": -1.63
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.65",
-      "chg": -0.95
+      "val": "\u20b9102.56",
+      "chg": -1.03
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.98",
-      "chg": -0.01
+      "val": "\u20b992.97",
+      "chg": -0.02
     }
   ],
   "history": {
@@ -429,8 +430,8 @@
         917.25,
         1121.1
       ],
-      "dma50": 1015.23,
-      "dma200": 985.03
+      "dma50": 1015.12,
+      "dma200": 985.01
     },
     "BEL": {
       "dates": [
@@ -475,7 +476,7 @@
         363.35,
         399.55
       ],
-      "dma50": 389.37,
+      "dma50": 389.38,
       "dma200": 412.43
     },
     "BHARTIARTL": {
@@ -521,8 +522,8 @@
         1948.1,
         2138.3
       ],
-      "dma50": 1959.99,
-      "dma200": 1886.88
+      "dma50": 1960.03,
+      "dma200": 1886.89
     },
     "GOLDBEES": {
       "dates": [
@@ -613,8 +614,8 @@
         4850.0,
         4727.0
       ],
-      "dma50": 4889.05,
-      "dma200": 4517.03
+      "dma50": 4888.65,
+      "dma200": 4516.93
     },
     "HCLTECH": {
       "dates": [
@@ -659,7 +660,7 @@
         1400.5,
         1355.7
       ],
-      "dma50": 1345.97,
+      "dma50": 1345.94,
       "dma200": 1272.38
     },
     "HDFCBANK": {
@@ -705,8 +706,8 @@
         685.3,
         814.95
       ],
-      "dma50": 758.04,
-      "dma200": 770.36
+      "dma50": 757.96,
+      "dma200": 770.34
     },
     "HINDUNILVR": {
       "dates": [
@@ -751,8 +752,8 @@
         1798.74,
         2009.9
       ],
-      "dma50": 1940.44,
-      "dma200": 2076.62
+      "dma50": 1940.4,
+      "dma200": 2076.61
     },
     "ICICIBANK": {
       "dates": [
@@ -797,7 +798,7 @@
         1377.6,
         1598.7
       ],
-      "dma50": 1460.65,
+      "dma50": 1460.64,
       "dma200": 1370.67
     },
     "INFY": {
@@ -843,8 +844,8 @@
         1098.0,
         1130.0
       ],
-      "dma50": 1093.66,
-      "dma200": 1127.93
+      "dma50": 1093.68,
+      "dma200": 1127.94
     },
     "ITC": {
       "dates": [
@@ -889,8 +890,8 @@
         259.5,
         293.3
       ],
-      "dma50": 276.98,
-      "dma200": 285.34
+      "dma50": 276.96,
+      "dma200": 285.33
     },
     "LT": {
       "dates": [
@@ -935,8 +936,8 @@
         3801.3,
         4155.5
       ],
-      "dma50": 3909.27,
-      "dma200": 3940.91
+      "dma50": 3908.92,
+      "dma200": 3940.82
     },
     "M&M": {
       "dates": [
@@ -981,8 +982,8 @@
         2869.9,
         3399.0
       ],
-      "dma50": 3097.03,
-      "dma200": 3161.01
+      "dma50": 3096.99,
+      "dma200": 3161.0
     },
     "MARUTI": {
       "dates": [
@@ -1027,8 +1028,8 @@
         11579.0,
         12625.0
       ],
-      "dma50": 12288.46,
-      "dma200": 13126.55
+      "dma50": 12287.3,
+      "dma200": 13126.26
     },
     "NTPC": {
       "dates": [
@@ -1073,7 +1074,7 @@
         300.87,
         321.8
       ],
-      "dma50": 316.26,
+      "dma50": 316.24,
       "dma200": 346.86
     },
     "RELIANCE": {
@@ -1119,8 +1120,8 @@
         1158.0,
         1367.0
       ],
-      "dma50": 1264.51,
-      "dma200": 1317.33
+      "dma50": 1264.61,
+      "dma200": 1317.35
     },
     "RVNL": {
       "dates": [
@@ -1211,8 +1212,8 @@
         956.8,
         1108.6
       ],
-      "dma50": 1021.74,
-      "dma200": 1037.86
+      "dma50": 1021.68,
+      "dma200": 1037.85
     },
     "SUNPHARMA": {
       "dates": [
@@ -1257,8 +1258,8 @@
         1757.5,
         1870.0
       ],
-      "dma50": 1826.21,
-      "dma200": 1829.82
+      "dma50": 1825.93,
+      "dma200": 1829.74
     },
     "TCS": {
       "dates": [
@@ -1303,8 +1304,8 @@
         2460.0,
         2406.6
       ],
-      "dma50": 2361.92,
-      "dma200": 2329.14
+      "dma50": 2361.76,
+      "dma200": 2329.1
     },
     "TITAN": {
       "dates": [
@@ -1349,8 +1350,8 @@
         4337.9,
         4908.0
       ],
-      "dma50": 4620.5,
-      "dma200": 4510.35
+      "dma50": 4620.47,
+      "dma200": 4510.34
     }
   },
   "corp_actions": {
@@ -1381,57 +1382,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 1.53,
-      "note": "Close 64,241.60 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.33,
+      "note": "Close 64,118.75 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 2.02,
-      "note": "Close 32,948.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.94,
+      "note": "Close 32,923.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.53,
-      "note": "Close 27,978.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.62,
+      "note": "Close 27,954.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.04,
-      "note": "Close 29,903.05 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.17,
+      "note": "Close 29,840.55 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 1.03,
-      "note": "Close 49,304.45 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.84,
+      "note": "Close 49,210.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.62,
-      "note": "Close 37,024.45 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.61,
+      "note": "Close 37,027.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
       "chg": -0.44,
-      "note": "Close 9,424.20 \u00b7 Auto-synced via GitHub Action"
+      "note": "Close 9,424.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.14,
-      "note": "Close 12,238.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.23,
+      "note": "Close 12,227.35 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 65,
+    "score": 62,
     "label": "Greed",
-    "nifty_chg": 0.36,
-    "bank_chg": 1.53,
-    "vix": 15.1
+    "nifty_chg": 0.2,
+    "bank_chg": 1.33,
+    "vix": 15.06
   }
 }
