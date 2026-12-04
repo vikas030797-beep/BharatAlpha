@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "04 Dec 2026, 04:38 PM IST",
+  "updated_at_ist": "04 Dec 2026, 08:49 PM IST",
   "market_total_listed": 5773,
   "my_holdings": [],
   "prices": {
@@ -121,73 +121,109 @@
   },
   "news": [
     {
-      "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
-      "summary": "The Indian rupee closed nearly unchanged against the dollar following a larger than expected rate hike. The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary press",
+      "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+      "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval will also be sought for changes in the M",
       "source": "Economic Times Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
-      "sentiment": "Watch",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Gold & Commodities"
+        "Power",
+        "Automobiles"
       ]
     },
     {
-      "title": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
-      "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases r",
+      "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+      "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits effectively. Investments made prior to April 1, ",
       "source": "Economic Times Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-      "summary": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upsid",
+      "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
+      "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED &amp; fear portfolio after booking profits on Airtel's 80% rally. The portfolio maintains significant exposure to financial stocks, alongside",
       "source": "Economic Times Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
       "sentiment": "Bullish",
+      "sectors": [
+        "Construction",
+        "Power"
+      ]
+    },
+    {
+      "title": "Nasdaq tumbles over 1% at open as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
+      "sentiment": "Caution",
       "sectors": [
         "Financial Services",
-        "Telecommunication"
+        "Information Technology"
       ]
     },
     {
-      "title": "Why IBM shares are surging amid growing encryption concerns",
-      "summary": "IBM shares rally on rising demand for quantum-safe cybersecurity after NSA warnings, highlighting its post-quantum cryptography expertise, enterprise security solutions and potential growth opportunities amid accelerating encryption upgrade",
+      "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+      "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify investor exposure to AI stocks amid valuation ",
       "source": "Economic Times Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-ibm-shares-are-surging-amid-growing-encryption-concerns/slideshow/136442612.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Information Technology"
       ]
     },
     {
-      "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-      "summary": "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff. Expectations of Nasdaq 100 inclusion, potential $12.7 billion in passive fund buying, cybersecurity opportunities and expanding partnerships with",
+      "title": "Geojit Financial Services launches digital account opening facility for NRIs",
+      "summary": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant countries to open trading and demat accounts remotely. Previousl",
       "source": "Economic Times Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-      "sentiment": "Bullish",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
-      "summary": "Foreign institutional investors have steadily reduced holdings in several midcap companies over four consecutive quarters. Six stocks, including PI Industries, PB Fintech and IRCTC, have fallen more than 20% in the past year, with losses re",
-      "source": "Economic Times Markets",
+      "title": "Earn while you hold? 10 stocks with attractive dividend yields of 4-7%, led by ONGC, Coal India and Vedanta",
+      "summary": "ONGC led a list of 10 high-dividend-yield stocks, returning 6.87% over the past year, followed by Coal India at 6.84% and Vedanta at 6.73%. PFC, IOC, ITC, TCS, Infosys, HCL Technologies and Wipro also featured.",
+      "source": "Livemint Markets",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-19-midcap-stocks-for-4-straight-quarters-shares-crash-up-to-52-in-a-year/slideshow/136441655.cms",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/market/stock-market-news/earn-while-you-hold-10-stocks-with-attractive-dividend-yields-of-4-7-led-by-ongc-coal-india-and-vedanta-11796393050510.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Automobiles"
+        "Information Technology",
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?",
+      "summary": "Shalimar Paints has received in-principle BSE and NSE approval to issue shares and convertible preference shares in a share swap with participating Infra.Market shareholders.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/shalimar-paints-moves-closer-to-infra-market-merger-as-exchanges-approve-share-swap-arrangement-how-will-the-deal-work-11796388300420.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Construction"
+      ]
+    },
+    {
+      "title": "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
+      "summary": "PhillipCapital remains overweight on India\u2019s defence sector, citing rising budgets, domestic procurement, ammunition replenishment and export growth. It named Solar Industries, HAL, Data Patterns, GRSE, Mazagon Dock, Cochin Shipyard, BDL an",
+      "source": "Livemint Markets",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/looking-to-buy-defence-stocks-phillipcapital-picks-hal-bel-bdl-grse-as-top-bets-which-stock-offers-57-upside-11796383617945.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Construction"
       ]
     },
     {
@@ -226,38 +262,37 @@
       ]
     },
     {
-      "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
-      "summary": "Fintech stocks traded mixed on 4 December after the RBI raised its repo rate to 6% and announced measures for the sector. Paytm, PB Fintech and Angel One fell, while Groww gained. Analysts said higher funding costs may weigh on lending plat",
-      "source": "Livemint Markets",
+      "title": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
+      "summary": "Patanjali Foods said the order relates to a specific batch of its vanaspati product and that it plans to seek a retest. The company expects no material impact on its financial or operational activities.",
+      "source": "Livemint Companies",
       "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
+      "url": "https://www.livemint.com/companies/news/patanjali-foods-gets-fssai-order-banning-sale-of-ruchi-no-1-vanaspati-batch-over-safety-concerns-11796395456400.html",
       "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months",
-      "summary": "Multibagger stock has been hitting upper circuit since 26th October 2026",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know",
-      "summary": "Bitcoin plunged to a two-year low after a US government warning over digital security, making the cryptocurrency an early gauge of Wall Street\u2019s anxiety that AI advances could undermine the technology that secures everything from global ban",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/cryptocurrency/crypto-market-cap-slips-below-2-trillion-mark-bitcoin-sinks-over-10-pc-50000-level-investors-know-impact-ai-tech-stocks-11796356279506.html",
-      "sentiment": "Caution",
       "sectors": [
         "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
+      "summary": "The Walmart-owned companies have jointly approached the RBI to transfer the licence as PhonePe prepares for its proposed $12-15 billion IPO.",
+      "source": "Livemint Companies",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html",
+      "sentiment": "Watch",
+      "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "Air India probes alleged irregularities in engineering contracts, procurement processes",
+      "summary": "Air India has flagged potential ethical and impropriety issues involving certain contracts at both Air India and its subsidiary, Air India Express. It is also intensifying scrutiny of engineering contracts, procurement procedures and other ",
+      "source": "Livemint Companies",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/air-india-probes-alleged-irregularities-in-engineering-contracts-procurement-processes-11796381014569.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
       ]
     },
     {
@@ -292,40 +327,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Capital Goods",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Reliance\u2019s  \u20b920 bet: Campa enters India\u2019s prebiotic soda market to take on Paper Boat Zero, RAW POP and PLIX",
-      "summary": "Reliance has launched Campa POP, a prebiotic soda in cumin-lemon and cloudy lemon flavours, priced at  \u20b920 for 200 ml. The low price and familiar Indian flavours set it apart from many specialist rivals costing  \u20b960 or more.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/reliances-20-bet-campa-enters-india-s-prebiotic-soda-market-to-take-on-paper-boat-zero-raw-pop-and-plix-11796369822138.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "No FDEs on the market? Indian IT is making its own",
-      "summary": "Unable to find enough forward deployed engineers externally, IT services firms are creating in-house academies to train employees in AI deployment, client engagement and solution selling. The push reflects demand for AI adoption skills, tal",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/no-fdes-on-the-market-indian-it-is-making-its-own-11796297599891.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Nvidia chips trained AI for Iranian-owned Chinese satellite that targeted US bases: Report",
-      "summary": "A800 chips were legal to sell in China for commercial use at times during 2022 and 2023, though exports were barred if the end user was a military entity.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/nvidia-chips-trained-ai-for-iranian-owned-chinese-satellite-that-targeted-us-bases-report-11796361335617.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
         "Information Technology"
       ]
     },
@@ -382,8 +383,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.97",
-      "chg": -0.02
+      "val": "\u20b992.96",
+      "chg": -0.03
     }
   ],
   "history": {
