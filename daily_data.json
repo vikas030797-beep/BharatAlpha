@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "04 Dec 2026, 08:49 PM IST",
+  "updated_at_ist": "05 Dec 2026, 10:57 AM IST",
   "market_total_listed": 5773,
   "my_holdings": [],
   "prices": {
@@ -21,7 +21,7 @@
       "chg": -0.24
     },
     "GOLDBEES": {
-      "cmp": 102.56,
+      "cmp": NaN,
       "high52": 148.14,
       "low52": 99.88
     },
@@ -76,7 +76,7 @@
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13521.0,
+      "cmp": NaN,
       "high52": 17197.29,
       "low52": 10985.0
     },
@@ -121,197 +121,114 @@
   },
   "news": [
     {
-      "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
-      "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval will also be sought for changes in the M",
+      "title": "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
+      "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency",
       "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Power",
-        "Automobiles"
+        "Information Technology"
       ]
     },
     {
-      "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
-      "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits effectively. Investments made prior to April 1, ",
+      "title": "Wall Street\u2019s 23-hour trading shift: What it means for investors and the risks ahead",
+      "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night.",
       "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Sebi's new CAS rules kick in December 7: Here's what F&amp;O traders should know",
+      "summary": "From December 7, expiring stock and index F&amp;O contracts will be settled using volume-weighted average prices (VWAP) calculated during the 3 pm\u20133:30 pm trading window, instead of closing auction prices.",
+      "source": "Economic Times Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
-      "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED &amp; fear portfolio after booking profits on Airtel's 80% rally. The portfolio maintains significant exposure to financial stocks, alongside",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "summary": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market decline, which raises con",
       "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction",
-        "Power"
+        "Financial Services"
       ]
     },
     {
-      "title": "Nasdaq tumbles over 1% at open as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates",
-      "summary": "",
+      "title": "5 world market themes for the week ahead",
+      "summary": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries, including cryptocurrencies and banking.",
       "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
-      "sentiment": "Caution",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services",
         "Information Technology"
       ]
     },
     {
-      "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
-      "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify investor exposure to AI stocks amid valuation ",
+      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+      "summary": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges",
       "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
-      "sentiment": "Bullish",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+      "sentiment": "Caution",
       "sectors": [
+        "Capital Goods",
         "Information Technology"
       ]
     },
     {
-      "title": "Geojit Financial Services launches digital account opening facility for NRIs",
-      "summary": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant countries to open trading and demat accounts remotely. Previousl",
-      "source": "Economic Times Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Earn while you hold? 10 stocks with attractive dividend yields of 4-7%, led by ONGC, Coal India and Vedanta",
-      "summary": "ONGC led a list of 10 high-dividend-yield stocks, returning 6.87% over the past year, followed by Coal India at 6.84% and Vedanta at 6.73%. PFC, IOC, ITC, TCS, Infosys, HCL Technologies and Wipro also featured.",
+      "title": "Gold price prediction: Why UBS forecast note cut 2026 target to  \u20b91.27 lakh/10 gms but still bullish for long-term",
+      "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at $5,000 an ounce and raised longer-term projec",
       "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/earn-while-you-hold-10-stocks-with-attractive-dividend-yields-of-4-7-led-by-ongc-coal-india-and-vedanta-11796393050510.html",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?",
-      "summary": "Shalimar Paints has received in-principle BSE and NSE approval to issue shares and convertible preference shares in a share swap with participating Infra.Market shareholders.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/shalimar-paints-moves-closer-to-infra-market-merger-as-exchanges-approve-share-swap-arrangement-how-will-the-deal-work-11796388300420.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
-      ]
-    },
-    {
-      "title": "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
-      "summary": "PhillipCapital remains overweight on India\u2019s defence sector, citing rising budgets, domestic procurement, ammunition replenishment and export growth. It named Solar Industries, HAL, Data Patterns, GRSE, Mazagon Dock, Cochin Shipyard, BDL an",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/looking-to-buy-defence-stocks-phillipcapital-picks-hal-bel-bdl-grse-as-top-bets-which-stock-offers-57-upside-11796383617945.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
-      ]
-    },
-    {
-      "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls  \u20b93500, silver crashes  \u20b99500 ahead of US Fed meeting; key levels",
-      "summary": "MCX gold rate today in India is around  \u20b91,26,250 per 10 gm, down by more than  \u20b93,500 from the previous close of  \u20b91,29,813/10 gm",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?",
-      "summary": "Shree Renuka Sugars rose 6.7% on Friday, extending its weekly gain to 10% as trading volumes surged. The rally came amid expectations of tighter sugar supplies after industry estimates forecast lower Indian production for 2026\u201327. Despite r",
+      "title": "Berkshire\u2019s stock after Buffett",
+      "summary": "Looking for an appealing conservative investment? BRK might, experts say, fit the bill.",
       "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/shree-renuka-sugars-shares-jump-7-today-gain-10-this-week-whats-driving-the-rally-despite-long-term-losses-11796377797721.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-      "summary": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against the RBI\u2019s proposed bond-funding route, w",
-      "source": "Livemint Markets",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
-      "summary": "Patanjali Foods said the order relates to a specific batch of its vanaspati product and that it plans to seek a retest. The company expects no material impact on its financial or operational activities.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/patanjali-foods-gets-fssai-order-banning-sale-of-ruchi-no-1-vanaspati-batch-over-safety-concerns-11796395456400.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
-      "summary": "The Walmart-owned companies have jointly approached the RBI to transfer the licence as PhonePe prepares for its proposed $12-15 billion IPO.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Air India probes alleged irregularities in engineering contracts, procurement processes",
-      "summary": "Air India has flagged potential ethical and impropriety issues involving certain contracts at both Air India and its subsidiary, Air India Express. It is also intensifying scrutiny of engineering contracts, procurement procedures and other ",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/air-india-probes-alleged-irregularities-in-engineering-contracts-procurement-processes-11796381014569.html",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
-      "summary": "When an IPO is delayed, employees holding large amounts of stock have few ways to cash out. A buyback gives them a chance to convert at least part of their holdings into money without waiting for the listing.",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html",
+      "title": "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
+      "summary": "Several companies have corporate actions scheduled for December 8\u201311, 2026, including CKK Retail Mart\u2019s 5:1 bonus issue, a Sukhjit Starch buyback, dividends from Steel City Securities and Patanjali Foods, stock splits, and Hindware\u2019s demerg",
+      "source": "Livemint Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Information Technology",
+        "Automobiles"
       ]
     },
     {
-      "title": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
-      "summary": "The US retailer will buy back as much as 14% of the eligible shares, depending on when they were granted to Flipkart staff. The relatively limited offer could disappoint Flipkart\u2019s top leadership, who\u2019ve been banking on a much bigger liquid",
-      "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+      "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
+      "summary": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter.",
+      "source": "Livemint Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
@@ -319,15 +236,91 @@
       ]
     },
     {
-      "title": "Inside the Flipkart reset: Can Rohit Bhagat finally get Flipkart to deliver for Walmart?",
-      "summary": "We take a look at events that played out in the runup to Rohit Bhagat being announced as Kalyan Krishanmurthy\u2019s successor as Flipkart CEO. And the daunting challenges that he will inherit. Buckle up.",
+      "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+      "summary": "Razorpay plans to use 63% of its  \u20b92,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets.",
+      "source": "Livemint Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Bitcoin\u2019s Rout Rattles Crypto\u2019s Pioneers and Wall Street Buyers",
+      "summary": "Bitcoin\u2019s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped prop",
+      "source": "Livemint Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Jensen Huang's Nvidia stake shrinks by $52.5 million: Where did the missing 345,748 shares go?",
+      "summary": "Jensen Huang\u2019s direct Nvidia holdings fell by 345,748 shares, worth about $52.5 million at Wednesday\u2019s closing price. SEC filings do not explain the difference, and the tax-related share withholding disclosed in September was much smaller. ",
       "source": "Livemint Companies",
-      "date": "Fri, 04 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/walmart-flipkart-rohit-bhagat-kalyan-krishnamurthy-india-reset-11796357492454.html",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/jensen-huangs-nvidia-stake-shrinks-by-52-5-million-where-did-the-missing-345-748-shares-go-11796444979198.html",
       "sentiment": "Watch",
       "sectors": [
-        "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "After 122 \u2018I don\u2019t know\u2019 responses Nvidia CEO Jensen Huang to face House Intelligence Committee grilling on December 10",
+      "summary": "Nvidia CEO Jensen Huang will testify at a classified House Intelligence Committee hearing on December 10, marking his third appearance before US lawmakers in less than two weeks. The release of a 253-page transcript has revealed fresh detai",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/after-122-i-don-t-know-responses-nvidia-ceo-jensen-huang-to-face-house-intelligence-committee-grilling-on-december-10-11796446549594.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
+      "summary": "Scale AI spokesperson Joe Osborne said the restructuring is aimed at aligning the team with changing client demands.",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/scale-ai-layoffs-meta-backed-startup-cuts-dozens-of-jobs-in-frontier-data-team-amid-restructuring-11796444709847.html",
+      "sentiment": "Watch",
+      "sectors": [
         "Information Technology"
+      ]
+    },
+    {
+      "title": "SpiceJet suspends operations for 5 days: Aviation expert raises doubt over airline\u2019s survival",
+      "summary": "Aviation expert Sanat Kaul has questioned SpiceJet's survival prospects as the airline faces mounting financial and operational challenges. The DGCA has cut its permitted daily flights by nearly 70%, while the carrier seeks to raise  \u20b95,500",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/spicejet-suspends-operations-for-5-days-aviation-expert-raises-doubt-over-airline-s-survival-11796440662951.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+      "summary": "TSMC broke ground on its fifth Arizona chip plant as CEO C.C. Wei highlighted a global shortage of advanced wafers. The company announced an additional $100 billion investment in its US operations.",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
+      "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about \u201cmaterial weaknesses\u201d in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -378,13 +371,13 @@
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.56",
-      "chg": -1.03
+      "val": "\u20b9nan",
+      "chg": NaN
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.96",
-      "chg": -0.03
+      "val": "\u20b992.98",
+      "chg": 0.79
     }
   ],
   "history": {
@@ -569,8 +562,8 @@
         117.13,
         109.92
       ],
-      "dma50": 114.69,
-      "dma200": 121.96
+      "dma50": 114.93,
+      "dma200": 122.06
     },
     "HAL": {
       "dates": [
@@ -1029,8 +1022,8 @@
         11579.0,
         12625.0
       ],
-      "dma50": 12287.3,
-      "dma200": 13126.26
+      "dma50": 12262.12,
+      "dma200": 13124.28
     },
     "NTPC": {
       "dates": [
