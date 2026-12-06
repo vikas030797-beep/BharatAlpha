@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "05 Dec 2026, 10:57 AM IST",
+  "updated_at_ist": "06 Dec 2026, 10:57 AM IST",
   "market_total_listed": 5773,
   "my_holdings": [],
   "prices": {
@@ -21,7 +21,7 @@
       "chg": -0.24
     },
     "GOLDBEES": {
-      "cmp": NaN,
+      "cmp": 102.56,
       "high52": 148.14,
       "low52": 99.88
     },
@@ -76,7 +76,7 @@
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": NaN,
+      "cmp": 13521.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
@@ -121,206 +121,207 @@
   },
   "news": [
     {
-      "title": "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
-      "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency",
+      "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+      "summary": "",
       "source": "Economic Times Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Wall Street\u2019s 23-hour trading shift: What it means for investors and the risks ahead",
-      "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night.",
-      "source": "Economic Times Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Sebi's new CAS rules kick in December 7: Here's what F&amp;O traders should know",
-      "summary": "From December 7, expiring stock and index F&amp;O contracts will be settled using volume-weighted average prices (VWAP) calculated during the 3 pm\u20133:30 pm trading window, instead of closing auction prices.",
-      "source": "Economic Times Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Fed rate hike seen next week, with two on tap in 2027",
-      "summary": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market decline, which raises con",
+      "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+      "summary": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria.",
+      "source": "Economic Times Markets",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
+      "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+      "summary": "",
       "source": "Economic Times Markets",
       "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
+      "summary": "According to data from Vested Finance, 11 S&amp;P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
+      "source": "Economic Times Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
+      "source": "Economic Times Markets",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "5 world market themes for the week ahead",
-      "summary": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries, including cryptocurrencies and banking.",
+      "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
       "source": "Economic Times Markets",
       "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
-      "sentiment": "Watch",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Information Technology"
       ]
     },
     {
-      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-      "summary": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges",
-      "source": "Economic Times Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-      "sentiment": "Caution",
+      "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
+      "summary": "Stock market outlook: The Indian stock market witnessed volatility throughout the week but managed to close with marginal gains, suggesting a consolidation phase after November's strong rally.",
+      "source": "Livemint Markets",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
-      "title": "Gold price prediction: Why UBS forecast note cut 2026 target to  \u20b91.27 lakh/10 gms but still bullish for long-term",
-      "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at $5,000 an ounce and raised longer-term projec",
+      "title": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+      "summary": "Gold Price Today, 6 December 2026: The MCX gold rate today in India is  \u20b91,30,159 per 10 gm, around  \u20b911,000 above the 15-month low of  \u20b91,19,110",
+      "source": "Livemint Markets",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Best 3 stocks to buy under  \u20b9100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
+      "summary": "Stock market prediction: The immediate support for the Nifty 50 index is at 62,500\u201363,000, says Sumeet Bagadia of Choice Broking",
+      "source": "Livemint Markets",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "China\u2019s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+      "summary": "After a humbling year of AI booms and busts, China\u2019s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+      "source": "Livemint Markets",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
+      "summary": "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's December 8-9 policy decision and US inflation d",
       "source": "Livemint Markets",
       "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Berkshire\u2019s stock after Buffett",
-      "summary": "Looking for an appealing conservative investment? BRK might, experts say, fit the bill.",
+      "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+      "summary": "The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only when every other option has failed.",
       "source": "Livemint Markets",
       "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
-      "summary": "Several companies have corporate actions scheduled for December 8\u201311, 2026, including CKK Retail Mart\u2019s 5:1 bonus issue, a Sukhjit Starch buyback, dividends from Steel City Securities and Patanjali Foods, stock splits, and Hindware\u2019s demerg",
-      "source": "Livemint Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
-      "summary": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter.",
-      "source": "Livemint Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+      "sentiment": "Caution",
       "sectors": [
         "Financial Services",
         "Automobiles"
       ]
     },
     {
-      "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
-      "summary": "Razorpay plans to use 63% of its  \u20b92,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets.",
-      "source": "Livemint Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Bitcoin\u2019s Rout Rattles Crypto\u2019s Pioneers and Wall Street Buyers",
-      "summary": "Bitcoin\u2019s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped prop",
-      "source": "Livemint Markets",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Jensen Huang's Nvidia stake shrinks by $52.5 million: Where did the missing 345,748 shares go?",
-      "summary": "Jensen Huang\u2019s direct Nvidia holdings fell by 345,748 shares, worth about $52.5 million at Wednesday\u2019s closing price. SEC filings do not explain the difference, and the tax-related share withholding disclosed in September was much smaller. ",
+      "title": "SpiceJet posts  \u20b91,843 crore FY26 loss; auditor flags doubts over airline's survival",
+      "summary": "SpiceJet reported a  \u20b91,842.8 crore loss for FY26, reversing the previous year\u2019s profit, as revenue fell 12.3%. Its auditor disclaimed an opinion, citing doubts about the airline\u2019s ability to continue operating amid recurring losses, liquid",
       "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/jensen-huangs-nvidia-stake-shrinks-by-52-5-million-where-did-the-missing-345-748-shares-go-11796444979198.html",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html",
       "sentiment": "Watch",
       "sectors": [
+        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "After 122 \u2018I don\u2019t know\u2019 responses Nvidia CEO Jensen Huang to face House Intelligence Committee grilling on December 10",
-      "summary": "Nvidia CEO Jensen Huang will testify at a classified House Intelligence Committee hearing on December 10, marking his third appearance before US lawmakers in less than two weeks. The release of a 253-page transcript has revealed fresh detai",
+      "title": "Elon Musk asks X users to use X Money, says service is \u2018post-quantum\u2019 ready amid NSA\u2019s advisory | Details",
+      "summary": "Elon Musk has praised X Money's security after the payment service claimed post-quantum readiness, as the NSA warns of emerging threats to conventional encryption from advances in AI and quantum computing.",
       "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/after-122-i-don-t-know-responses-nvidia-ceo-jensen-huang-to-face-house-intelligence-committee-grilling-on-december-10-11796446549594.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
-      "summary": "Scale AI spokesperson Joe Osborne said the restructuring is aimed at aligning the team with changing client demands.",
-      "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/scale-ai-layoffs-meta-backed-startup-cuts-dozens-of-jobs-in-frontier-data-team-amid-restructuring-11796444709847.html",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "SpiceJet suspends operations for 5 days: Aviation expert raises doubt over airline\u2019s survival",
-      "summary": "Aviation expert Sanat Kaul has questioned SpiceJet's survival prospects as the airline faces mounting financial and operational challenges. The DGCA has cut its permitted daily flights by nearly 70%, while the carrier seeks to raise  \u20b95,500",
+      "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
+      "summary": "In total, under the filing's assumed December 31, 2026 closing, the company expects Wolfe Herd's exit \u2014 including severance, stock, and healthcare \u2014 to cost roughly $5.7 million, a report claimed.",
       "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-suspends-operations-for-5-days-aviation-expert-raises-doubt-over-airline-s-survival-11796440662951.html",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html",
       "sentiment": "Watch",
       "sectors": [
-        "Capital Goods"
+        "Financial Services",
+        "Healthcare"
       ]
     },
     {
-      "title": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
-      "summary": "TSMC broke ground on its fifth Arizona chip plant as CEO C.C. Wei highlighted a global shortage of advanced wafers. The company announced an additional $100 billion investment in its US operations.",
+      "title": "Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage",
+      "summary": "As companies struggle to find skilled tradespeople, SpaceX President Gwynne Shotwell says welders and other specialised workers are earning more than entry-level engineers, highlighting a growing labour shortage in the US.",
       "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
-      "title": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
-      "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about \u201cmaterial weaknesses\u201d in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
+      "title": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions",
+      "summary": "Sherritt International Corp. struck a deal with creditors for C$50 million ($35 million) in emergency financing as the troubled Canadian nickel and cobalt producer battles a liquidity crisis worsened by US sanctions on Cuba.",
       "source": "Livemint Companies",
-      "date": "Sat, 05 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://www.livemint.com/companies/sherritt-gets-c-50-million-lifeline-to-survive-cuba-sanctions-11796499381573.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "Microsoft\u2019s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+      "summary": "Microsoft\u2019s voluntary exit offer lets eligible employees in India, the US, UK and Canada leave with financial support and career-transition services. The potential pool is about 60,000, not confirmed job cuts. Deadlines are December 1 outsi",
+      "source": "Livemint Companies",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/microsofts-voluntary-buyout-offer-deadline-nears-end-for-us-employees-what-are-financial-benefits-who-is-eligible-11796488047464.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
       ]
     },
     {
@@ -371,8 +372,8 @@
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9nan",
-      "chg": NaN
+      "val": "\u20b9102.56",
+      "chg": -1.03
     },
     {
       "name": "USD/INR",
@@ -562,8 +563,8 @@
         117.13,
         109.92
       ],
-      "dma50": 114.93,
-      "dma200": 122.06
+      "dma50": 114.69,
+      "dma200": 121.96
     },
     "HAL": {
       "dates": [
@@ -1022,8 +1023,8 @@
         11579.0,
         12625.0
       ],
-      "dma50": 12262.12,
-      "dma200": 13124.28
+      "dma50": 12287.3,
+      "dma200": 13126.26
     },
     "NTPC": {
       "dates": [
