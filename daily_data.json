@@ -1,125 +1,147 @@
 {
-  "updated_at_ist": "07 Dec 2026, 09:51 AM IST",
+  "updated_at_ist": "07 Dec 2026, 10:47 AM IST",
   "market_total_listed": 5785,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1058.7,
+      "cmp": 1055.7,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -0.17
+      "chg": -0.48
     },
     "BEL": {
-      "cmp": 420.5,
+      "cmp": 419.45,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2032.2,
+      "cmp": 2031.2,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -0.82
+      "chg": -0.87
     },
     "GOLDBEES": {
-      "cmp": 105.44,
+      "cmp": 105.52,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5480.0,
+      "cmp": 5484.0,
       "high52": 5520.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1478.1,
+      "cmp": 1474.1,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 2.73
+      "chg": 2.43
     },
     "HDFCBANK": {
-      "cmp": 863.05,
+      "cmp": 859.75,
       "high52": 990.12,
       "low52": 669.2,
-      "chg": 0.11
+      "chg": -0.27
     },
     "HINDUNILVR": {
-      "cmp": 2221.0,
+      "cmp": 2216.7,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1655.7,
+      "cmp": 1646.9,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.44
+      "chg": -0.96
     },
     "INFY": {
-      "cmp": 1211.5,
+      "cmp": 1210.0,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 3.42
+      "chg": 3.3
     },
     "ITC": {
-      "cmp": 302.25,
+      "cmp": 301.95,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4119.5,
+      "cmp": 4117.5,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 0.23
+      "chg": 0.2
     },
     "M&M": {
-      "cmp": 3383.1,
+      "cmp": 3370.6,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13655.0,
+      "cmp": 13611.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 321.0,
+      "cmp": 321.1,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1329.0,
+      "cmp": 1338.4,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.94
+      "chg": -0.22
     },
     "RVNL": {
-      "cmp": 186.3,
+      "cmp": 186.0,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1124.0,
+      "cmp": 1122.8,
       "high52": 1212.84,
       "low52": 933.62,
-      "chg": -0.26
+      "chg": -0.36
     },
     "SUNPHARMA": {
-      "cmp": 1906.4,
+      "cmp": 1904.9,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2609.1,
+      "cmp": 2619.6,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 2.44
+      "chg": 2.93
     },
     "TITAN": {
-      "cmp": 4665.5,
+      "cmp": 4625.4,
       "high52": 5186.7,
       "low52": 3738.73
     }
   },
   "news": [
+    {
+      "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
+      "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
+      "summary": "When a stock closes above its VWAP, it means its closing price is higher than its volume-weighted average traded price during the day.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
     {
       "title": "Positive Breakout: These 7 stocks close above their 200 DMA",
       "summary": "\u200bSeven Nifty 500 stocks, including Tata Chemicals, Tata Motors and Infosys, closed above their respective 200-day moving averages on December 4, signalling a potential positive shift in their long-term price trends.",
@@ -133,7 +155,7 @@
       ]
     },
     {
-      "title": "Dow Jones Live Updates | US stocks begin 23-hour trading in new era for Wall Street",
+      "title": "US stocks begin 23-hour trading in new era for Wall Street: Dow Jones Live Updates",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Mon, 07 Dec 2026",
@@ -168,26 +190,27 @@
       ]
     },
     {
-      "title": "US stocks begin 23-hour trading in new era for Wall Street",
-      "summary": "US stocks initiated 23-hour trading sessions, aiming to help investors react more swiftly to news. Major exchanges like NYSE and Nasdaq expanded their trading hours to accommodate this change. Although initial trading volumes may be thin, a",
-      "source": "Economic Times Markets",
+      "title": "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
+      "summary": "H.G. Infra shares rose over 12% after the company emerged as the lowest bidder for a Madhya Pradesh power transmission project worth annual charges of  \u20b9154.69 crore. The company also completed a  \u20b9302.70 crore subsidiary stake sale. Q2 pro",
+      "source": "Livemint Markets",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/articleshow/136512924.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/hg-infra-shares-jump-12-after-emerging-as-l-1-bidder-for-m-p-project-stock-up-9-in-one-week-what-lies-ahead-11796616972117.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Construction"
+      ]
+    },
+    {
+      "title": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+      "summary": "IT stocks on today: The Nifty IT index climbed nearly 3% to 34,033, supported by strong buying across IT stocks. Mid-cap IT company LTM led the gains, with its shares surging as much as 6.47% to  \u20b94,536.30.",
+      "source": "Livemint Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Gold retreats from over two-week high; Fed decision in focus",
-      "summary": "Gold prices dipped by 0.8% to $3,759.57 per ounce after recently reaching a two-week peak, reflecting cautious investor sentiment. With the upcoming US Federal Open Market Committee meeting looming, analysts anticipate a 95% likelihood of a",
-      "source": "Economic Times Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-retreats-from-over-two-week-high-fed-decision-in-focus/articleshow/136512629.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Gold & Commodities"
       ]
     },
     {
@@ -238,25 +261,26 @@
       ]
     },
     {
-      "title": "Weak pricing power remains cement sector\u2019s Achilles heel",
-      "summary": "Price hikes have failed to sustain amid muted cement demand. Labour shortages, unseasonal rains and delayed execution of government projects hampered construction activity.",
-      "source": "Livemint Markets",
+      "title": "Kalpataru looks overseas to revive railway, water businesses",
+      "summary": "Combined revenue from the two businesses fell nearly 25% to  \u20b93,225 crore between FY23 and FY26, even as the company's overall revenue grew 66%. Power transmission and building construction drove much of this growth, together accounting for",
+      "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/cement-price-hikes-demand-in-india-11796538623074.html",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/companies/news/kalpataru-projects-revive-railway-water-businesses-growth-strategy-11796614686299.html",
+      "sentiment": "Bullish",
       "sectors": [
+        "Construction",
         "Power"
       ]
     },
     {
-      "title": "Stock recommendations for 7 December from MarketSmith India",
-      "summary": "MarketSmith India reveals its top stock recommendations for today, 7 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
-      "source": "Livemint Markets",
+      "title": "Polyhose India explores minority stake sale to raise up to $150 million",
+      "summary": "The Chennai-based industrial manufacturer will sound out private equity investors, including ChrysCapital, Multiples and Kedaara, as it looks to strengthen its domestic position and accelerate global expansion",
+      "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-7-december-from-marketsmith-india-11796445724304.html",
+      "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html",
       "sentiment": "Watch",
       "sectors": [
-        "Automobiles"
+        "Information Technology"
       ]
     },
     {
@@ -304,28 +328,6 @@
       ]
     },
     {
-      "title": "Herm\u00e8s to LV: India's uneven luxury ride",
-      "summary": "Herm\u00e8s is closing the gap with Louis Vuitton, while Chanel and Richemont have posted strong growth. But uneven profits and questions over price hikes are testing the industry's self-congratulatory narrative.",
-      "source": "Livemint Companies",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/herms-louis-vuitton-chanel-richemont-india-uneven-luxury-ride-11796487053000.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-      "summary": "AUSTRALIA-META-SOCIALMEDIA:Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-      "source": "Livemint Companies",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -353,33 +355,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,760.60",
-      "chg": 0.24
+      "val": "25,722.45",
+      "chg": 0.09
     },
     {
       "name": "SENSEX",
-      "val": "84,094.75",
-      "chg": 0.36
+      "val": "83,887.88",
+      "chg": 0.11
     },
     {
       "name": "BANK NIFTY",
-      "val": "63,991.60",
-      "chg": -0.2
+      "val": "63,846.25",
+      "chg": -0.42
     },
     {
       "name": "INDIA VIX",
-      "val": "15.11",
-      "chg": 0.35
+      "val": "15.14",
+      "chg": 0.55
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9105.44",
-      "chg": 2.81
+      "val": "\u20b9105.52",
+      "chg": 2.89
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.81",
-      "chg": 0.6
+      "val": "\u20b992.79",
+      "chg": 0.59
     }
   ],
   "history": {
@@ -426,8 +428,8 @@
         939.1,
         1092.85
       ],
-      "dma50": 1016.12,
-      "dma200": 985.48
+      "dma50": 1016.06,
+      "dma200": 985.47
     },
     "BEL": {
       "dates": [
@@ -472,8 +474,8 @@
         369.9,
         404.2
       ],
-      "dma50": 389.83,
-      "dma200": 412.36
+      "dma50": 389.81,
+      "dma200": 412.35
     },
     "BHARTIARTL": {
       "dates": [
@@ -518,8 +520,8 @@
         1973.7,
         2144.0
       ],
-      "dma50": 1964.33,
-      "dma200": 1887.12
+      "dma50": 1964.31,
+      "dma200": 1887.11
     },
     "GOLDBEES": {
       "dates": [
@@ -610,8 +612,8 @@
         4853.7,
         4760.0
       ],
-      "dma50": 4902.25,
-      "dma200": 4523.88
+      "dma50": 4902.33,
+      "dma200": 4523.9
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +658,8 @@
         1428.1,
         1332.9
       ],
-      "dma50": 1350.32,
-      "dma200": 1272.3
+      "dma50": 1350.24,
+      "dma200": 1272.28
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +704,8 @@
         692.8,
         821.8
       ],
-      "dma50": 760.45,
-      "dma200": 770.09
+      "dma50": 760.38,
+      "dma200": 770.08
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +750,8 @@
         1847.08,
         2074.2
       ],
-      "dma50": 1946.51,
-      "dma200": 2075.64
+      "dma50": 1946.42,
+      "dma200": 2075.62
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +796,8 @@
         1398.0,
         1608.9
       ],
-      "dma50": 1466.96,
-      "dma200": 1371.98
+      "dma50": 1466.79,
+      "dma200": 1371.93
     },
     "INFY": {
       "dates": [
@@ -840,7 +842,7 @@
         1158.46,
         1091.9
       ],
-      "dma50": 1097.79,
+      "dma50": 1097.76,
       "dma200": 1126.95
     },
     "ITC": {
@@ -886,8 +888,8 @@
         265.6,
         301.0
       ],
-      "dma50": 277.69,
-      "dma200": 285.3
+      "dma50": 277.68,
+      "dma200": 285.29
     },
     "LT": {
       "dates": [
@@ -932,8 +934,8 @@
         3871.7,
         4211.0
       ],
-      "dma50": 3913.98,
-      "dma200": 3940.77
+      "dma50": 3913.94,
+      "dma200": 3940.76
     },
     "M&M": {
       "dates": [
@@ -978,8 +980,8 @@
         2840.3,
         3509.0
       ],
-      "dma50": 3103.76,
-      "dma200": 3159.73
+      "dma50": 3103.51,
+      "dma200": 3159.67
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +1026,8 @@
         11397.0,
         13589.0
       ],
-      "dma50": 12316.6,
-      "dma200": 13118.25
+      "dma50": 12315.72,
+      "dma200": 13118.03
     },
     "NTPC": {
       "dates": [
@@ -1116,8 +1118,8 @@
         1164.9,
         1375.6
       ],
-      "dma50": 1266.38,
-      "dma200": 1316.69
+      "dma50": 1266.57,
+      "dma200": 1316.73
     },
     "RVNL": {
       "dates": [
@@ -1162,7 +1164,7 @@
         179.67,
         195.0
       ],
-      "dma50": 192.98,
+      "dma50": 192.97,
       "dma200": 238.23
     },
     "SBIN": {
@@ -1208,8 +1210,8 @@
         961.85,
         1156.0
       ],
-      "dma50": 1024.42,
-      "dma200": 1037.66
+      "dma50": 1024.4,
+      "dma200": 1037.65
     },
     "SUNPHARMA": {
       "dates": [
@@ -1254,7 +1256,7 @@
         1777.7,
         1900.0
       ],
-      "dma50": 1827.13,
+      "dma50": 1827.1,
       "dma200": 1830.74
     },
     "TCS": {
@@ -1284,7 +1286,7 @@
         3144.3,
         3060.42,
         3148.07,
-        2621.87,
+        2621.88,
         2383.91,
         2392.01,
         2461.41,
@@ -1300,8 +1302,8 @@
         2502.6,
         2342.7
       ],
-      "dma50": 2372.06,
-      "dma200": 2327.94
+      "dma50": 2372.27,
+      "dma200": 2328.0
     },
     "TITAN": {
       "dates": [
@@ -1346,8 +1348,8 @@
         4436.5,
         4700.0
       ],
-      "dma50": 4615.21,
-      "dma200": 4512.49
+      "dma50": 4614.41,
+      "dma200": 4512.29
     }
   },
   "corp_actions": {
@@ -1378,57 +1380,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -0.2,
-      "note": "Close 63,991.60 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.42,
+      "note": "Close 63,846.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 3.2,
-      "note": "Close 33,978.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": 3.02,
+      "note": "Close 33,919.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 0.4,
-      "note": "Close 28,067.25 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.72,
+      "note": "Close 28,155.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.83,
-      "note": "Close 30,086.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.98,
+      "note": "Close 30,134.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 0.48,
-      "note": "Close 49,446.95 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.27,
+      "note": "Close 49,341.65 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.17,
-      "note": "Close 36,964.60 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.13,
+      "note": "Close 36,979.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.33,
-      "note": "Close 9,393.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.23,
+      "note": "Close 9,402.75 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.26,
-      "note": "Close 12,259.25 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.06,
+      "note": "Close 12,235.20 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 52,
+    "score": 47,
     "label": "Neutral",
-    "nifty_chg": 0.24,
-    "bank_chg": -0.2,
-    "vix": 15.11
+    "nifty_chg": 0.09,
+    "bank_chg": -0.42,
+    "vix": 15.14
   }
 }
