@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "07 Dec 2026, 04:49 PM IST",
-  "market_total_listed": 5983,
+  "updated_at_ist": "07 Dec 2026, 08:47 PM IST",
+  "market_total_listed": 5991,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,72 +121,128 @@
   },
   "news": [
     {
-      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-      "summary": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty also experiencing significant growth. How",
+      "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+      "summary": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This IPO will feature about Rs 800 crore in new ",
       "source": "Economic Times Markets",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
-      "summary": "\u200bONGC, Coal India and eight other fundamentally strong companies feature among the top dividend-yield stocks, based on prices as of December 4, 2026.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "India bonds steady as traders await Fed decision",
-      "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields. A substantial bond supply of a",
-      "source": "Economic Times Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
-      "summary": "U.S. exchanges have introduced 23-hour weekday stock trading to give global investors greater access, but thinner overnight liquidity could mean wider spreads and more volatility. The shift also comes as markets weigh Nvidia-related concern",
-      "source": "Economic Times Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "India bonds seen rising as Treasury yields dip on weak US data",
-      "summary": "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data. The benchmark 6.94% 2036 India bond yield is expected to range between 7.28% and 7.32% on Monday. The Reserve Bank of I",
+      "title": "US stocks today: Nasdaq falls 1% at open as AI jitters linger; Tesla drops",
+      "summary": "The S&amp;P 500 and the Nasdaq opened lower on Monday as investors reassessed AI growth prospects ahead of the Federal Reserve's final monetary policy meeting of 2026, while Tesla slid",
       "source": "Economic Times Markets",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
       "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
+      "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Propstack inks pact with Knight Frank India to provide data on office, warehousing assets",
+      "summary": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory capabilities, facilitating deeper insight",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
+      "title": "India bonds track Treasuries higher, RBI cash infusion bets rise",
+      "summary": "The Indian bond market sees a rise in value fueled by decreasing Treasury yields and heightened investor interest. Amid ongoing inflation worries, the Reserve Bank of India adjusted its key policy rate and hinted at future liquidity measure",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+      "summary": "Tata Sons is exploring a mix of fresh shares and stake sales by group companies for its proposed IPO, potentially one of India's biggest ever. Tata Steel, Tata Motors Passenger Vehicles, Tata Power and Indian Hotels are among the firms appr",
+      "source": "Economic Times Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Tesla SpaceX shares tumble after merger talks collapse: What does it mean for Musk's business empire and investors?",
+      "summary": "Tesla shares fell 13% and SpaceX shares dropped 4% after the companies ended merger talks. Their special committees could not agree on key terms, including valuation, ending months of speculation about a deal.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?",
+      "summary": "MCX gold and silver fell on Monday after hitting intraday highs, though both metals extended their weekly gains. Weak US jobs data eased expectations for further Fed tightening in 2027, while investors awaited the central bank\u2019s policy deci",
+      "source": "Livemint Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
-      "summary": "Market experts identify five stocks, including Tata Motors CV, Cohance Lifesciences and BDL, with short-term upside potential of up to 20%, based on technical indicators and price patterns.",
-      "source": "Economic Times Markets",
+      "title": "GIC, Khazanah, LIC among investors looking at Oyo's  \u20b91,000 crore anchor book",
+      "summary": "The anchor book typically accounts for about 30% of the total net issue, meaning Oravel's anchor book could be worth about  \u20b91,000 crore.",
+      "source": "Livemint Markets",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/ipo/gic-khazanah-lic-investors-oyo-1-000-crore-anchor-book-11796640754624.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?",
+      "summary": "Indian stocks rose in the first session under SEBI\u2019s revised closing-auction rules, with the Sensex gaining 0.81% and the Nifty 50 rising 0.87%. The new framework changes auction timing, reference-price calculations and derivatives settleme",
+      "source": "Livemint Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Bitcoin's worst may be over? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
+      "summary": "Binance co-CEO Richard Teng believes bitcoin is nearing its bottom, dismissing quantum computing fears as unfounded rumours.",
+      "source": "Livemint Markets",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-nearing-bottom-binance-co-ceo-richard-teng-dismisses-quantum-fears-says-market-sell-off-may-be-ending-11796640186976.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Capital Goods",
+        "Automobiles"
       ]
     },
     {
@@ -202,129 +258,73 @@
       ]
     },
     {
-      "title": "Black Box stock jumps 15% on massive volume spike, 90% jump in 2026. Is another multibagger run coming?",
-      "summary": "Black Box shares surged 15% to a nearly six-month high, supported by trading volumes almost nine times the weekly average. The rally followed strong second-quarter results, with net profit up 30.6% and revenue up 22.2%.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/black-box-stock-jumps-15-on-massive-volume-spike-90-jump-in-2026-is-another-multibagger-run-coming-11796638173013.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Small-cap stock under  \u20b950 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
-      "summary": "Small-cap stock under  \u20b950: The pharma stock opened at  \u20b926.72 apiece on NSE today, as compared to previous close of  \u20b926.18 on Friday last week and touched an intraday high of  \u20b931.41 on December 7.",
-      "source": "Livemint Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Healthcare",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
-      "summary": "Multibagger defence stock: Apollo Micro Systems share price is trading around  \u20b9440, down  \u20b938 from the record high of  \u20b9478",
-      "source": "Livemint Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-apollo-micro-systems-retraces-8-from-record-high-opportunity-to-buy-experts-views-target-11796635454527.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
-      "summary": "PC Jeweller shares rose nearly 5% on 7 December, supported by rising gold prices, strong Q2 FY27 earnings, debt-free status and expansion plans. The company\u2019s net profit increased 58% year on year to  \u20b9330.66 crore, and it plans up to 100 n",
-      "source": "Livemint Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Up 4335% in one year! Multibagger NBFC stock hits 5% upper circuit for 19th straight session; do you own this share?",
-      "summary": "Circuit-to-circuit stock: Multibagger NBFC stock has been finding no seller since 9th November 2026",
-      "source": "Livemint Markets",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/up-4335-in-one-year-multibagger-nbfc-stock-hits-5-upper-circuit-for-19th-straight-session-do-you-own-this-share-11796630646659.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January 2027: Here\u2019s how much you will pay",
-      "summary": "Ashok Leyland's price hike of up to 2.5% from January 2027 could make select light commercial vehicles costlier by around  \u20b920,000 and heavy-duty trucks by over  \u20b91 lakh. The actual increase will vary by model and variant.",
+      "title": "Who is John Walsh? Why Accenture fired its Americas CEO after 40 years at the company and denied him severance benefits",
+      "summary": "Walsh\u2019s departure marks a sudden turn for a senior executive who had risen through multiple leadership positions at Accenture, including chief sales officer and chief operating officer, before taking charge of its Americas business in Septe",
       "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ashok-leyland-to-hike-commercial-vehicle-prices-by-up-to-2-5-from-january-2027-here-s-how-much-you-will-pay-11796638658469.html",
+      "url": "https://www.livemint.com/companies/people/who-is-john-walsh-why-accenture-fired-its-americas-ceo-after-40-years-at-the-company-and-denied-him-severance-benefits-11796653896811.html",
       "sentiment": "Watch",
       "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Who is Aditya Halwasiya? From  \u20b9159 cr Cupid deal to  \u20b920,500 cr fortune \u2014 Inside the 32-yr-old St Xavier\u2019s alum\u2019s rise",
+      "summary": "Entrepreneur Aditya Halwasiya\u2019s 34.71% stake in Cupid Limited was reportedly valued at nearly  \u20b920,500 crore on December 4, based on the company\u2019s closing share price. He joined Cupid\u2019s takeover in 2023, when shares were acquired at  \u20b9285 a",
+      "source": "Livemint Companies",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/who-is-aditya-halwasiya-from-159-cr-cupid-deal-to-20-500-cr-fortune-inside-the-32-yr-old-st-xavier-s-alum-s-rise-11796651521884.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "Supreme Court agrees to hear JSW Steel\u2019s plea over iron ore valuation",
-      "summary": "JSW Steel has sought relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in the state",
+      "title": "Who is Ajay Bhalwankar and why is he exiting as Sony Pictures Networks India makes  \u20b9556 cr profit in FY26",
+      "summary": "Sony Pictures Networks India content chief Ajay Bhalwankar will step down at the end of FY27 after more than a decade with the company. His exit comes after SPNI reported a 15.6% rise in net profit to  \u20b9556.1 crore in FY26.",
       "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html",
+      "url": "https://www.livemint.com/companies/people/who-is-ajay-bhalwankar-and-why-is-he-exiting-as-sony-pictures-networks-india-makes-556-cr-profit-in-fy26-11796652978681.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods"
+        "Capital Goods",
+        "Financial Services"
       ]
     },
     {
-      "title": "SpiceJet auditor resigns after flagging going-concern uncertainty and gaps in financial information for FY26",
-      "summary": "SpiceJet\u2019s statutory auditor has resigned after flagging gaps in financial records and uncertainty over the airline\u2019s ability to continue operations. The exit adds pressure on the cash-strapped carrier as it works to revive its business.",
+      "title": "SpiceJet crisis: \u2018Give us one more chance,\u2019 urges flight attendant, lauds airline for 'accessible travel\u2019, opportunities",
+      "summary": "As SpiceJet faces financial and operational challenges, one of its flight attendants has urged people to give the struggling airline another chance, citing the jobs and opportunities it provided and its role in making air travel more access",
       "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/spicejet-crisis-give-us-one-more-chance-urges-flight-attendant-lauds-airline-for-accessible-travel-opportunities-11796645961245.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Elon Musk\u2019s plan to merge Tesla and SpaceX falls apart as companies fail to reach agreement on valuation",
+      "summary": "Tesla and SpaceX have ended merger discussions after failing to agree on valuation and other key terms, a US filing revealed.",
+      "source": "Livemint Companies",
+      "date": "Mon, 07 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/elon-musk-s-plan-to-merge-tesla-and-spacex-falls-apart-as-companies-fail-to-reach-agreement-on-valuation-11796646749015.html",
+      "sentiment": "Caution",
+      "sectors": [
         "Automobiles"
       ]
     },
     {
-      "title": "Indian trading firms offering  \u20b92 crore salary packages to new IIT graduates in talent war with banks; check details",
-      "summary": "India\u2019s high-frequency trading firms are handing out salary packages as high as  \u20b92 crore each, to top engineering graduates from elite IITs, in a battle for top talent against financial institutions.&amp;nbsp;",
+      "title": "Tata Sons IPO: Report reveals Tata Steel, Tata Motors, Tata Power among group firms that could cash in on listing",
+      "summary": "Tata Sons is exploring stake sales by Tata Steel, Tata Power and other group firms as it prepares for a potentially record-breaking IPO.",
       "source": "Livemint Companies",
       "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
+      "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Who is Vishnu Mohandas? Malayali engineer leaves Google to build privacy-focused alternative to Google Photos",
-      "summary": "Vishnu Mohandas left his job at Google to build Ente, an open-source photo-storage platform that uses end-to-end encryption. The service aims to give users greater control over their photographs and prevent the company itself from accessing",
-      "source": "Livemint Companies",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/who-is-vishnu-mohandas-malayali-engineer-leaves-google-to-build-privacy-focused-alternative-to-google-photos-11796633932729.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Air India Group audit: Why was Air India Express official sacked? Engineering contracts, travel policy misuse flagged",
-      "summary": "One of the senior executives in the engineering department was reportedly axed on the grounds of a conflict of interest in awarding contracts, a report claimed.",
-      "source": "Livemint Companies",
-      "date": "Mon, 07 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/air-india-group-audit-why-was-air-india-express-official-sacked-engineering-contracts-travel-policy-misuse-flagged-11796628125539.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
+        "Power"
       ]
     },
     {
@@ -360,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "84,478.13",
-      "chg": 0.81
+      "val": "84,199.85",
+      "chg": 0.48
     },
     {
       "name": "BANK NIFTY",
@@ -1282,7 +1282,7 @@
         "19 Nov"
       ],
       "closes": [
-        3102.59,
+        3102.6,
         3144.3,
         3060.42,
         3148.07,
