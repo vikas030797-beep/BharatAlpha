@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "08 Dec 2026, 04:37 PM IST",
-  "market_total_listed": 5888,
+  "updated_at_ist": "08 Dec 2026, 08:46 PM IST",
+  "market_total_listed": 5883,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,11 +121,45 @@
   },
   "news": [
     {
-      "title": "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
-      "summary": "Nomura expects the Nifty to reach 28,000 by the end of 2027, implying around 9% upside from current levels. The brokerage is bullish on 10 sectors, including banks, telecom, power, pharmaceuticals and IT services. Here is a look at its pref",
+      "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
+      "summary": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI ambitions.",
       "source": "Economic Times Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
+      "summary": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting continued weakness across several market se",
+      "source": "Economic Times Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns",
+      "summary": "Fibe, formerly EarlySalary, will launch its Rs 1,418 crore IPO on December 10, offering investors an exit opportunity. Early backers, including Chiratae Ventures and Eight Roads, stand to earn returns of up to 10 times.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+      "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock\u2019s value. This decline follows a remarkable surge of over threefold since GQG'",
+      "source": "Economic Times Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
@@ -133,128 +167,141 @@
       ]
     },
     {
-      "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
-      "summary": "Nineteen Nifty Smallcap 250 stocks have reported rising profits for four consecutive quarters. Six companies with market capitalisations above Rs 30,000 crore lead the list.",
+      "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
+      "summary": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
       "source": "Economic Times Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Rupee closes at one-week high on foreign inflows, exporter hedging",
+      "summary": "The Indian rupee closed at its strongest level in a week, influenced by foreign buying of local stocks. Dollar sales from foreign banks increased, aiding the rupee alongside lower oil prices below $90 per barrel. Policymakers are considerin",
+      "source": "Economic Times Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
       "sentiment": "Bullish",
       "sectors": [
+        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "Indian bonds rally alongside Treasuries as oil slips",
-      "summary": "Declining crude oil prices and stronger US Treasuries are boosting confidence in Indian government bonds. The benchmark 10-year bond yield is nearing a two-week low, igniting optimism among investors. As traders keenly await the Federal Res",
-      "source": "Economic Times Markets",
+      "title": "Gold price forecast: Can MCX gold reclaim  \u20b91.50 lakh or fall towards  \u20b91 lakh after US Fed meeting? Experts' views",
+      "summary": "Gold price forecast: On Tuesday, gold prices extended their recovery as investors awaited the US Federal Reserve\u2019s interest rate decision. On the MCX, the February gold futures contract was trading at  \u20b91,30,192 per 10 grams, marking a gain",
+      "source": "Livemint Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Automobiles"
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Can Nvidia overcome mounting challenges to its AI growth story?",
-      "summary": "Nvidia faces mounting challenges from governance concerns, delayed regulatory filings and potential US export restrictions. Citi has cut its price target by 20%, even as it retains a Buy rating.",
-      "source": "Economic Times Markets",
+      "title": "Upcoming IPO: Aditya Creative Ornaments issue to open on Dec 9 \u2013 Price band, issue size, and bidding end date",
+      "summary": "Aditya Creativ Ornaments intends to use the proceeds from the IPO to strengthen its working capital position, expand manufacturing capabilities and upgrade its design infrastructure",
+      "source": "Livemint Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-overcome-mounting-challenges-to-its-ai-growth-story/slideshow/136551433.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipo-aditya-creative-ornaments-issue-to-open-on-dec-9-price-band-issue-size-and-bidding-end-date-11796735469686.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Capital Goods",
+        "Construction"
+      ]
+    },
+    {
+      "title": "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
+      "summary": "Adani Power shares: Bernstein has maintained its 'Outperform' rating on Adani Power, describing the recent correction in its share price as an opportunity to accumulate the stock ahead of the summer season.",
+      "source": "Livemint Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power",
         "Information Technology"
       ]
     },
     {
-      "title": "\u200bNomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
-      "summary": "Global brokerages see further gains for Indian equities in 2027, with Nifty targets ranging from 28,000 to 29,000. Here's what Nomura, Goldman Sachs, JPMorgan and others expect.",
-      "source": "Economic Times Markets",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nomura-goldman-sachs-jpmorgan-set-nifty-targets-for-2027-how-much-upside-do-they-see/slideshow/136549030.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Tesla-SpaceX merger talks collapse: $168 billion wiped out in record stock rout; what's next for Elon Musk?",
-      "summary": "Tesla and SpaceX have scrapped merger talks over valuation disagreements, triggering a record $168 billion wipeout in Tesla\u2019s market value. The collapse renews focus on Tesla\u2019s standalone growth prospects in electric vehicles, robotics, aut",
-      "source": "Economic Times Markets",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Gold price at  \u20b91.30 lakh ahead of US Fed meeting: Is the rally real or is a crash to coming? Strategy for investors",
-      "summary": "Gold and silver investors face uncertainty as prices swing and US interest-rate expectations, the dollar and demand shape the outlook. DSP Mutual Fund is buying both metals in stages as prices fall, while Angel One sees scope for a short-te",
+      "title": "Traders raise a toast to return of VWAP with sharply higher options transactions",
+      "summary": "After regulators restored VWAP settlement for derivatives expiry days, index options trading rose sharply. Tuesday\u2019s volume reached 47.36 crore contracts, 32% above the average during the CAS period, signaling renewed participation and conf",
       "source": "Livemint Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-price-at-rs-1-30-lakh-ahead-of-us-fed-meeting-is-the-rally-real-or-is-a-crash-to-coming-strategy-for-investors-11796722720035.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Fibe IPO opens on December 10: Price band, issue size, key dates and 5 things investors should know about mainboard IPO",
-      "summary": "Social Worth Technologies, which operates the Fibe digital lending platform, will open its  \u20b91,418.81 crore IPO on December 10. The issue comprises a  \u20b9750.42 crore fresh issue and a  \u20b9668.39 crore offer for sale, with shares priced at  \u20b917",
-      "source": "Livemint Markets",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/fibe-ipo-opens-on-december-10-price-band-issue-size-key-dates-and-5-things-investors-should-know-about-mainboard-ipo-11796725934624.html",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/traders-raise-a-toast-to-return-of-vwap-with-sharply-higher-options-transactions-11796732410642.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
-      "summary": "Ahead of the US Fed meeting, jewellery stocks in India rise up to 3.50% on Tuesday",
+      "title": "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
+      "summary": "India\u2019s Nifty 50 has recovered sharply from a 2026 low, narrowing its year-to-date decline to 0.76% after a 13.44% November gain. Foreign investors have resumed buying, while major brokerages expect stronger earnings and further index gains",
       "source": "Livemint Markets",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-eyes-positive-2026-close-after-sharp-november-recovery-how-close-is-dalal-street-to-a-comeback-11796737767063.html",
       "sentiment": "Bullish",
       "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Castrol India open offer: Will Sebi intervene in  \u20b911.50 dividend deduction case? All about case and who raised it",
+      "summary": "Castrol India open offer: Securities and Exchange Board of India (SEBI) is reportedly considering intervention in Castrol India's open offer over the acquirers' decision to deduct  \u20b911.50 per share as dividend from the offer price.",
+      "source": "Livemint Markets",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/castrol-india-open-offer-will-sebi-intervene-in-11-50-dividend-deduction-case-all-about-case-and-who-raised-it-11796732764496.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "TTK Prestige looks to cook up a comeback with  \u20b9500-crore makeover",
+      "summary": "The investment comes after a challenging period for the legacy brand, which has faced shifting consumer preferences, competition from more agile new companies and a generational leadership transition.",
+      "source": "Livemint Companies",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://www.livemint.com/companies/ttk-prestige-looks-to-cook-up-a-comeback-with-500-crore-makeover-cookware-applainces-investment-11796727389899.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
         "Consumer Services"
       ]
     },
     {
-      "title": "Cupid CMD, St Xavier's alumnus Aditya Kumar Halwasiya's  \u20b9159 crore becomes  \u20b920,000 crore in just 3 years; here's how",
-      "summary": "The story is about the 32-year-old Aditya Kumar Halwasiya, a St Xavier's College, Kolkata alumnus who took control of condom and healthcare products maker Cupid Limited along with Columbia Petro Chem in September 2023.",
-      "source": "Livemint Markets",
+      "title": "Mukesh Ambani\u2019s Reliance takes Brylcreem beyond hair styling: What its new grooming range for men includes",
+      "summary": "The move comes amid changing consumer preferences in India's men's grooming market, where evolving lifestyles and daily routines are driving demand for a broader range of personal care products.",
+      "source": "Livemint Companies",
       "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/cupid-cmd-st-xaviers-alumnus-aditya-kumar-halwasiyas-159-crore-becomes-20-000-crore-in-just-3-years-heres-how-11796721457446.html",
+      "url": "https://www.livemint.com/companies/news/mukesh-ambani-s-reliance-takes-brylcreem-beyond-hair-styling-what-its-new-grooming-range-for-men-includes-11796735335849.html",
       "sentiment": "Watch",
       "sectors": [
+        "Automobiles",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Atomberg bets beyond fans as it heads into  \u20b91,330-crore IPO",
+      "summary": "Atomberg is entering the public markets with a  \u20b91,330-crore IPO, betting on water purifiers, regional expansion and its growing B2B business to reduce dependence on fans and mixer-grinders.&amp;nbsp;",
+      "source": "Livemint Companies",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Delhi HC reserves order on Sunbird\u2019s $8 mn claim against cash-strapped SpiceJet",
+      "summary": "Sunbird told the court that SpiceJet was on the verge of insolvency, pointing to the airline's deteriorating financial position as it sought to recover nearly $8 million in outstanding dues.",
+      "source": "Livemint Companies",
+      "date": "Tue, 08 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/delhi-hc-reserves-order-on-sunbird-s-8-mn-claim-against-cash-strapped-spicejet-11796732957208.html",
+      "sentiment": "Bullish",
+      "sectors": [
         "Capital Goods",
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Jio Platforms shares up 25% from IPO price; HDFC Securities sees further 20% returns with buy rating; check target price",
-      "summary": "Jio Platforms share price target: HDFC Securities has initiated coverage on Jio Platforms, with a buy rating. The brokerage has set the stock price target at  \u20b91,676. At CMP, Jio Platforms shares are up 25 per cent from IPO price of  \u20b91,119",
-      "source": "Livemint Markets",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-25-from-ipo-price-hdfc-securities-sees-further-20-returns-with-buy-rating-check-target-price-11796723254903.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Telecommunication"
-      ]
-    },
-    {
-      "title": "How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets",
-      "summary": "Indian investors are watching the Fed for clues about how long interest rates will stay high. Higher US rates could pressure the rupee, foreign flows and Sensex and Nifty valuations, though domestic investment and fundamentals may provide s",
-      "source": "Livemint Markets",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/how-us-fed-rate-hike-decision-will-impact-sensex-nifty-what-recent-fomc-outcomes-suggest-for-indian-stock-markets-11796718567623.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
+        "Information Technology"
       ]
     },
     {
@@ -276,51 +323,6 @@
       "date": "Tue, 08 Dec 2026",
       "url": "https://www.livemint.com/companies/news/who-is-sunil-kumar-meet-ongc-s-new-chairman-the-first-executive-director-to-rise-directly-to-the-top-post-11796719169591.html",
       "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Delhi HC allows intervenors to participate in ANI-OpenAI copyright matter",
-      "summary": "A division bench allowed the intervention application in the dispute involving the use of published news content by ANI to train ChatGPT's artificial intelligence models.",
-      "source": "Livemint Companies",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/delhi-hc-ani-openai-copyright-matter-digital-news-content-11796716483019.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "From Jensen Huang to John Walsh: These are the top company execs embroiled in workplace relationship controversies",
-      "summary": "From Accenture's John Walsh to Nestl\u00e9's Laurent Freixe and Astronomer's Andy Byron, several high-profile corporate leaders have faced investigations, resignations or dismissals over undisclosed workplace relationships and alleged violations",
-      "source": "Livemint Companies",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/from-jensen-huang-to-john-walsh-these-are-the-top-company-execs-embroiled-in-workplace-relationship-controversies-11796718697085.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Masters\u2019 Union University placements 2026: 4 students get  \u20b91 cr salary package offers; Swiggy, Zomato among top firms",
-      "summary": "Four students from Masters' Union University received salary offers exceeding  \u20b91 crore, while the graduating batch recorded an average annual compensation of  \u20b933.24 lakh. Technology and consumer-tech companies accounted for 66% of the off",
-      "source": "Livemint Companies",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/companies/masters-union-university-placements-2026-4-students-get-1-cr-salary-package-offers-swiggy-zomato-among-top-firms-11796715471897.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Who is Balagopal Kunduvara, aviation veteran named Air India\u2019s new Group Chief Financial Officer-designate?",
-      "summary": "Air India has named former Singapore Airlines and Garuda Indonesia finance executive Balagopal Kunduvara Group CFO-designate. He will succeed Sanjay Sharma as the carrier pursues cost cuts and operational improvements amid mounting losses a",
-      "source": "Livemint Companies",
-      "date": "Tue, 08 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/who-is-balagopal-kunduvara-aviation-veteran-named-air-india-s-new-group-chief-financial-officerdesignate-11796716233001.html",
-      "sentiment": "Caution",
       "sectors": [
         "Financial Services"
       ]
@@ -358,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "84,406.94",
-      "chg": -0.08
+      "val": "84,539.02",
+      "chg": 0.07
     },
     {
       "name": "BANK NIFTY",
