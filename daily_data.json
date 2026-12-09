@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "09 Dec 2026, 03:56 PM IST",
-  "market_total_listed": 5885,
+  "updated_at_ist": "09 Dec 2026, 05:19 PM IST",
+  "market_total_listed": 5850,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,29 @@
   },
   "news": [
     {
+      "title": "Investors pile into Adani\u2019s latest retail bond sale on first day",
+      "summary": "Adani Enterprises\u2019 latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company\u2019s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher retu",
+      "source": "Economic Times Markets",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
+      "summary": "The Indian rupee closed nearly flat as foreign portfolio flows influenced its movement during the session. Notable dollar sales supported the rupee early on, while equity outflows diminished gains later in the day. Market participants displ",
+      "source": "Economic Times Markets",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Oyo\u2019s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
       "summary": "",
       "source": "Economic Times Markets",
@@ -165,25 +188,39 @@
       ]
     },
     {
-      "title": "Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
-      "summary": "Investors who held on to some of 2025's biggest stock market winners continued to reap rewards in 2026. Thirteen stocks that delivered multibagger or near-multibagger returns last year remained in positive territory as of December 7. Sigma ",
-      "source": "Economic Times Markets",
+      "title": "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?",
+      "summary": "Eternal stock opened at  \u20b9382 apiece on NSE today, as compared to previous close of  \u20b9379.40 on Tuesday and touched an intraday high of  \u20b9405.65 on December 9.",
+      "source": "Livemint Markets",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/double-the-riches-13-stocks-that-delivered-multibagger-like-returns-in-2025-gain-up-to-463-in-2026/slideshow/136583343.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Information Technology",
+        "Automobiles"
       ]
     },
     {
-      "title": "SAT orders Sebi to share additional documents with Jane Street",
-      "summary": "SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently req",
-      "source": "Economic Times Markets",
+      "title": "Reliance Industries shares: Why Morgan Stanley, Goldman Sachs, Jefferies are bullish on Mukesh Ambani-led RIL stock?",
+      "summary": "Reliance Industries shares fell on Wednesday, but Morgan Stanley, Goldman Sachs and Jefferies maintained Buy or Overweight ratings. They see energy and telecom as growth drivers, while competition and a slower retail recovery remain risks.",
+      "source": "Livemint Markets",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-shares-why-morgan-stanley-goldman-sachs-jefferies-are-bullish-on-mukesh-ambani-led-ril-stock-11796809087011.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods"
+        "Telecommunication",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Bitcoin\u2019s Quantum nightmare: Why is Michael Burry calling it \u2018rat poison\u2019 while shorting Palo Alto &amp; CrowdStrike?",
+      "summary": "Michael Burry renews his Bitcoin criticism, invoking Charlie Munger's 'rat poison' remark as he bets against Palo Alto Networks and CrowdStrike.",
+      "source": "Livemint Markets",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://www.livemint.com/market/cryptocurrency/bitcoins-quantum-nightmare-why-is-michael-burry-calling-it-rat-poison-while-shorting-palo-alto-crowdstrike-11796809146262.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "FMCG"
       ]
     },
     {
@@ -222,105 +259,70 @@
       ]
     },
     {
-      "title": "Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale",
-      "summary": "Nomura expects higher government investment to support defence and infrastructure stocks, naming HAL, BEL and GE Vernova T&amp;amp;D India as Buy picks. It raised HAL\u2019s target price and forecasts earnings growth across the three companies, ",
-      "source": "Livemint Markets",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
-      ]
-    },
-    {
-      "title": "Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets",
-      "summary": "Top stocks to buy: Jefferies has recommended buy rating on Fortis Healthcare, Tata Consumer Products, Start Health, and UPL Ltd with an upside potential of 21 per cent.",
-      "source": "Livemint Markets",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Healthcare",
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Shukra Medtech shares near record high after JV with South Korean company; should you buy? Target price, stop-loss",
-      "summary": "Shukra Medtech share price today opened with an upside gap at  \u20b9103 and touched an intraday high of  \u20b9104.62, close to its existing recrod high of  \u20b9107.37",
-      "source": "Livemint Markets",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/shukra-medtech-shares-near-record-high-after-jv-with-south-korean-company-should-you-buy-target-price-stoploss-11796801449327.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "PhonePe's changing business mix offers investors a new IPO story",
-      "summary": "The fintech turned profitable in H1 FY27 as lending and merchant services gained ground, reducing payments' share of revenue ahead of its proposed public listing.",
+      "title": "Volkswagen to spend \u20ac3.5 billion on 7,500 job cuts, plans to eliminate 100,000 positions by 2030",
+      "summary": "The German automaker plans to cut around 15,000 jobs in the near term through severance and early-retirement programmes, while targeting \u20ac31 billion in savings amid intensifying competition from Chinese electric vehicle makers",
       "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/volkswagen-to-spend-3-5-billion-on-7-500-job-cuts-plans-to-eliminate-100-000-positions-by-2030-11796813752787.html",
+      "sentiment": "Watch",
       "sectors": [
         "Automobiles"
       ]
     },
     {
-      "title": "Delhi HC rejects Novo Nordisk's plea to stop Torrent from manufacturing oral semaglutide",
-      "summary": "Novo has also filed a separate case against Dr Reddy's Laboratories over its oral semaglutide formulation.",
+      "title": "Who is Laxmi Prasad Palaypu? Meet the US investor eyeing a  \u20b930,143 crore SpiceJet turnaround",
+      "summary": "US-based investor Laxmi Prasad Palaypu is exploring a \u20ac3-billion ( \u20b930,143 crore) investment in SpiceJet through Cow Group's Vision 180 turnaround plan, which envisages a substantial stake, debt restructuring and fleet expansion to 180 airc",
       "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/who-is-laxmi-prasad-palaypu-meet-the-us-investor-eyeing-a-30-143-crore-spicejet-turnaround-11796812780557.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "When the RBI read Bandhan Bank the riot act",
+      "summary": "In 2023, the RBI raised a number of concerns about the working of the first microfinance entity to become a universal bank in India. This excerpt from \u2018Faith, Fiefdom and Fall\u2019 goes behind the scenes of that moment, pointing to the fault li",
+      "source": "Livemint Companies",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/bandhan-bank-inside-the-vault-of-a-banking-empire-11796807835721.html",
+      "sentiment": "Caution",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Tata Sons IPO listing: Who are Saurabh Agrawal and Ankur Verma? Meet key men leading the highly-awaited issue process",
-      "summary": "Tata Sons Group CFO Saurabh Agrawal and Chief Strategy Officer Ankur Verma are in focus as the holding company prepares for its proposed IPO. Both bring around two decades of experience in investment banking, capital markets and corporate s",
+      "title": "Vevo shutting down after 17 years: Why is it closing? Will music videos disappear from YouTube? What happens next?",
+      "summary": "Vevo is winding down operations in 2027. Will its music videos disappear from YouTube? Here's what the shutdown means for artists and fans.",
       "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/vevo-shutting-down-after-17-years-why-is-it-closing-will-music-videos-disappear-from-youtube-what-happens-next-11796812856083.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Information Technology",
+        "Automobiles"
       ]
     },
     {
-      "title": "After Zerodha co-founder Nikhil Kamath abandons plan for Startup City, Karnataka, TN, Andhra leaders welcome investor",
-      "summary": "Karnataka, Andhra Pradesh, Bihar and Tamil Nadu have invited Zerodha co-founder Nikhil Kamath to set up his proposed Startup City in their states, offering land, regulatory support and access to their startup ecosystems.",
+      "title": "Mint Explainer | Why Amazon is pulling back its Kindle ebook business in India",
+      "summary": "After nearly 15 years, Amazon is ending Kindle Unlimited and Prime Reading in India, raising costs and complicating access for readers while opening opportunities for rival platforms.",
       "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/after-zerodha-co-founder-nikhil-kamath-abandons-plan-for-startup-city-karnataka-tn-andhra-leaders-welcome-investor-11796801045190.html",
+      "url": "https://www.livemint.com/companies/news/mint-explainer-why-amazon-is-pulling-back-its-kindle-ebook-business-in-india-11796805909686.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Suryakumar Yadav buys stake in The Sweet Change as startup raises  \u20b97.5 crore: \u2018I felt an immediate connection\u2019",
-      "summary": "Suryakumar Yadav has invested in The Sweet Change, which raised  \u20b97.5 crore in a pre-Series A round to expand online and in-store sales and marketing.",
+      "title": "Audi layoffs: Volkswagen\u2019s luxury arm plans 12,500 more job cuts, 20% pay reduction amid weak demand",
+      "summary": "While management claimed that the sweeping overhaul is about the automaker's \u201ceconomic existence,\u201d employee unions have pushed back sharply, arguing that workers are not \u201cthe repair shop for management mistakes.\u201d",
       "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/suryakumar-yadav-buys-stake-in-the-sweet-change-as-startup-raises-7-5-crore-i-felt-an-immediate-connection-11796797703444.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Microsoft: Manager convinces employee to quit with 8 months\u2019 pay; Reddit says, \u2018You are a flight risk\u2019",
-      "summary": "A Microsoft employee who accepted a voluntary exit offer worth eight months\u2019 pay reconsidered before the withdrawal deadline. Their manager cited performance pressure and a bell-curve review system, leaving the employee unsure whether to st",
-      "source": "Livemint Companies",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/microsoft-manager-convinces-employee-to-quit-with-8-months-pay-reddit-says-you-are-a-flight-risk-11796793841343.html",
+      "url": "https://www.livemint.com/companies/news/audi-layoffs-volkswagen-s-luxury-arm-plans-12-500-more-job-cuts-20-pay-reduction-amid-weak-demand-11796811140806.html",
       "sentiment": "Watch",
       "sectors": [
-        "Capital Goods",
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
@@ -376,8 +378,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.52",
-      "chg": -0.22
+      "val": "\u20b992.48",
+      "chg": -0.27
     }
   ],
   "history": {
