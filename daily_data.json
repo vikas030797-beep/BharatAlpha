@@ -1,125 +1,136 @@
 {
-  "updated_at_ist": "09 Dec 2026, 10:09 AM IST",
+  "updated_at_ist": "09 Dec 2026, 10:56 AM IST",
   "market_total_listed": 5885,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1090.2,
+      "cmp": 1091.0,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": 0.21
+      "chg": 0.3
     },
     "BEL": {
-      "cmp": 414.95,
+      "cmp": 415.15,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2058.1,
+      "cmp": 2041.5,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 1.21
+      "chg": 0.36
     },
     "GOLDBEES": {
-      "cmp": 105.7,
+      "cmp": 105.12,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5527.0,
+      "cmp": 5524.0,
       "high52": 5561.5,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1588.2,
+      "cmp": 1569.3,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 2.12
+      "chg": 0.93
     },
     "HDFCBANK": {
-      "cmp": 862.35,
+      "cmp": 862.0,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": -0.98
+      "chg": -1.02
     },
     "HINDUNILVR": {
-      "cmp": 2223.6,
+      "cmp": 2208.3,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1672.2,
+      "cmp": 1667.4,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 1.21
+      "chg": 0.93
     },
     "INFY": {
-      "cmp": 1242.7,
+      "cmp": 1238.8,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 1.12
+      "chg": 0.78
     },
     "ITC": {
-      "cmp": 301.35,
+      "cmp": 301.4,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4189.7,
+      "cmp": 4152.0,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 0.71
+      "chg": -0.2
     },
     "M&M": {
-      "cmp": 3358.5,
+      "cmp": 3352.3,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13531.0,
+      "cmp": 13495.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 324.1,
+      "cmp": 321.95,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1316.7,
+      "cmp": 1313.7,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.78
+      "chg": -1.02
     },
     "RVNL": {
-      "cmp": 188.55,
+      "cmp": 187.17,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1132.2,
+      "cmp": 1127.5,
       "high52": 1212.84,
       "low52": 933.62,
-      "chg": 0.82
+      "chg": 0.38
     },
     "SUNPHARMA": {
-      "cmp": 1915.1,
+      "cmp": 1918.3,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2692.4,
+      "cmp": 2690.0,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 0.95
+      "chg": 0.86
     },
     "TITAN": {
-      "cmp": 4834.7,
+      "cmp": 4801.5,
       "high52": 5186.7,
       "low52": 3738.73
     }
   },
   "news": [
+    {
+      "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+      "summary": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece",
+      "source": "Economic Times Markets",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
     {
       "title": "Waaree Energies among 3 stocks showing White Marubozu Pattern",
       "summary": "Three Nifty 200 stocks, including Polycab India, Waaree Energies and Voltas, featured on StockEdge's White Marubozu bullish scanner on December 9, indicating strong buying momentum during the trading session.",
@@ -178,14 +189,25 @@
       ]
     },
     {
-      "title": "Negative Breakout: These 4 stocks closed below their 200 DMA",
-      "summary": "Four Nifty 500 stocks, including Gillette India, Bharat Electronics and LT Foods, closed below their respective 200-day moving averages on December 8, signalling a potential weakening in their long-term price trends.",
-      "source": "Economic Times Markets",
+      "title": "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
+      "summary": "Eternal share price target: Eternal shares have outperformed the markets, surging 60 per cent in the past six months. Analyst has recommended buy rating on Eternal stock for a target price of  \u20b9475.",
+      "source": "Livemint Markets",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dma/slideshow/136578616.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-new-52-week-high-stock-up-60-in-6-months-whats-driving-the-rally-should-you-buy-sell-or-hold-11796791800820.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Ola Electric shares jump 8% after brutal losing streak: Can this EV stock recover from its 80% crash from record high?",
+      "summary": "Ola Electric shares rebounded more than 8% after two sessions of losses, but the company faces falling registrations and market share, strong competition, and concerns about cash generation.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Wed, 09 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/ola-electric-shares-jump-8-after-brutal-losing-streak-can-this-ev-stock-recover-from-its-80-crash-from-record-high-11796790740918.html",
       "sentiment": "Watch",
       "sectors": [
-        "Capital Goods"
+        "Automobiles"
       ]
     },
     {
@@ -235,27 +257,14 @@
       ]
     },
     {
-      "title": "Indian shares set for positive start ahead of Fed rate decision",
-      "summary": "The US Federal Reserve is widely expected to raise rates by 25 basis points early Thursday India time and again in the first quarter of 2027, as it aims to rein in inflation that is nearly twice its 2% target.",
-      "source": "Livemint Markets",
+      "title": "Warren Buffett\u2019s son recalls how the billionaire was like a father, says he always returned home in time for dinner",
+      "summary": "In a New York Times essay, Peter Buffett recalls growing up with the billionaire investor, describing a childhood shaped by family, modest living, and values rather than wealth, while reflecting on his father's philosophy of philanthropy.",
+      "source": "Livemint Companies",
       "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision-11796783328743.html",
+      "url": "https://www.livemint.com/companies/people/warren-buffett-s-son-recalls-how-the-billionaire-was-like-a-father-says-he-always-returned-home-in-time-for-dinner-11796791584774.html",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus",
-      "summary": "Mixed global signals point to a cautious start for the Sensex and Nifty. Business updates include Aster Hospitals\u2019 planned Kerala facility, GQG Partners\u2019 Adani Power stake sale, major real estate and infrastructure investments, and corporat",
-      "source": "Livemint Markets",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction",
-        "Power"
+        "Financial Services"
       ]
     },
     {
@@ -315,17 +324,6 @@
       ]
     },
     {
-      "title": "Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report",
-      "summary": "Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&amp;nbsp;according to the report",
-      "source": "Livemint Companies",
-      "date": "Wed, 09 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -353,33 +351,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,968.35",
-      "chg": 0.13
+      "val": "25,893.10",
+      "chg": -0.16
     },
     {
       "name": "SENSEX",
-      "val": "84,829.22",
-      "chg": 0.5
+      "val": "84,535.18",
+      "chg": 0.15
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,297.80",
-      "chg": 0.22
+      "val": "64,088.25",
+      "chg": -0.11
     },
     {
       "name": "INDIA VIX",
-      "val": "14.57",
-      "chg": 0.97
+      "val": "14.74",
+      "chg": 2.17
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9105.70",
-      "chg": -0.38
+      "val": "\u20b9105.12",
+      "chg": -0.92
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.55",
-      "chg": -0.19
+      "val": "\u20b992.44",
+      "chg": -0.31
     }
   ],
   "history": {
@@ -426,7 +424,7 @@
         959.4,
         1122.0
       ],
-      "dma50": 1017.64,
+      "dma50": 1017.66,
       "dma200": 986.12
     },
     "BEL": {
@@ -472,7 +470,7 @@
         376.5,
         402.0
       ],
-      "dma50": 390.56,
+      "dma50": 390.57,
       "dma200": 412.11
     },
     "BHARTIARTL": {
@@ -518,8 +516,8 @@
         1989.9,
         2161.7
       ],
-      "dma50": 1974.04,
-      "dma200": 1887.84
+      "dma50": 1973.71,
+      "dma200": 1887.76
     },
     "GOLDBEES": {
       "dates": [
@@ -564,7 +562,7 @@
         112.53,
         102.21
       ],
-      "dma50": 113.93,
+      "dma50": 113.92,
       "dma200": 121.73
     },
     "HAL": {
@@ -610,8 +608,8 @@
         4855.0,
         4809.0
       ],
-      "dma50": 4915.37,
-      "dma200": 4530.75
+      "dma50": 4915.31,
+      "dma200": 4530.74
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +654,8 @@
         1434.0,
         1344.4
       ],
-      "dma50": 1364.3,
-      "dma200": 1274.07
+      "dma50": 1363.92,
+      "dma200": 1273.98
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +700,8 @@
         700.0,
         846.0
       ],
-      "dma50": 765.91,
-      "dma200": 769.82
+      "dma50": 765.9,
+      "dma200": 769.81
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +746,8 @@
         1880.47,
         2052.5
       ],
-      "dma50": 1959.24,
-      "dma200": 2074.94
+      "dma50": 1958.94,
+      "dma200": 2074.87
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +792,8 @@
         1387.4,
         1640.0
       ],
-      "dma50": 1473.54,
-      "dma200": 1373.23
+      "dma50": 1473.44,
+      "dma200": 1373.21
     },
     "INFY": {
       "dates": [
@@ -840,8 +838,8 @@
         1135.0,
         1098.0
       ],
-      "dma50": 1107.64,
-      "dma200": 1126.18
+      "dma50": 1107.56,
+      "dma200": 1126.16
     },
     "ITC": {
       "dates": [
@@ -932,8 +930,8 @@
         3939.9,
         4209.1
       ],
-      "dma50": 3925.82,
-      "dma200": 3941.28
+      "dma50": 3925.07,
+      "dma200": 3941.09
     },
     "M&M": {
       "dates": [
@@ -978,8 +976,8 @@
         2868.8,
         3545.0
       ],
-      "dma50": 3118.38,
-      "dma200": 3158.21
+      "dma50": 3118.25,
+      "dma200": 3158.18
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +1022,8 @@
         11672.0,
         14011.0
       ],
-      "dma50": 12341.34,
-      "dma200": 13109.71
+      "dma50": 12340.62,
+      "dma200": 13109.53
     },
     "NTPC": {
       "dates": [
@@ -1070,8 +1068,8 @@
         319.94,
         321.5
       ],
-      "dma50": 316.32,
-      "dma200": 346.34
+      "dma50": 316.28,
+      "dma200": 346.33
     },
     "RELIANCE": {
       "dates": [
@@ -1116,8 +1114,8 @@
         1300.0,
         1377.5
       ],
-      "dma50": 1270.11,
-      "dma200": 1315.68
+      "dma50": 1270.05,
+      "dma200": 1315.67
     },
     "RVNL": {
       "dates": [
@@ -1162,8 +1160,8 @@
         186.11,
         191.0
       ],
-      "dma50": 192.15,
-      "dma200": 237.01
+      "dma50": 192.12,
+      "dma200": 237.0
     },
     "SBIN": {
       "dates": [
@@ -1208,8 +1206,8 @@
         987.0,
         1165.1
       ],
-      "dma50": 1030.19,
-      "dma200": 1037.22
+      "dma50": 1030.09,
+      "dma200": 1037.2
     },
     "SUNPHARMA": {
       "dates": [
@@ -1254,8 +1252,8 @@
         1770.0,
         1884.9
       ],
-      "dma50": 1828.3,
-      "dma200": 1831.81
+      "dma50": 1828.37,
+      "dma200": 1831.83
     },
     "TCS": {
       "dates": [
@@ -1300,8 +1298,8 @@
         2501.7,
         2376.2
       ],
-      "dma50": 2397.27,
-      "dma200": 2328.46
+      "dma50": 2397.23,
+      "dma200": 2328.45
     },
     "TITAN": {
       "dates": [
@@ -1346,8 +1344,8 @@
         4476.3,
         4620.0
       ],
-      "dma50": 4614.29,
-      "dma200": 4518.69
+      "dma50": 4613.63,
+      "dma200": 4518.52
     }
   },
   "corp_actions": {
@@ -1378,57 +1376,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 0.22,
-      "note": "Close 64,297.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.11,
+      "note": "Close 64,088.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 0.75,
-      "note": "Close 34,916.95 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.34,
+      "note": "Close 34,775.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.75,
-      "note": "Close 28,192.70 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.96,
+      "note": "Close 28,131.00 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.32,
-      "note": "Close 30,208.50 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.45,
+      "note": "Close 30,168.05 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.71,
-      "note": "Close 49,324.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.91,
+      "note": "Close 49,222.55 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": 0.03,
-      "note": "Close 37,179.55 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.33,
+      "note": "Close 37,046.00 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": 0.15,
-      "note": "Close 9,471.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.33,
+      "note": "Close 9,426.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.1,
-      "note": "Close 12,364.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.1,
+      "note": "Close 12,339.00 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 58,
+    "score": 51,
     "label": "Neutral",
-    "nifty_chg": 0.13,
-    "bank_chg": 0.22,
-    "vix": 14.57
+    "nifty_chg": -0.16,
+    "bank_chg": -0.11,
+    "vix": 14.74
   }
 }
