@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "10 Dec 2026, 04:00 PM IST",
-  "market_total_listed": 5852,
+  "updated_at_ist": "10 Dec 2026, 05:23 PM IST",
+  "market_total_listed": 5817,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,18 @@
   },
   "news": [
     {
+      "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+      "summary": "A large state-run lender was seen bidding for dollars through most of the session, while foreign banks, which had been offering dollars in early trade, also turned buyers in the latter half, traders said.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
       "title": "Eurozone bond yields edge lower after US Treasury yields decline",
       "summary": "Eurozone government bond yields edged lower on Thursday, tracking movements in US Treasury yields after the Federal Reserve's latest rate hike. German borrowing costs declined, while investors reassessed expectations of further ECB rate inc",
       "source": "Economic Times Markets",
@@ -176,15 +188,37 @@
       ]
     },
     {
-      "title": "Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list",
-      "summary": "The brokerage believes markets are likely to remain rangebound in the near term",
-      "source": "Economic Times Markets",
+      "title": "Gold price forecast: Can bullion rally to  \u20b91.36 lakh/10g after US Fed rate hike? FXEmpire identifies 3 upside targets",
+      "summary": "Gold fell after the US Federal Reserve raised interest rates by 25 basis points, but technical indicators point to a possible recovery. FXEmpire analyst Bruce Powers sees upside targets at $3,849, $3,870 and $3,925 an ounce, with support at",
+      "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nuvama-stock-picks-top-10-small-midcap-names-to-bet-on-in-2027-see-full-list/slideshow/136614359.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-bullion-rally-to-rs-1-36-lakh-10g-after-us-fed-rate-hike-fxempire-identifies-3-upside-targets-11796899274060.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
-        "Automobiles"
+        "Power",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy?",
+      "summary": "Bosch stock split and bonus record date: Bosch shares on Thursday hit a record high but retreated to close in the red at  \u20b956,820. Bosh has set December 23 as the record for stock split and bonus issue.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/bonus-stock-split-bound-bosch-shares-retrace-after-hitting-a-new-peak-ahead-of-record-date-should-you-buy-11796899752613.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "KEC International shares rise 8% despite 57% fall in 2026 so far | What should investors do? Target, stop-loss",
+      "summary": "KEC International shares rose as much as 8% today despite Sensex, Nifty 50 closed in red in Thursday's trading session. The stock opened at  \u20b9295 apiece and closed at  \u20b9318.25 on December 10.",
+      "source": "Livemint Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/kec-international-shares-rise-8-despite-57-fall-in-2026-so-far-what-should-investors-do-target-stoploss-11796896170391.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -221,37 +255,25 @@
       ]
     },
     {
-      "title": "India IPO market set for third straight record year, bankers see stronger 2027",
-      "summary": "Investment bankers expect momentum to carry into 2027 on the back of a deep pipeline, strong H2 recovery and broadening investor demand.",
-      "source": "Livemint Markets",
+      "title": "Nvidia cuts CEO Jensen Huang\u2019s salary to $1 amid governance crisis, export probe risks",
+      "summary": "Huang agreed to forfeit approximately $189 million in unvested stock awards when he resigned last month over violations of company policies",
+      "source": "Livemint Companies",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/ipo/india-ipo-market-record-fundraising-outlook-11796880400622.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-amid-governance-crisis-export-probe-risks-11796900728471.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Small-cap stock under  \u20b9100: Textile stock jumps 15% despite 38% fall in 2026 | What's behind the rally? Check returns",
-      "summary": "Small-cap stock under  \u20b9100: The textile stock opened at  \u20b961.06 apiece and touched an intraday high of  \u20b971.60 on December 9.",
-      "source": "Livemint Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-100-textile-stock-jumps-15-despite-38-fall-in-2026-whats-behind-the-rally-check-returns-11796890107874.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Mutual fund investors cash out, redemptions hit record high",
-      "summary": "November\u2019s profit booking came amid a sharp market rally, with the Nifty 50 rising 13.4% as FIIs continued to pour money into Indian equities.",
-      "source": "Livemint Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/mutual-fund-investors-redemptions-fiis-amfi-gold-etfs-11796888123893.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
         "Information Technology"
+      ]
+    },
+    {
+      "title": "SpiceJet seeks $195 million govt bailout through loans, tax refunds as crisis deepens; flights suspended till 17 Dec",
+      "summary": "SpiceJet chairman Ajay Singh has sought $195 million in government-backed loans, tax refunds and other relief as the airline's financial crisis deepens. With BSE trading suspended and its auditor resigning, the airline has extended its flig",
+      "source": "Livemint Companies",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/spicejet-seeks-195-million-govt-bailout-through-loans-tax-refunds-as-crisis-deepens-flights-suspended-till-17-dec-11796898569991.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -298,30 +320,6 @@
       "sectors": [
         "Information Technology",
         "Consumer Services"
-      ]
-    },
-    {
-      "title": "Dairy shortage hits restaurants, cafes and bakeries: Blinkit, Instamart cap butter and ghee purchases",
-      "summary": "Dairy supply pressures are affecting consumers and food businesses across parts of India. Following uneven monsoon rainfall and higher feed costs, production growth has slowed, and prices have risen.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/companies/dairy-shortage-hits-restaurants-cafes-and-bakeries-blinkit-instamart-cap-butter-and-ghee-purchases-11796887814833.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Meet Pamela Anna Mathew: How she transformed her father's Kerala company into a  \u20b9350-crore manufacturing business",
-      "summary": "Pamela Anna Mathew joined her father's Kerala-based electronics company OEN at 23. After spending 13 years learning the business, she helped buy out its American partner and expanded the company into automotive, defence and space applicatio",
-      "source": "Livemint Companies",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/meet-pamela-anna-mathew-how-she-transformed-her-fathers-kerala-company-into-a-350-crore-manufacturing-business-11796885846750.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
       ]
     },
     {
@@ -377,8 +375,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.76",
-      "chg": 0.24
+      "val": "\u20b992.68",
+      "chg": 0.15
     }
   ],
   "history": {
