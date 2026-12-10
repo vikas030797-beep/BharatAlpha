@@ -1,125 +1,147 @@
 {
-  "updated_at_ist": "10 Dec 2026, 11:11 AM IST",
+  "updated_at_ist": "10 Dec 2026, 12:44 PM IST",
   "market_total_listed": 5852,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1085.2,
+      "cmp": 1087.2,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -0.52
+      "chg": -0.41
     },
     "BEL": {
-      "cmp": 417.0,
+      "cmp": 416.1,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2015.2,
+      "cmp": 2001.1,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -0.91
+      "chg": -1.63
     },
     "GOLDBEES": {
-      "cmp": 106.06,
+      "cmp": 105.86,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5532.5,
+      "cmp": 5511.0,
       "high52": 5696.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1567.1,
+      "cmp": 1572.0,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -2.36
+      "chg": -2.03
     },
     "HDFCBANK": {
-      "cmp": 862.9,
+      "cmp": 861.1,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": -0.43
+      "chg": -0.62
     },
     "HINDUNILVR": {
-      "cmp": 2209.0,
+      "cmp": 2216.1,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1663.9,
+      "cmp": 1667.6,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.08
+      "chg": 0.13
     },
     "INFY": {
-      "cmp": 1227.1,
+      "cmp": 1234.4,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -2.06
+      "chg": -1.46
     },
     "ITC": {
-      "cmp": 302.75,
+      "cmp": 301.6,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4121.0,
+      "cmp": 4131.7,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.4
+      "chg": -0.14
     },
     "M&M": {
-      "cmp": 3411.8,
+      "cmp": 3424.7,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13691.0,
+      "cmp": 13681.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 318.0,
+      "cmp": 317.35,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1305.3,
+      "cmp": 1302.5,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -1.49
+      "chg": -1.68
     },
     "RVNL": {
-      "cmp": 187.78,
+      "cmp": 188.63,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1137.5,
+      "cmp": 1139.8,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": 0.4
+      "chg": 0.63
     },
     "SUNPHARMA": {
-      "cmp": 1938.4,
+      "cmp": 1930.3,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2674.3,
+      "cmp": 2690.0,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -0.69
+      "chg": -0.13
     },
     "TITAN": {
-      "cmp": 4804.0,
+      "cmp": 4831.0,
       "high52": 5186.7,
       "low52": 3764.65
     }
   },
   "news": [
+    {
+      "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
+      "summary": "SEALSQ shares surged 29% after signing long-term technology and supply agreements with Texas Instruments, potentially generating $50 million in revenue over seven years through post-quantum cryptography semiconductor solutions.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sealsq-shares-surge-29-on-texas-instruments-deal-7-things-to-know-about-laes-stock/slideshow/136612550.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Inventiva stock crashes 84%: What went wrong with its MASH drug trial?",
+      "summary": "Inventiva shares plunged 84% after unreliable liver biopsy assessments delayed Phase III trial results for its MASH drug candidate lanifibranor, raising concerns over regulatory prospects, funding requirements and financial stability.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inventiva-stock-crashes-84-what-went-wrong-with-its-mash-drug-trial/slideshow/136612062.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
     {
       "title": "Indian bonds lose steam ahead of new 10-year supply",
       "summary": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercisin",
@@ -129,6 +151,17 @@
       "sentiment": "Bullish",
       "sectors": [
         "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
+      "summary": "Nuvama identifies 11 stocks that could offer dividend yields of over 3.5% in FY28, backed by low business cyclicality, improving free cash flow and ongoing capital expenditure cycles.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms",
+      "sentiment": "Bullish",
+      "sectors": [
         "Financial Services"
       ]
     },
@@ -156,45 +189,34 @@
       ]
     },
     {
-      "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
-      "summary": "When the closing price is above the VWAP, it means the stock closed at a price higher than its volume-weighted average traded price during the day. The VWAP gives greater weight to prices at which higher trading volumes occurred.",
-      "source": "Economic Times Markets",
+      "title": "Atomberg IPO: Can India's premium fan-maker justify its  \u20b97,000-crore valuation?",
+      "summary": "Atomberg's leads India's premium fan segment, but persistent losses, working capital pressures and intensifying competition put its growth-led valuation to the test.",
+      "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Positive breakout: These 4 stocks close above their 200 DMA",
-      "summary": "Four Nifty 500 stocks, HFCL, Endurance Technologies, Exide Industries and Hexaware Technologies, gained over 3.5% on December 9, 2026, and crossed above their respective 200-day moving averages. The technical indicator is widely tracked by ",
-      "source": "Economic Times Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-close-above-their-200-dma/slideshow/136609533.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/ipo/atomberg-ipo-review-valuation-growth-risks-profitability-11796875324651.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
-      "summary": "Kolte-Patil Developers shares surged 11.4% amid unusually high trading volumes, with more than 30 lakh shares changing hands by 10 a.m. The company said it was unaware of any specific trigger. Analysts cited bullish technical indicators and",
+      "title": "HPL Electric &amp; Power share price hits 20% upper circuit: Stock gains 326% in 5 years; what's driving the rally?",
+      "summary": "HPL Electric &amp;amp; Power shares hit the 20% upper circuit at  \u20b9288.40, buoyed by technical buying rather than a fresh company announcement. Analysts see support at  \u20b9265 and resistance at  \u20b9320, while the company reported 40% year-on-ye",
       "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/koltepatil-shares-jump-11-today-on-high-volumes-gain-17-in-1-week-should-you-buy-expert-suggests-this-strategy-11796878752450.html",
+      "url": "https://www.livemint.com/market/stock-market-news/hpl-electric-power-share-price-hits-20-upper-circuit-stock-gains-326-in-5-years-whats-driving-the-rally-key-11796883184201.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Power"
+      ]
+    },
+    {
+      "title": "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
+      "summary": "Trident shares jumped as much as 13.2%, extending a four-session rally after the company received a US patent for fitted bedsheet technology designed to improve fit and prevent shifting. Analysts cited bullish momentum but warned the stock ",
+      "source": "Livemint Markets",
+      "date": "Thu, 10 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/smallcap-textile-stock-trident-shares-jump-19-in-2-sessions-just-7-away-from-52-week-high-will-the-rally-continue-11796883199910.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology",
@@ -202,66 +224,43 @@
       ]
     },
     {
-      "title": "HAL share price jumps 5% to 52-week high after  \u20b9650-crore defence contract, stock up 32% in 6 months | What lies ahead",
-      "summary": "HAL shares rose 5% to a 52-week high after the Defence Ministry awarded the company a  \u20b9650-crore contract to upgrade electro-optical and infrared systems on 32 Coast Guard Dornier aircraft. The project will enhance surveillance capabilitie",
+      "title": "PC Jeweller shares: Up 75% in 6 months; stock dips as hawkish US Fed puts pressure on gold, silver rates \u2014 buy or sell?",
+      "summary": "PC Jeweller share price today opened flat at  \u20b915.50 per share on the NSE and touched an intraday low of  \u20b915 per share, logging 3% dip against the previous close of  \u20b915.49",
       "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/hal-share-price-jumps-5-to-52-week-high-after-rs-650-crore-defence-contract-stock-up-32-in-6-months-what-lies-ahead-11796877400423.html",
+      "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-75-in-6-months-stock-dips-as-hawkish-us-fed-puts-pressure-on-gold-silver-rates-buy-or-sell-11796878603184.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
-        "Construction"
+        "Automobiles",
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Why is SAIL share price falling after OFS announcement and what it means for retail investors? Experts decode",
-      "summary": "SAIL OFS news: SAIL OFS price has been fixed at  \u20b9148. The government is offloading up to a 7 per cent stake in the Maharatna PSU through offer for sale. SAIL OFS for retail investors will open on Friday.&amp;nbsp;",
+      "title": "Encube Ethicals share price gains 48% over IPO price: Buy, hold or book profits after blockbuster listing?",
+      "summary": "Encube Ethicals shares debuted more than 43% above their IPO price and climbed to  \u20b9970. While strong demand and growth in topical pharmaceuticals offer potential, investors should assess quarterly revenue, margins, capacity utilisation and",
       "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/why-is-sail-share-price-falling-after-ofs-announcement-and-what-it-means-for-retail-investors-experts-decode-11796877424178.html",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/market/stock-market-news/encube-ethicals-share-price-gains-48-over-ipo-price-buy-hold-or-book-profits-after-blockbuster-listing-11796881604063.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Information Technology",
-        "Consumer Services"
+        "Healthcare",
+        "Automobiles"
       ]
     },
     {
-      "title": "Ola Electric shares jump 12% in 2 days after Mukul Agrawal's entry; up 20% in 1 week: Is a turnaround coming? Do you own",
-      "summary": "Ola Electric shares rose 4% on Thursday, extending a two-session rebound of more than 12%. Investor sentiment was supported by Mukul Mahavir Agrawal\u2019s disclosed 1.09% stake, but falling registrations and market share, and competitive pressu",
+      "title": "Why SpiceJet shares suspended from trading on BSE and what will happen to shareholders' money? 2 scenarios explained",
+      "summary": "SpiceJet shares suspended: SpiceJet shares are suspended from trading on the BSE. The ticker page of SpiceJet on BSE said that trading has been suspended due to penal reason. SpiceJet shares are not listed on the NSE.&amp;nbsp;",
       "source": "Livemint Markets",
       "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ola-electric-shares-jump-12-in-2-days-after-mukul-agrawals-entry-up-20-in-1-week-is-a-turnaround-coming-do-you-own-11796876173405.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/stock-market-news/why-spicejet-shares-suspended-from-trading-on-bse-and-what-will-happen-to-shareholders-money-2-scenarios-explained-11796882433860.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print",
-      "summary": "Gold, silver rates today, 10 December 2026: The US Fed's 2027 dot print signals 50 bps rate hike next year, which is negative for gold and silver prices, say experts",
-      "source": "Livemint Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "HFCL demerger: Multibagger return of 163% in 2026! Company to split into two firms; check share swap ratio",
-      "summary": "HDFC demerger news: HFCL demerger will create a new company, HFCL Connectivity Systems. HFCL Connectivity Systems shares will list separately. HFCL demerger record date will be announced in the due course, while the share swap ratio has alr",
-      "source": "Livemint Markets",
-      "date": "Thu, 10 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/hfcl-demerger-multibagger-return-of-163-in-2026-company-to-split-into-two-firms-check-share-swap-ratio-11796874187427.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Who is Gurdeep Singh? NTPC\u2019s longest-serving CMD\u2019s tenure ends on January 31, 2027 \u2014 who may succeed him?",
-      "summary": "Gurdeep Singh first got a five-year extension till July 2025. He later received a second extension until January 31, 2027, \u201cor until a regular appointee takes charge, whichever is earlier,\u201d according to a report by PSU Watch.",
+      "title": "Who is Gurdeep Singh? NTPC\u2019s longest-serving CMD\u2019s tenure ends on 31 January 2027; who may succeed him?",
+      "summary": "Gurdeep Singh first got a five-year extension till July 2025. He later received a second extension until 31 January 2027, \u201cor until a regular appointee takes charge, whichever is earlier,\u201d according to a report by PSU Watch.",
       "source": "Livemint Companies",
       "date": "Thu, 10 Dec 2026",
       "url": "https://www.livemint.com/companies/people/who-is-gurdeep-singh-ntpc-s-longest-serving-cmd-s-tenure-ends-on-january-31-2027-who-may-succeed-him-11796879910329.html",
@@ -356,33 +355,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,859.40",
-      "chg": -0.4
+      "val": "25,861.90",
+      "chg": -0.39
     },
     {
       "name": "SENSEX",
-      "val": "84,365.51",
-      "chg": -0.17
+      "val": "84,320.71",
+      "chg": -0.23
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,250.15",
-      "chg": -0.07
+      "val": "64,269.75",
+      "chg": -0.04
     },
     {
       "name": "INDIA VIX",
-      "val": "14.35",
-      "chg": -0.66
+      "val": "14.14",
+      "chg": -2.18
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9106.07",
-      "chg": 0.41
+      "val": "\u20b9105.84",
+      "chg": 0.19
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.62",
-      "chg": 0.09
+      "val": "\u20b992.71",
+      "chg": 0.18
     }
   ],
   "history": {
@@ -429,8 +428,8 @@
         970.0,
         1095.5
       ],
-      "dma50": 1021.39,
-      "dma200": 986.82
+      "dma50": 1021.43,
+      "dma200": 986.83
     },
     "BEL": {
       "dates": [
@@ -475,8 +474,8 @@
         380.1,
         395.8
       ],
-      "dma50": 390.97,
-      "dma200": 412.0
+      "dma50": 390.95,
+      "dma200": 411.99
     },
     "BHARTIARTL": {
       "dates": [
@@ -521,8 +520,8 @@
         2065.0,
         2128.5
       ],
-      "dma50": 1973.19,
-      "dma200": 1887.63
+      "dma50": 1972.9,
+      "dma200": 1887.56
     },
     "GOLDBEES": {
       "dates": [
@@ -613,8 +612,8 @@
         4958.6,
         4780.0
       ],
-      "dma50": 4942.86,
-      "dma200": 4543.74
+      "dma50": 4942.43,
+      "dma200": 4543.63
     },
     "HCLTECH": {
       "dates": [
@@ -659,8 +658,8 @@
         1439.1,
         1364.3
       ],
-      "dma50": 1371.03,
-      "dma200": 1274.96
+      "dma50": 1371.13,
+      "dma200": 1274.98
     },
     "HDFCBANK": {
       "dates": [
@@ -705,8 +704,8 @@
         725.5,
         817.8
       ],
-      "dma50": 768.54,
-      "dma200": 769.6
+      "dma50": 768.5,
+      "dma200": 769.59
     },
     "HINDUNILVR": {
       "dates": [
@@ -751,8 +750,8 @@
         1944.36,
         2019.1
       ],
-      "dma50": 1965.13,
-      "dma200": 2074.67
+      "dma50": 1965.27,
+      "dma200": 2074.7
     },
     "ICICIBANK": {
       "dates": [
@@ -797,8 +796,8 @@
         1424.5,
         1585.5
       ],
-      "dma50": 1486.78,
-      "dma200": 1375.84
+      "dma50": 1486.85,
+      "dma200": 1375.85
     },
     "INFY": {
       "dates": [
@@ -843,8 +842,8 @@
         1148.1,
         1103.4
       ],
-      "dma50": 1112.83,
-      "dma200": 1125.83
+      "dma50": 1112.97,
+      "dma200": 1125.87
     },
     "ITC": {
       "dates": [
@@ -889,7 +888,7 @@
         273.9,
         301.0
       ],
-      "dma50": 279.69,
+      "dma50": 279.67,
       "dma200": 285.21
     },
     "LT": {
@@ -935,8 +934,8 @@
         3948.2,
         4099.9
       ],
-      "dma50": 3929.67,
-      "dma200": 3940.82
+      "dma50": 3929.89,
+      "dma200": 3940.87
     },
     "M&M": {
       "dates": [
@@ -981,8 +980,8 @@
         2908.0,
         3487.4
       ],
-      "dma50": 3126.06,
-      "dma200": 3157.94
+      "dma50": 3126.32,
+      "dma200": 3158.01
     },
     "MARUTI": {
       "dates": [
@@ -1027,8 +1026,8 @@
         11869.0,
         14010.0
       ],
-      "dma50": 12377.24,
-      "dma200": 13103.21
+      "dma50": 12377.04,
+      "dma200": 13103.16
     },
     "NTPC": {
       "dates": [
@@ -1073,7 +1072,7 @@
         318.5,
         315.45
       ],
-      "dma50": 316.2,
+      "dma50": 316.19,
       "dma200": 346.31
     },
     "RELIANCE": {
@@ -1119,8 +1118,8 @@
         1307.9,
         1351.0
       ],
-      "dma50": 1271.86,
-      "dma200": 1315.1
+      "dma50": 1271.81,
+      "dma200": 1315.08
     },
     "RVNL": {
       "dates": [
@@ -1165,8 +1164,8 @@
         184.24,
         185.1
       ],
-      "dma50": 191.76,
-      "dma200": 236.4
+      "dma50": 191.77,
+      "dma200": 236.41
     },
     "SBIN": {
       "dates": [
@@ -1211,8 +1210,8 @@
         970.25,
         1132.65
       ],
-      "dma50": 1033.28,
-      "dma200": 1036.98
+      "dma50": 1033.33,
+      "dma200": 1036.99
     },
     "SUNPHARMA": {
       "dates": [
@@ -1257,8 +1256,8 @@
         1769.9,
         1860.0
       ],
-      "dma50": 1830.17,
-      "dma200": 1833.06
+      "dma50": 1830.01,
+      "dma200": 1833.02
     },
     "TCS": {
       "dates": [
@@ -1303,8 +1302,8 @@
         2499.1,
         2460.0
       ],
-      "dma50": 2409.35,
-      "dma200": 2328.62
+      "dma50": 2409.67,
+      "dma200": 2328.7
     },
     "TITAN": {
       "dates": [
@@ -1349,8 +1348,8 @@
         4562.0,
         4680.0
       ],
-      "dma50": 4611.31,
-      "dma200": 4521.53
+      "dma50": 4611.85,
+      "dma200": 4521.66
     }
   },
   "corp_actions": {
@@ -1381,57 +1380,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -0.07,
-      "note": "Close 64,250.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.04,
+      "note": "Close 64,269.75 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -1.78,
-      "note": "Close 34,519.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.24,
+      "note": "Close 34,707.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 0.71,
-      "note": "Close 28,458.50 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.63,
+      "note": "Close 28,436.70 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.19,
-      "note": "Close 30,449.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.09,
+      "note": "Close 30,365.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.08,
-      "note": "Close 49,224.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.42,
+      "note": "Close 49,055.55 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": 0.17,
-      "note": "Close 37,006.25 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.04,
+      "note": "Close 36,959.75 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.48,
-      "note": "Close 9,392.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.6,
+      "note": "Close 9,381.40 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.06,
-      "note": "Close 12,367.55 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.12,
+      "note": "Close 12,345.85 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 38,
+    "score": 40,
     "label": "Fear",
-    "nifty_chg": -0.4,
-    "bank_chg": -0.07,
-    "vix": 14.35
+    "nifty_chg": -0.39,
+    "bank_chg": -0.04,
+    "vix": 14.14
   }
 }
