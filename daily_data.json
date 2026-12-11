@@ -1,125 +1,148 @@
 {
-  "updated_at_ist": "11 Dec 2026, 10:16 AM IST",
+  "updated_at_ist": "11 Dec 2026, 11:04 AM IST",
   "market_total_listed": 5821,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1072.9,
+      "cmp": 1077.2,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -1.65
+      "chg": -1.26
     },
     "BEL": {
-      "cmp": 420.3,
+      "cmp": 419.0,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 1995.6,
+      "cmp": 1997.6,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -0.22
+      "chg": -0.12
     },
     "GOLDBEES": {
-      "cmp": 102.58,
+      "cmp": 102.65,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5490.0,
+      "cmp": 5486.5,
       "high52": 5696.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1541.3,
+      "cmp": 1538.9,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -0.98
+      "chg": -1.13
     },
     "HDFCBANK": {
-      "cmp": 854.2,
+      "cmp": 854.45,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": 0.03
+      "chg": 0.05
     },
     "HINDUNILVR": {
-      "cmp": 2219.6,
+      "cmp": 2203.8,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1650.4,
+      "cmp": 1654.3,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.58
+      "chg": -0.34
     },
     "INFY": {
-      "cmp": 1214.7,
+      "cmp": 1209.4,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -1.08
+      "chg": -1.48
     },
     "ITC": {
-      "cmp": 303.1,
+      "cmp": 300.15,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4117.1,
+      "cmp": 4100.0,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.49
+      "chg": -0.91
     },
     "M&M": {
-      "cmp": 3431.5,
+      "cmp": 3437.6,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13689.0,
+      "cmp": 13725.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 320.55,
+      "cmp": 320.0,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1282.0,
+      "cmp": 1284.5,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.26
+      "chg": 0.47
     },
     "RVNL": {
-      "cmp": 186.17,
+      "cmp": 187.19,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1123.8,
+      "cmp": 1125.7,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": -0.59
+      "chg": -0.42
     },
     "SUNPHARMA": {
-      "cmp": 1919.7,
+      "cmp": 1915.0,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2653.9,
+      "cmp": 2650.7,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -0.6
+      "chg": -0.73
     },
     "TITAN": {
-      "cmp": 4744.0,
+      "cmp": 4729.3,
       "high52": 5186.7,
       "low52": 3764.65
     }
   },
   "news": [
+    {
+      "title": "Ride-hailing company InDrive eyes IPO in early 2027",
+      "summary": "InDrive is setting its sights on a potential initial public offering in the United States for the upcoming year, aiming to enhance its services. Founded in Siberia, the company now operates out of California, serving emerging markets. With ",
+      "source": "Economic Times Markets",
+      "date": "Fri, 11 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ride-hailing-company-indrive-eyes-ipo-in-early-2027/articleshow/136642930.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Nasdaq readies for 23x7 digital trading",
+      "summary": "Nasdaq is preparing to introduce a new trading venue for tokenised equities in the coming year. This platform will be launched in collaboration with Bank of New York and cryptocurrency exchange Kraken. The anticipated debut is scheduled for",
+      "source": "Economic Times Markets",
+      "date": "Fri, 11 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
     {
       "title": "Graphite India among 4 stocks closing below VWAP",
       "summary": "Four Nifty 500 stocks, including Graphite India, Elecon Engineering and Samvardhana Motherson International, closed more than 2% below their respective VWAPs on December 10, signalling weakness in their intraday price trends.",
@@ -155,37 +178,26 @@
       ]
     },
     {
-      "title": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO set to hit D-Street. Check price band, valuation and other key details",
+      "title": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Fri, 11 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Negative breakout: These 5 stocks closed below their 200-DMAs",
-      "summary": "Five Nifty 200 stocks, including Reliance Industries, Jindal Steel and SBI Life Insurance, closed below their respective 200-day moving averages on December 10, according to StockEdge data. Trading below this widely tracked technical indica",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-5-stocks-close-below-their-200-day-moving-averages/slideshow/136641422.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "Gold heads for weekly drop as Fed signals more rate hikes",
-      "summary": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's r",
-      "source": "Economic Times Markets",
+      "title": "Multibagger stock: Sterlite Technologies shares plunge 30% in 3 months; what's behind fall and what should investors do?",
+      "summary": "Multibagger stock: Sterlite Technologies shares have rallied 477 per cent in 2026 so far. Analyst said that the stock is currently in a downtrend due to profit book and concerns over AI capex.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-sterlite-technologies-shares-plunge-30-in-3-months-whats-behind-fall-and-what-should-investors-do-11796964517581.html",
       "sentiment": "Caution",
       "sectors": [
-        "Gold & Commodities"
+        "Construction",
+        "Information Technology"
       ]
     },
     {
@@ -243,17 +255,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Consumer Services"
-      ]
-    },
-    {
-      "title": "Hindware Home Innovation demerger, amalgamation: Record date today, are you eligible? Trading suspended - here's why",
-      "summary": "Hindware Home Innovation demerger record date: Trading in Hindware Home Innovation shares will be suspended from today, December 11. Hindware Home Innovation will split into two separate listed companies -- HHIL Limited and Hindware Limited",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/hindware-home-innovation-demerger-amalgamation-record-date-today-are-you-eligible-trading-suspended-heres-why-11796956924751.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
       ]
     },
     {
@@ -350,32 +351,32 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,683.25",
-      "chg": -0.14
+      "val": "25,687.15",
+      "chg": -0.13
     },
     {
       "name": "SENSEX",
-      "val": "83,872.38",
-      "chg": 0.04
+      "val": "83,587.40",
+      "chg": -0.3
     },
     {
       "name": "BANK NIFTY",
-      "val": "63,528.65",
-      "chg": -0.53
+      "val": "63,600.60",
+      "chg": -0.42
     },
     {
       "name": "INDIA VIX",
-      "val": "15.10",
-      "chg": 3.98
+      "val": "14.88",
+      "chg": 2.46
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.59",
-      "chg": -2.82
+      "val": "\u20b9102.65",
+      "chg": -2.77
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.66",
+      "val": "\u20b992.65",
       "chg": 0.17
     }
   ],
@@ -423,8 +424,8 @@
         994.0,
         1131.35
       ],
-      "dma50": 1021.15,
-      "dma200": 986.76
+      "dma50": 1021.23,
+      "dma200": 986.78
     },
     "BEL": {
       "dates": [
@@ -469,8 +470,8 @@
         398.0,
         404.3
       ],
-      "dma50": 391.71,
-      "dma200": 411.89
+      "dma50": 391.68,
+      "dma200": 411.88
     },
     "BHARTIARTL": {
       "dates": [
@@ -515,8 +516,8 @@
         2067.6,
         2117.5
       ],
-      "dma50": 1982.28,
-      "dma200": 1887.69
+      "dma50": 1982.32,
+      "dma200": 1887.7
     },
     "GOLDBEES": {
       "dates": [
@@ -607,8 +608,8 @@
         5079.1,
         4936.0
       ],
-      "dma50": 4956.75,
-      "dma200": 4549.88
+      "dma50": 4956.68,
+      "dma200": 4549.86
     },
     "HCLTECH": {
       "dates": [
@@ -653,8 +654,8 @@
         1405.0,
         1380.0
       ],
-      "dma50": 1376.81,
-      "dma200": 1275.47
+      "dma50": 1376.77,
+      "dma200": 1275.46
     },
     "HDFCBANK": {
       "dates": [
@@ -699,7 +700,7 @@
         736.7,
         846.2
       ],
-      "dma50": 771.06,
+      "dma50": 771.07,
       "dma200": 769.27
     },
     "HINDUNILVR": {
@@ -745,8 +746,8 @@
         1958.53,
         2141.8
       ],
-      "dma50": 1965.34,
-      "dma200": 2074.72
+      "dma50": 1965.03,
+      "dma200": 2074.64
     },
     "ICICIBANK": {
       "dates": [
@@ -791,8 +792,8 @@
         1424.1,
         1640.0
       ],
-      "dma50": 1493.67,
-      "dma200": 1377.09
+      "dma50": 1493.75,
+      "dma200": 1377.11
     },
     "INFY": {
       "dates": [
@@ -837,8 +838,8 @@
         1128.2,
         1130.0
       ],
-      "dma50": 1117.52,
-      "dma200": 1125.26
+      "dma50": 1117.42,
+      "dma200": 1125.23
     },
     "ITC": {
       "dates": [
@@ -883,8 +884,8 @@
         280.0,
         309.25
       ],
-      "dma50": 280.41,
-      "dma200": 285.14
+      "dma50": 280.35,
+      "dma200": 285.12
     },
     "LT": {
       "dates": [
@@ -929,8 +930,8 @@
         3944.4,
         4156.0
       ],
-      "dma50": 3929.6,
-      "dma200": 3940.8
+      "dma50": 3929.25,
+      "dma200": 3940.71
     },
     "M&M": {
       "dates": [
@@ -975,8 +976,8 @@
         2961.9,
         3509.5
       ],
-      "dma50": 3134.68,
-      "dma200": 3157.81
+      "dma50": 3134.8,
+      "dma200": 3157.84
     },
     "MARUTI": {
       "dates": [
@@ -1021,8 +1022,8 @@
         11995.0,
         14200.0
       ],
-      "dma50": 12438.92,
-      "dma200": 13089.35
+      "dma50": 12439.64,
+      "dma200": 13089.53
     },
     "NTPC": {
       "dates": [
@@ -1067,7 +1068,7 @@
         318.9,
         318.0
       ],
-      "dma50": 316.05,
+      "dma50": 316.04,
       "dma200": 345.87
     },
     "RELIANCE": {
@@ -1113,8 +1114,8 @@
         1311.0,
         1373.9
       ],
-      "dma50": 1273.02,
-      "dma200": 1314.29
+      "dma50": 1273.07,
+      "dma200": 1314.3
     },
     "RVNL": {
       "dates": [
@@ -1159,7 +1160,7 @@
         191.23,
         185.09
       ],
-      "dma50": 191.43,
+      "dma50": 191.45,
       "dma200": 235.8
     },
     "SBIN": {
@@ -1205,8 +1206,8 @@
         979.0,
         1138.15
       ],
-      "dma50": 1036.38,
-      "dma200": 1036.6
+      "dma50": 1036.42,
+      "dma200": 1036.61
     },
     "SUNPHARMA": {
       "dates": [
@@ -1251,8 +1252,8 @@
         1773.4,
         1901.0
       ],
-      "dma50": 1833.1,
-      "dma200": 1835.2
+      "dma50": 1833.0,
+      "dma200": 1835.18
     },
     "TCS": {
       "dates": [
@@ -1297,8 +1298,8 @@
         2436.0,
         2517.3
       ],
-      "dma50": 2421.15,
-      "dma200": 2328.61
+      "dma50": 2421.09,
+      "dma200": 2328.6
     },
     "TITAN": {
       "dates": [
@@ -1343,8 +1344,8 @@
         4754.4,
         4686.6
       ],
-      "dma50": 4610.11,
-      "dma200": 4521.23
+      "dma50": 4609.82,
+      "dma200": 4521.15
     }
   },
   "corp_actions": {
@@ -1375,57 +1376,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -0.53,
-      "note": "Close 63,528.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.42,
+      "note": "Close 63,600.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -0.71,
-      "note": "Close 34,248.85 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.95,
+      "note": "Close 34,167.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 0.49,
-      "note": "Close 28,374.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.73,
+      "note": "Close 28,441.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.09,
-      "note": "Close 30,287.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.07,
+      "note": "Close 30,280.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 0.31,
-      "note": "Close 49,187.10 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.33,
+      "note": "Close 48,874.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
       "chg": -0.35,
-      "note": "Close 36,603.65 \u00b7 Auto-synced via GitHub Action"
+      "note": "Close 36,603.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": 0.01,
-      "note": "Close 9,312.95 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.03,
+      "note": "Close 9,314.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.05,
-      "note": "Close 12,326.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.01,
+      "note": "Close 12,319.00 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 40,
+    "score": 41,
     "label": "Fear",
-    "nifty_chg": -0.14,
-    "bank_chg": -0.53,
-    "vix": 15.1
+    "nifty_chg": -0.13,
+    "bank_chg": -0.42,
+    "vix": 14.88
   }
 }
