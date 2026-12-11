@@ -1,125 +1,137 @@
 {
-  "updated_at_ist": "11 Dec 2026, 02:20 PM IST",
+  "updated_at_ist": "11 Dec 2026, 03:50 PM IST",
   "market_total_listed": 5821,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1096.7,
+      "cmp": 1096.0,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": 2.17
+      "chg": 2.11
     },
     "BEL": {
-      "cmp": 420.9,
+      "cmp": 421.0,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2027.6,
+      "cmp": 2024.0,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 1.35
+      "chg": 1.2
     },
     "GOLDBEES": {
-      "cmp": 103.9,
+      "cmp": 104.37,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5491.5,
+      "cmp": 5484.5,
       "high52": 5696.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1535.9,
+      "cmp": 1536.1,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -1.32
+      "chg": -1.31
     },
     "HDFCBANK": {
-      "cmp": 869.6,
+      "cmp": 867.65,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": 1.82
+      "chg": 1.6
     },
     "HINDUNILVR": {
-      "cmp": 2201.9,
+      "cmp": 2198.8,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1675.1,
+      "cmp": 1674.0,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 0.91
+      "chg": 0.84
     },
     "INFY": {
-      "cmp": 1212.0,
+      "cmp": 1204.0,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -1.29
+      "chg": -1.95
     },
     "ITC": {
-      "cmp": 305.1,
+      "cmp": 305.5,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4151.3,
+      "cmp": 4163.5,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 0.96
+      "chg": 1.23
     },
     "M&M": {
-      "cmp": 3455.9,
+      "cmp": 3480.0,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13766.0,
+      "cmp": 13750.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 320.75,
+      "cmp": 318.2,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1291.0,
+      "cmp": 1284.7,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.95
+      "chg": 0.46
     },
     "RVNL": {
-      "cmp": 187.5,
+      "cmp": 187.25,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1137.4,
+      "cmp": 1141.0,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": 0.61
+      "chg": 0.93
     },
     "SUNPHARMA": {
-      "cmp": 1928.1,
+      "cmp": 1927.0,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2655.1,
+      "cmp": 2646.6,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -0.56
+      "chg": -0.88
     },
     "TITAN": {
-      "cmp": 4766.8,
+      "cmp": 4811.8,
       "high52": 5186.7,
       "low52": 3764.65
     }
   },
   "news": [
+    {
+      "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
+      "summary": "Ten Nifty stocks, including Tata Motors PV, Jio Financial Services, ITC, Infosys and HDFC Bank, have emerged as the benchmark's biggest laggards in 2026, declining up to 30%.",
+      "source": "Economic Times Markets",
+      "date": "Fri, 11 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
     {
       "title": "Real estate emerges as a relatively stable investment in volatile 2026; premium housing, offices and warehousing drive growth: ANAROCK",
       "summary": "Indian real estate recorded 7-8% residential price appreciation in 2026, supported by premium housing, Grade A office leasing and warehousing demand. ANAROCK data highlighted growing institutional investments and a shift towards luxury home",
@@ -179,46 +191,56 @@
       ]
     },
     {
-      "title": "Indian rupee, stocks brave rough day for Asia on AI financing worries",
-      "summary": "The Indian rupee remained resilient on Friday amidst significant selloffs in regional markets stemming from worries about AI financing. Investors saw a slight strength in the rupee, compared to its previous close, reflecting their adjustmen",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/indian-rupee-stocks-brave-rough-day-for-asia-on-ai-financing-worries/articleshow/136645192.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Want fixed income with interest rates more than fixed deposits? Bonds with over 9% returns; calculator, payout amount",
-      "summary": "Bond interest rates: Muthoot Fincorp, Piramal Finance and MAS Financial Services are offering senior secured bonds with interest rate more than fixed deposits. These bonds has a yield of more than 9 per cent.",
+      "title": "Norges, IFC and others queue up for Svatantra Microfin\u2019s  \u20b9650-crore anchor book",
+      "summary": "Top domestic mutual funds, including ICICI Prudential, HDFC Mutual Fund, SBI Mutual Fund, and Nippon Mutual Fund, are alamong those considering participating in the anchor book",
       "source": "Livemint Markets",
       "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/want-fixed-income-with-interest-rates-more-than-fixed-deposits-bonds-with-over-9-returns-calculator-payout-amount-11796978060695.html",
+      "url": "https://www.livemint.com/market/ipo/norges-ifc-and-others-queue-up-for-svatantra-microfin-s-650-crore-anchor-book-11796975555973.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?",
-      "summary": "Brokerages expect the Nifty 50 to reach 28,000\u201330,000 in 2027, citing stronger earnings, resilient domestic demand and possible foreign inflows. After a difficult 2026, forecasts range from a broad market breakout to a selective recovery.",
+      "title": "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target",
+      "summary": "Silver price outlook has turned weak as soft US inflation data for Novemver failed to deter hawkish US Fed dot print for 2027",
       "source": "Livemint Markets",
       "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-28-000-or-30-000-in-2027-icicidirect-jpmorgan-nomura-goldman-sachs-what-top-brokerages-expect-11796976213246.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?",
-      "summary": "Kwality Wall's India shares rose 6% on reports that it is exploring an investment in zero-sugar ice cream brand Go Zero. The company declined to comment on the speculation, while outlining plans to launch no-added-sugar products and project",
+      "title": "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
+      "summary": "Navin Fluorine\u2019s board approved a 1:2 stock split, reducing the face value of each share from  \u20b92 to Re 1. The record date is yet to be announced, pending shareholder approval. The stock has gained nearly 93% in 2026 so far.",
       "source": "Livemint Markets",
       "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/kwality-wall-share-price-jumps-6-on-go-zero-acquisition-buzz-stock-surges-20-in-6-months-what-lies-ahead-11796974877821.html",
+      "url": "https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns",
+      "summary": "Antique Stock Broking sees growth potential in India\u2019s defence sector, citing domestic procurement, exports and a naval pipeline exceeding  \u20b92 lakh crore. It names HAL, BEL, Mazagon Dock Shipbuilders and Astra Microwave as preferred picks, ",
+      "source": "Livemint Markets",
+      "date": "Fri, 11 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-hal-bel-mazagon-dock-astra-microwave-antique-broking-lists-4-shares-for-up-to-42-returns-11796980016125.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "IPO-bound PhonePe's lending business grows 143% to  \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?",
+      "summary": "PhonePe\u2019s lending revenue surged 143% year-on-year to  \u20b9901 crore in H1 FY27, accounting for 18.45% of operating revenue. Loan disbursals climbed across consumer and merchant segments as the company reported its first consolidated net profi",
+      "source": "Livemint Markets",
+      "date": "Fri, 11 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/ipobound-phonepes-lending-business-grows-143-to-rs-901-crore-in-h1-fy27-how-lending-emerged-as-a-new-growth-engine-11796976951770.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
@@ -226,38 +248,14 @@
       ]
     },
     {
-      "title": "Upcoming dividend, split, bonus record dates in December: Just 3 stocks have record dates left in 2026 - Do you own?",
-      "summary": "Bosch, Bambino Agro Industries and Shreeji Global FMCG have announced corporate actions with December 2026 record dates. Bosch set December 23 for a 3:1 bonus issue and a stock split from  \u20b910 to  \u20b92.&amp;nbsp;",
+      "title": "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
+      "summary": "Brigade Enterprises shares fell 1.45% in Friday's trading despite gains of 8.8% over one month and 22.2% in six months. ICICI Securities maintained its Buy rating and  \u20b9885 target price, implying a 47% upside, citing planned launches and ex",
       "source": "Livemint Markets",
       "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral, PNB Housing Finance",
-      "summary": "Top 4 stocks to buy: Motilal Oswal has recommended four stocks to buy for up to 34 per cent returns: Jindal Stainless, Adani Energy Solutions, Astral, and PNB Housing Finance.",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html",
+      "url": "https://www.livemint.com/market/stock-market-news/up-21-in-6-months-icici-securities-sees-47-more-gain-in-this-real-estate-stock-should-you-buy-target-price-11796976549323.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
-      ]
-    },
-    {
-      "title": "Highway Infrastructure shares in top lane after  \u20b9108 crore order win! Up 85% in 6 months | Should you buy?",
-      "summary": "Highway Infrastructure shares witnessed strong buying on Friday after the announcement of  \u20b9108.08 crore order win",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/highway-infrastructure-shares-in-top-lane-after-rs-108-crore-order-win-up-85-in-6-months-should-you-buy-11796970100963.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
       ]
     },
     {
@@ -354,33 +352,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,934.30",
-      "chg": 0.84
+      "val": "25,921.80",
+      "chg": 0.79
     },
     {
       "name": "SENSEX",
-      "val": "84,574.17",
-      "chg": 0.88
+      "val": "84,536.96",
+      "chg": 0.83
     },
     {
       "name": "BANK NIFTY",
-      "val": "64,480.25",
-      "chg": 0.96
+      "val": "64,552.90",
+      "chg": 1.07
     },
     {
       "name": "INDIA VIX",
-      "val": "14.72",
-      "chg": 1.38
+      "val": "14.85",
+      "chg": 2.24
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9103.90",
-      "chg": -1.58
+      "val": "\u20b9104.37",
+      "chg": -1.02
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.33",
-      "chg": -0.18
+      "val": "\u20b992.42",
+      "chg": -0.08
     }
   ],
   "history": {
@@ -427,8 +425,8 @@
         994.0,
         1131.35
       ],
-      "dma50": 1023.39,
-      "dma200": 987.21
+      "dma50": 1023.38,
+      "dma200": 987.2
     },
     "BEL": {
       "dates": [
@@ -519,8 +517,8 @@
         2067.6,
         2117.5
       ],
-      "dma50": 1982.92,
-      "dma200": 1887.85
+      "dma50": 1982.84,
+      "dma200": 1887.83
     },
     "GOLDBEES": {
       "dates": [
@@ -565,8 +563,8 @@
         116.41,
         100.11
       ],
-      "dma50": 113.16,
-      "dma200": 121.51
+      "dma50": 112.85,
+      "dma200": 121.42
     },
     "HAL": {
       "dates": [
@@ -611,8 +609,8 @@
         5079.1,
         4936.0
       ],
-      "dma50": 4956.78,
-      "dma200": 4549.89
+      "dma50": 4956.64,
+      "dma200": 4549.85
     },
     "HCLTECH": {
       "dates": [
@@ -658,7 +656,7 @@
         1380.0
       ],
       "dma50": 1376.71,
-      "dma200": 1275.44
+      "dma200": 1275.45
     },
     "HDFCBANK": {
       "dates": [
@@ -703,8 +701,8 @@
         736.7,
         846.2
       ],
-      "dma50": 771.37,
-      "dma200": 769.35
+      "dma50": 771.33,
+      "dma200": 769.34
     },
     "HINDUNILVR": {
       "dates": [
@@ -749,8 +747,8 @@
         1958.53,
         2141.8
       ],
-      "dma50": 1971.83,
-      "dma200": 2074.39
+      "dma50": 1971.76,
+      "dma200": 2074.38
     },
     "ICICIBANK": {
       "dates": [
@@ -795,7 +793,7 @@
         1424.1,
         1640.0
       ],
-      "dma50": 1494.16,
+      "dma50": 1494.14,
       "dma200": 1377.21
     },
     "INFY": {
@@ -841,8 +839,8 @@
         1128.2,
         1130.0
       ],
-      "dma50": 1117.47,
-      "dma200": 1125.24
+      "dma50": 1117.31,
+      "dma200": 1125.2
     },
     "ITC": {
       "dates": [
@@ -887,7 +885,7 @@
         280.0,
         309.25
       ],
-      "dma50": 280.45,
+      "dma50": 280.46,
       "dma200": 285.15
     },
     "LT": {
@@ -933,8 +931,8 @@
         3944.4,
         4156.0
       ],
-      "dma50": 3937.21,
-      "dma200": 3940.34
+      "dma50": 3937.46,
+      "dma200": 3940.4
     },
     "M&M": {
       "dates": [
@@ -979,8 +977,8 @@
         2961.9,
         3509.5
       ],
-      "dma50": 3135.17,
-      "dma200": 3157.93
+      "dma50": 3135.65,
+      "dma200": 3158.05
     },
     "MARUTI": {
       "dates": [
@@ -1025,8 +1023,8 @@
         11995.0,
         14200.0
       ],
-      "dma50": 12440.46,
-      "dma200": 13089.73
+      "dma50": 12440.14,
+      "dma200": 13089.65
     },
     "NTPC": {
       "dates": [
@@ -1071,8 +1069,8 @@
         318.9,
         318.0
       ],
-      "dma50": 316.05,
-      "dma200": 345.87
+      "dma50": 316.0,
+      "dma200": 345.86
     },
     "RELIANCE": {
       "dates": [
@@ -1117,8 +1115,8 @@
         1311.0,
         1373.9
       ],
-      "dma50": 1273.2,
-      "dma200": 1314.34
+      "dma50": 1273.08,
+      "dma200": 1314.3
     },
     "RVNL": {
       "dates": [
@@ -1209,8 +1207,8 @@
         979.0,
         1138.15
       ],
-      "dma50": 1036.65,
-      "dma200": 1036.67
+      "dma50": 1036.72,
+      "dma200": 1036.69
     },
     "SUNPHARMA": {
       "dates": [
@@ -1255,7 +1253,7 @@
         1773.4,
         1901.0
       ],
-      "dma50": 1833.26,
+      "dma50": 1833.24,
       "dma200": 1835.24
     },
     "TCS": {
@@ -1301,8 +1299,8 @@
         2436.0,
         2517.3
       ],
-      "dma50": 2421.17,
-      "dma200": 2328.62
+      "dma50": 2421.0,
+      "dma200": 2328.57
     },
     "TITAN": {
       "dates": [
@@ -1347,8 +1345,8 @@
         4754.4,
         4686.6
       ],
-      "dma50": 4610.45,
-      "dma200": 4524.3
+      "dma50": 4611.35,
+      "dma200": 4524.52
     }
   },
   "corp_actions": {
@@ -1379,57 +1377,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 0.96,
-      "note": "Close 64,480.25 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.07,
+      "note": "Close 64,552.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -0.64,
-      "note": "Close 34,273.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.88,
+      "note": "Close 34,191.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 1.14,
-      "note": "Close 28,558.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": 1.64,
+      "note": "Close 28,700.35 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.07,
-      "note": "Close 30,237.05 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.11,
+      "note": "Close 30,224.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 0.28,
-      "note": "Close 49,173.20 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.24,
+      "note": "Close 49,150.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": 0.18,
-      "note": "Close 36,798.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.09,
+      "note": "Close 36,702.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": 0.84,
-      "note": "Close 9,389.70 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.68,
+      "note": "Close 9,374.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.72,
-      "note": "Close 12,408.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.93,
+      "note": "Close 12,434.55 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
     "score": 68,
     "label": "Greed",
-    "nifty_chg": 0.84,
-    "bank_chg": 0.96,
-    "vix": 14.72
+    "nifty_chg": 0.79,
+    "bank_chg": 1.07,
+    "vix": 14.85
   }
 }
