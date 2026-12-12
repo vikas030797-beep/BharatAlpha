@@ -1,125 +1,183 @@
 {
-  "updated_at_ist": "11 Dec 2026, 09:15 PM IST",
+  "updated_at_ist": "12 Dec 2026, 11:28 AM IST",
   "market_total_listed": 5846,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1096.0,
+      "cmp": NaN,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": 2.11
+      "chg": NaN
     },
     "BEL": {
-      "cmp": 421.0,
+      "cmp": NaN,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2024.0,
+      "cmp": NaN,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 1.2
+      "chg": NaN
     },
     "GOLDBEES": {
-      "cmp": 104.37,
+      "cmp": NaN,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5484.5,
+      "cmp": NaN,
       "high52": 5696.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1536.1,
+      "cmp": NaN,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -1.31
+      "chg": NaN
     },
     "HDFCBANK": {
-      "cmp": 867.65,
+      "cmp": NaN,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": 1.6
+      "chg": NaN
     },
     "HINDUNILVR": {
-      "cmp": 2198.8,
+      "cmp": NaN,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1674.0,
+      "cmp": NaN,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 0.84
+      "chg": NaN
     },
     "INFY": {
-      "cmp": 1204.0,
+      "cmp": NaN,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -1.95
+      "chg": NaN
     },
     "ITC": {
-      "cmp": 305.5,
+      "cmp": NaN,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4163.5,
+      "cmp": NaN,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 1.23
+      "chg": NaN
     },
     "M&M": {
-      "cmp": 3480.0,
+      "cmp": NaN,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13750.0,
+      "cmp": NaN,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 318.2,
+      "cmp": NaN,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1284.7,
+      "cmp": NaN,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.46
+      "chg": NaN
     },
     "RVNL": {
-      "cmp": 187.25,
+      "cmp": NaN,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1141.0,
+      "cmp": NaN,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": 0.93
+      "chg": NaN
     },
     "SUNPHARMA": {
-      "cmp": 1927.0,
+      "cmp": NaN,
       "high52": 2046.9,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2646.6,
+      "cmp": NaN,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -0.88
+      "chg": NaN
     },
     "TITAN": {
-      "cmp": 4811.8,
+      "cmp": NaN,
       "high52": 5186.7,
       "low52": 3764.65
     }
   },
   "news": [
+    {
+      "title": "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
+      "summary": "Retail investors submitted bids for 47.83 lakh SAIL shares on Friday, when bidding in their category closed. That fell short of the 2.89 crore shares reserved for them. Non-retail investors bid for 2.22 crore shares, bringing their portion ",
+      "source": "Economic Times Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
+      "summary": "After a week of losses, markets head into the next with Oracle and Micron earnings in focus. Investors will weigh cloud growth, data-centre funding, margins and order trends against worries over AI spending. Senators are set to question Com",
+      "source": "Economic Times Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+      "summary": "European shares ended Friday at a two-week low, with the STOXX 600 down 0.64% on the day and 2% for the week, ending a two-week winning run. Energy and banking stocks weakened amid US inflation worries, while investors reassessed rate forec",
+      "source": "Economic Times Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Financial Services",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+      "summary": "Gold prices rebounded on Friday as a weaker dollar and falling Treasury yields supported bullion. Prices recovered from a one-week low, but gold remained set for a 1.7% weekly decline. The Federal Reserve raised rates by 25 basis points and",
+      "source": "Economic Times Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Four takeaways from all-night stock market\u2019s first week",
+      "summary": "Major U.S. exchanges have launched overnight stock trading, giving Asian investors and retail traders more flexibility. In its first week, activity centered on technology shares, AI funds, leveraged products and low-priced stocks. Average o",
+      "source": "Economic Times Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
     {
       "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
       "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
@@ -133,193 +191,137 @@
       ]
     },
     {
-      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
-      "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming months, with Share India",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
-      "sentiment": "Bullish",
+      "title": "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
+      "summary": "Gold and silver recovered Friday after a steep sell-off but still posted weekly losses, pressured by the Federal Reserve\u2019s rate hike, a stronger dollar and elevated Treasury yields. Analysts expect volatility to continue, with central-bank ",
+      "source": "Livemint Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
+      "sentiment": "Caution",
       "sectors": [
-        "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "US Stock Market Live Updates: US market muted as chip recovery met with AI, rate-hike risks",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
-      "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing him of helping procure servers and arrang",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
-      "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "India bonds notch first weekly gain in three as oil, US yields slide",
-      "summary": "Indian government bonds recorded their first weekly gain in three weeks, supported by falling crude oil prices and declining US Treasury yields.",
-      "source": "Economic Times Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms",
-      "sentiment": "Bullish",
-      "sectors": [
+        "Financial Services",
         "Automobiles"
       ]
     },
     {
-      "title": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
-      "summary": "Indian Railway Finance Corporation became the first railway PSU and the 15th central public sector enterprise to receive Maharatna status. The company said it advanced from Miniratna-I to Maharatna in 21 months, the fastest rise since the c",
+      "title": "Upcoming Bonus issue and reverse stock split record dates next week Dec 14-18 - Shreeji Global and Mittal Lifestyle",
+      "summary": "Shreeji Global FMCG announced a 1:1 bonus issue, while Mittal Life Style set December 15, 2026, as the record date for a 10:1 reverse stock split. Both actions change share counts, but do not automatically increase investment value.&amp;nbs",
       "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-bonus-issue-and-reverse-stock-split-record-dates-next-week-dec-14-18-shreeji-global-and-mittal-lifestyle-11797047874651.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
-      "summary": "The benchmark has closed above 26000 only once since early Jan as the level has been a technical and psychological hurdle for more than two years and will take time to be decisively breached , say experts&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
-      "sentiment": "Bullish",
-      "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "IPO jackpots of 2026: 5 IPOs that rewarded investors with 465% return - Indo-MIM, Accretion Nutraveda to Devson Catalyst",
-      "summary": "India\u2019s IPO market stayed active in 2026, with 248 BSE listings so far. Several stocks delivered strong gains from their issue prices, led by Vans Electroengineerings at nearly 465%. Of the mainboard IPOs, 187 traded above their issue price",
+      "title": "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
+      "summary": "Jefferies strategist Christopher Wood sees gold nearing a floor around $3,500 an ounce after a sharp retreat, and continues to favor bullion over Bitcoin. Central-bank buying and reduced futures speculation offer support, though higher inte",
       "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/greed-and-fear-report-chris-wood-of-jefferies-prefers-gold-over-bitcoin-sees-yellow-metal-bottoming-out-soon-11797048868665.html",
       "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+      "summary": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index\u2019s annual reconstitution, the benchmark\u2019s overseer said Friday.",
+      "source": "Livemint Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle-11797048704874.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
+      "summary": "Stock market prediction: Sumeet Bagadia of Choice Broking believes that Dalal Street structure is positive",
+      "source": "Livemint Markets",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-asian-paints-eicher-motors-bajaj-finance-shares-target-stoploss-11797045329045.html",
+      "sentiment": "Watch",
       "sectors": [
         "Capital Goods",
         "Automobiles"
       ]
     },
     {
-      "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
-      "summary": "Nifty prediction for Monday, next week, December 14: Nifty currently holds above 20-DMA. Analysts said that Nifty has faced rejection from the resistance zone of 26,070\u201326,100 multiple times. Nifty may remain in a consolidation phase until ",
+      "title": "Pros and cons of investing in Afcons Infrastructure",
+      "summary": "Should investors consider the stock of Afcons Infra?",
       "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Construction"
+      ]
+    },
+    {
+      "title": "Nvidia scandal: How Alice Huang and Megaspeed stayed off the US blacklist despite red flags",
+      "summary": "US investigators suspected Singapore-based Megaspeed of helping divert advanced Nvidia chips to China, but former Commerce officials say efforts to blacklist the company stalled under senior leaders.&amp;nbsp;",
+      "source": "Livemint Companies",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/nvidia-scandal-how-alice-huang-and-megaspeed-stayed-off-the-us-blacklist-despite-red-flags-11797047803532.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
-      "summary": "Indian equities rose nearly 1% this week, supported by foreign buying in IT stocks, even as global markets sold off amid concerns over AI spending and interest rates. Sticky inflation and fresh listings could keep the market range-bound",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
-      "sentiment": "Bullish",
+      "title": "\u2018Death knell\u2019 for SpiceJet? SEBI deepens probe as airline fights for survival over \u2018disclosure violation,\u2019 says Report",
+      "summary": "SEBI is examining the airline's accounts and financial results from the past couple of years, assessing the use of company funds, sources were quoted as saying. The probe is at a preliminary stage and no findings have been made, they added.",
+      "source": "Livemint Companies",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/death-knell-for-spicejet-sebi-deepens-probe-as-airline-fights-for-survival-over-disclosure-violation-says-report-11797052529318.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Automobiles"
+        "Financial Services"
       ]
     },
     {
-      "title": "Tata Sons IPO news: Rahul Gandhi calls listing a \u2018coerced transfer of control\u2019 as company commits to 180-day timeline",
-      "summary": "Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing.",
-      "source": "Livemint Markets",
-      "date": "Fri, 11 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+      "title": "Nvidia\u2019s China chip-smuggling probe: How Jensen Huang\u2019s Trump ties allegedly slowed US investigations",
+      "summary": "Commerce Department officials were cautious in investigating suspected Nvidia chip smuggling, partly because of CEO Jensen Huang\u2019s ties to President Trump, a report alleges",
+      "source": "Livemint Companies",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Elon Musk\u2019s SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here\u2019s why",
+      "summary": "Elon Musk's SpaceX is planning a 64-foot wall around its Mississippi power plant amid persistent noise complaints from nearby residents. The proposed barrier comes as communities increasingly raise concerns about noise pollution from expand",
+      "source": "Livemint Companies",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
+      "title": "OpenAI eyes H1 2027 IPO after Anthropic debut: Can public markets justify its $1.25 trillion valuation?",
+      "summary": "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings. It may need to surpass its $1.25 trillion private valuation, but questions about revenue growth, its consumer-focused business model could complicate it",
+      "source": "Livemint Companies",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-markets-justify-its-1-25-trillion-valuation-11797044026277.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
         "Information Technology"
       ]
     },
     {
-      "title": "RBI cancels registration of 36 NBFCs on December 11 \u2014 check full list of affected firms",
-      "summary": "The enforcement action comes alongside a separate regulatory push by the central bank to tighten checks on who can buy major stakes or take control of NBFCs.",
+      "title": "Nvidia rolls out fresh stock awards amid share rout: What's changing for employees and executives",
+      "summary": "Nvidia is offering make-up stock grants to some newer employees after its shares fell about 32% amid scrutiny of CEO Jensen Huang and company practices.&amp;nbsp;",
       "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/news/rbi-cancels-registration-of-36-nbfcs-on-december-11-check-full-list-of-affected-firms-11796999864956.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "SpiceJet calls BSE trading suspension a \u2018death knell\u2019, moves SAT",
-      "summary": "The airline told the tribunal on Friday that the BSE suspension could derail a potential  \u20b92,000-crore fundraise and hamper its revival efforts. It has sought until 31 December to meet pending listing requirements.",
-      "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Kapston Services: Why Telugu stars Nagarjuna, Ram Charan and Kalyan Ram are betting big on this  \u20b92,200-crore company",
-      "summary": "Telugu actors Nagarjuna, Ram Charan and Kalyan Ram have bought shares in Hyderabad-based Kapston Services. The company works in staffing and facility management and has also entered the home-services market. Its shares have seen strong grow",
-      "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/news/kapston-services-why-telugu-stars-nagarjuna-ram-charan-and-kalyan-ram-are-betting-big-on-this-rs-2-200-crore-company-11796987275493.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Sahara Refund Update: Govt seeks SC approval to withdraw additional  \u20b95,000 crore, says report \u2014 What we know so far",
-      "summary": "The Centre approached the Supreme Court seeking permission to withdraw an additional  \u20b95,000 crore from the Sahara-SEBI Refund Account, reports claimed.",
-      "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/sahara-refund-update-govt-seeks-sc-approval-to-withdraw-additional-rs-5-000-crore-says-report-what-we-know-so-far-11796972881303.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO",
-      "summary": "PhysicsWallah appointed Puneet Kala, a technology leader with more than 20 years of experience at companies including Atlassian, Apna, Swiggy and Walmart Labs, as CTO.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/people/who-is-puneet-kala-physicswallah-appoints-former-atlassian-swiggy-executive-as-cto-11796968492838.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "KG Basin Case: Reliance Industries, Govt reach settlement through mediation - What was the matter all about? Explained",
-      "summary": "KG Basin case: Reliance Industries Limited (RIL) and the Central government on Friday reached a settlement in the KG Basin case through a mediation.",
-      "source": "Livemint Companies",
-      "date": "\u5468\u4e94, 11 12\u6708 2026 ",
-      "url": "https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html",
+      "date": "Sat, 12 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/nvidia-rolls-out-fresh-stock-awards-amid-share-rout-whats-changing-for-employees-and-executives-11797040755319.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
@@ -358,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "84,623.56",
-      "chg": 0.93
+      "val": "84,605.19",
+      "chg": 0.91
     },
     {
       "name": "BANK NIFTY",
@@ -369,17 +371,17 @@
     {
       "name": "INDIA VIX",
       "val": "14.85",
-      "chg": 2.24
+      "chg": 2.27
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9104.37",
-      "chg": -1.02
+      "val": "\u20b9nan",
+      "chg": NaN
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.32",
-      "chg": -0.19
+      "val": "\u20b992.42",
+      "chg": -0.35
     }
   ],
   "history": {
@@ -426,8 +428,8 @@
         994.0,
         1131.35
       ],
-      "dma50": 1023.38,
-      "dma200": 987.2
+      "dma50": 1021.9,
+      "dma200": 986.66
     },
     "BEL": {
       "dates": [
@@ -472,8 +474,8 @@
         398.0,
         404.3
       ],
-      "dma50": 391.72,
-      "dma200": 411.89
+      "dma50": 391.13,
+      "dma200": 411.85
     },
     "BHARTIARTL": {
       "dates": [
@@ -518,8 +520,8 @@
         2067.6,
         2117.5
       ],
-      "dma50": 1982.84,
-      "dma200": 1887.83
+      "dma50": 1982.0,
+      "dma200": 1887.15
     },
     "GOLDBEES": {
       "dates": [
@@ -564,8 +566,8 @@
         116.41,
         100.11
       ],
-      "dma50": 112.85,
-      "dma200": 121.42
+      "dma50": 113.03,
+      "dma200": 121.51
     },
     "HAL": {
       "dates": [
@@ -610,8 +612,8 @@
         5079.1,
         4936.0
       ],
-      "dma50": 4956.64,
-      "dma200": 4549.85
+      "dma50": 4945.86,
+      "dma200": 4545.15
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +658,8 @@
         1405.0,
         1380.0
       ],
-      "dma50": 1376.71,
-      "dma200": 1275.45
+      "dma50": 1373.46,
+      "dma200": 1274.14
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +704,8 @@
         736.7,
         846.2
       ],
-      "dma50": 771.33,
-      "dma200": 769.34
+      "dma50": 769.37,
+      "dma200": 768.84
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +750,8 @@
         1958.53,
         2141.8
       ],
-      "dma50": 1971.76,
-      "dma200": 2074.38
+      "dma50": 1967.13,
+      "dma200": 2073.75
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +796,8 @@
         1424.1,
         1640.0
       ],
-      "dma50": 1494.14,
-      "dma200": 1377.21
+      "dma50": 1490.47,
+      "dma200": 1375.72
     },
     "INFY": {
       "dates": [
@@ -840,8 +842,8 @@
         1128.2,
         1130.0
       ],
-      "dma50": 1117.31,
-      "dma200": 1125.2
+      "dma50": 1115.54,
+      "dma200": 1124.81
     },
     "ITC": {
       "dates": [
@@ -886,8 +888,8 @@
         280.0,
         309.25
       ],
-      "dma50": 280.46,
-      "dma200": 285.15
+      "dma50": 279.95,
+      "dma200": 285.05
     },
     "LT": {
       "dates": [
@@ -932,8 +934,8 @@
         3944.4,
         4156.0
       ],
-      "dma50": 3937.46,
-      "dma200": 3940.4
+      "dma50": 3932.84,
+      "dma200": 3939.28
     },
     "M&M": {
       "dates": [
@@ -978,8 +980,8 @@
         2961.9,
         3509.5
       ],
-      "dma50": 3135.65,
-      "dma200": 3158.05
+      "dma50": 3128.62,
+      "dma200": 3156.43
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +1026,8 @@
         11995.0,
         14200.0
       ],
-      "dma50": 12440.14,
-      "dma200": 13089.65
+      "dma50": 12413.41,
+      "dma200": 13086.34
     },
     "NTPC": {
       "dates": [
@@ -1070,8 +1072,8 @@
         318.9,
         318.0
       ],
-      "dma50": 316.0,
-      "dma200": 345.86
+      "dma50": 315.96,
+      "dma200": 346.0
     },
     "RELIANCE": {
       "dates": [
@@ -1116,8 +1118,8 @@
         1311.0,
         1373.9
       ],
-      "dma50": 1273.08,
-      "dma200": 1314.3
+      "dma50": 1272.84,
+      "dma200": 1314.45
     },
     "RVNL": {
       "dates": [
@@ -1162,8 +1164,8 @@
         191.23,
         185.09
       ],
-      "dma50": 191.46,
-      "dma200": 235.8
+      "dma50": 191.54,
+      "dma200": 236.04
     },
     "SBIN": {
       "dates": [
@@ -1208,8 +1210,8 @@
         979.0,
         1138.15
       ],
-      "dma50": 1036.72,
-      "dma200": 1036.69
+      "dma50": 1034.6,
+      "dma200": 1036.16
     },
     "SUNPHARMA": {
       "dates": [
@@ -1254,8 +1256,8 @@
         1773.4,
         1901.0
       ],
-      "dma50": 1833.24,
-      "dma200": 1835.24
+      "dma50": 1831.33,
+      "dma200": 1834.78
     },
     "TCS": {
       "dates": [
@@ -1300,8 +1302,8 @@
         2436.0,
         2517.3
       ],
-      "dma50": 2421.0,
-      "dma200": 2328.57
+      "dma50": 2416.4,
+      "dma200": 2326.98
     },
     "TITAN": {
       "dates": [
@@ -1346,8 +1348,8 @@
         4754.4,
         4686.6
       ],
-      "dma50": 4611.35,
-      "dma200": 4524.52
+      "dma50": 4607.26,
+      "dma200": 4523.08
     }
   },
   "corp_actions": {
@@ -1385,7 +1387,7 @@
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
       "chg": -0.88,
-      "note": "Close 34,191.60 \u00b7 Auto-synced via GitHub Action"
+      "note": "Close 34,191.65 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
@@ -1425,8 +1427,8 @@
     }
   ],
   "market_mood": {
-    "score": 68,
-    "label": "Greed",
+    "score": 55,
+    "label": "Neutral",
     "nifty_chg": 0.79,
     "bank_chg": 1.07,
     "vix": 14.85
