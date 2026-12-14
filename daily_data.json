@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "14 Dec 2026, 04:10 PM IST",
-  "market_total_listed": 5858,
+  "updated_at_ist": "14 Dec 2026, 05:30 PM IST",
+  "market_total_listed": 5959,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,30 @@
   },
   "news": [
     {
+      "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
+      "summary": "Gold's 2027 outlook hinges on interest rates, the US dollar, geopolitical risks and central bank buying. The World Gold Council outlines potential bull and bear scenarios.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 14 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+      "summary": "The rupee rose 0.26% to close at 92.18 per dollar Monday, after reaching a two-week high. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. Oil below $90 a barrel lifted sentiment after retreating from",
+      "source": "Economic Times Markets",
+      "date": "Mon, 14 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
       "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
       "summary": "The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations. Goldman Sachs advised curre",
       "source": "Economic Times Markets",
@@ -169,27 +193,39 @@
       ]
     },
     {
-      "title": "Alphabet vs Meta: Which AI stock is a better buy for 2027?",
-      "summary": "Alphabet and Meta are expanding AI investments, but Alphabet's diversified revenue, stronger profitability, growing cloud business and lower valuation give it an edge in the 2027 investment comparison.",
-      "source": "Economic Times Markets",
+      "title": "BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price",
+      "summary": "Sensex closed nearly flat and Nifty edged higher as investors booked profits in IT, PSU banking and FMCG shares ahead of inflation data. Late buying helped Sensex recover most of its intraday losses. Analyst Chandan Taparia recommended BSE ",
+      "source": "Livemint Markets",
       "date": "Mon, 14 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-vs-meta-which-ai-stock-is-a-better-buy-for-2027/slideshow/136718697.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Gold, silver price forecast: Will US inflation data trigger a recovery or deepen market losses this week?",
+      "summary": "Gold and silver prices face pressure ahead of US PPI data as Fed rate hike expectations persist. Check key support and resistance levels.",
+      "source": "Livemint Markets",
+      "date": "Mon, 14 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-will-us-inflation-data-trigger-a-recovery-or-deepen-market-losses-this-week-11797243275228.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Automobiles",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Penny stock under  \u20b95 jumps over 7% despite weak trends on Dalal Street; has 1:10 stock split, 2:1 bonus shares history",
+      "summary": "Nandan Denim drew investor attention after an intraday rally of more than 7% against a subdued market, though it closed at  \u20b92.40, down 0.41%. The stock has recently gained weekly but remains lower over one, 3 and 6 months and YTD. Key tech",
+      "source": "Livemint Markets",
+      "date": "Mon, 14 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-5-jumps-over-7-despite-weak-trends-on-dalal-street-has-1-10-stock-split-2-1-bonus-shares-history-11797242543692.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
-      "summary": "Global markets face a packed week with key central bank decisions, Oracle and Micron earnings, US economic data and the G20 summit in focus. Investors will also track yen weakness and Nvidia's China chip business.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 14 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
       ]
     },
     {
@@ -228,37 +264,25 @@
       ]
     },
     {
-      "title": "Data Patterns has growth levers beyond AMCA, but execution is key",
-      "summary": "Beyond the potential Advanced Medium Combat Aircraft opportunity, radar deliveries, BrahMos seekers and Tejas avionics offer growth avenues for Data Patterns. But after a weak first half and a sharp stock rally, converting its order pipelin",
-      "source": "Livemint Markets",
+      "title": "SpiceJet\u2019s auditor exits draw Sebi scrutiny amid financial oversight concerns",
+      "summary": "The latest exit came on 5 December, when Kalyaniwalla &amp;amp; Mistry LLP resigned as SpiceJet's statutory auditor, 14 months after it was appointed.",
+      "source": "Livemint Companies",
       "date": "Mon, 14 Dec 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/data-patterns-has-growth-levers-beyond-amca-but-execution-is-key-11797237139477.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "108% YTD returns! Speciality retail stock under  \u20b950 jumps 20% despite Sensex, Nifty sell-off; hits 52-week high",
-      "summary": "Speciality retail stock under  \u20b950 has risen from  \u20b923.68 to  \u20b946.50 per share in 2026, logging around 108% YTD rally",
-      "source": "Livemint Markets",
-      "date": "Mon, 14 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/108-ytd-returns-speciality-retail-stock-under-rs-50-jumps-20-despite-sensex-nifty-sell-off-hits-52-week-high-11797239084032.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "26% up in 2026! Small-cap multibagger textile stock hits 52-week high on India-Canada trade deal | Check share returns",
-      "summary": "Small-cap multibagger stock: Gokaldas Exports shares surged nearly 9% in intraday trade on Monday, December 14, to hit a fresh 52-week high.",
-      "source": "Livemint Markets",
-      "date": "Mon, 14 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-multibagger-textile-stock-gokaldas-exports-hits-52-week-high-on-india-canada-trade-deal-check-share-returns-11797239748242.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/spicejet-auditor-exits-draw-sebi-scrutiny-amid-financial-oversight-concerns-11797244957808.html",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology"
+      ]
+    },
+    {
+      "title": "Govt extends support to SpiceJet, sets Dec 17 deadline to resolve dues: 'Don't want any airline to shut shop'",
+      "summary": "Kinjarapu Ram Mohan Naidu acknowledged SpiceJet\u2019s financial challenges, stating that the government had asked the airline to resolve all its outstanding issues by December 17.",
+      "source": "Livemint Companies",
+      "date": "Mon, 14 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/govt-extends-support-to-spicejet-sets-dec-17-deadline-to-resolve-dues-dont-want-any-airline-to-shut-shop-11797243586444.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods"
       ]
     },
     {
@@ -308,29 +332,6 @@
       ]
     },
     {
-      "title": "BaRupOn plans Venezuela sourcing to make rare earth magnets in India, sell to US defence and aerospace manufacturers",
-      "summary": "Margins for sales of rare earth magnets to US defence and aerospace companies are 300-400% compared with 12-15% for sales to electric vehicle manufacturers.",
-      "source": "Livemint Companies",
-      "date": "Mon, 14 Dec 2026",
-      "url": "https://www.livemint.com/companies/barupon-venezuela-sourcing-rare-earth-magnets-india-sell-us-defence-aerospace-manufacturers-11797223125824.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "Kalyani family inheritance feud: SC proposes appointing former CJI as sole arbitrator to resolve  \u20b91 lakh crore dispute",
-      "summary": "After mediation failed, the Supreme Court urged the Kalyani family to submit its inheritance dispute to a sole arbitrator, with a six-month timeline proposed. The case involves claims to ancestral assets worth over  \u20b91 lakh crore, including",
-      "source": "Livemint Companies",
-      "date": "Mon, 14 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/kalyani-family-inheritance-feud-sc-proposes-appointing-former-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-dispute-11797231443276.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -363,8 +364,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "84,350.42",
-      "chg": -0.3
+      "val": "84,602.55",
+      "chg": -0.0
     },
     {
       "name": "BANK NIFTY",
