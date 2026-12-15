@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "15 Dec 2026, 03:53 PM IST",
-  "market_total_listed": 5960,
+  "updated_at_ist": "15 Dec 2026, 05:18 PM IST",
+  "market_total_listed": 5855,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,29 @@
   },
   "news": [
     {
+      "title": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+      "summary": "Five BSE 150 MidCap stocks, including Container Corporation, NLC India, Patanjali Foods, Supreme Industries and Vishal Mega Mart, hit fresh 52-week lows on Tuesday as the Sensex declined 143 points amid persistent selling pressure.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+      "summary": "Trade uncertainty eased and foreign investors bought equities, lifting the rupee 0.2% to 91.99 per dollar Tuesday. India and the United States finalized a pact targeting $500 billion in trade by 2030. Expected Europe and partner deals may b",
+      "source": "Economic Times Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
       "summary": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
       "source": "Economic Times Markets",
@@ -167,27 +190,61 @@
       ]
     },
     {
-      "title": "Adani Ports, BEL among Motilal Oswal\u2019s top 10 least attractive stocks. Do you own any?",
-      "summary": "Motilal Oswal identified ten top-100 companies trading above their own ten-year average price-to-earnings ratios. Torrent Pharma topped the group at 80.8, compared with its historical average of 45.1. Bosch, Divi\u2019s Laboratories and Dr Reddy",
-      "source": "Economic Times Markets",
+      "title": "US Stock Markets Today: Dow Jones, S&amp;P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data",
+      "summary": "US stock futures jumped over 1 per cent on Tuesday as investors awaited the November PPI report for clues on the Federal Reserve's interest rate trajectory. Could a hotter-than-expected reading trigger further selling in technology stocks",
+      "source": "Livemint Markets",
       "date": "Tue, 15 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-dow-jones-s-p-500-nasdaq-futures-jump-over-1-as-investors-await-wholesale-inflation-data-11797331864219.html",
       "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Power"
-      ]
-    },
-    {
-      "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
-      "summary": "As of December 14, 2026, Nifty 50 had gained 3%, 11% and 10% over one, three and six months, respectively. Reported figures showed five constituents outperforming the benchmark across these periods. Eternal led the cited stocks, rising 11%,",
-      "source": "Economic Times Markets",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
-      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Information Technology"
+      ]
+    },
+    {
+      "title": "Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?",
+      "summary": "Lokesh Machines shares jumped 10% to  \u20b9367 on Tuesday, supported by trading volume more than 51 times the weekly average. The stock has gained 126% this year. In Q2 FY27, revenue rose 19.7% year on year to  \u20b960.37 crore, while net profit mo",
+      "source": "Livemint Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-lokesh-machines-shares-surge-10-on-heavy-volumes-rally-over-125-in-2026-whats-driving-the-gains-11797331765101.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "India-US trade deal: 30 stocks in focus as 15 sectors eye export gains from lower tariffs;who benefits? Experts weigh in",
+      "summary": "India-US announced an interim trade agreement proposing a 17% tariff on eligible Indian goods and exemptions from additional tariffs on more than 1,850 product categories. The terms could boost exporters across textiles, jewellery, pharmace",
+      "source": "Livemint Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Healthcare",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price",
+      "summary": "Top stocks to buy: Kotak Institutional Equities has upgraded Tata Steel to Buy rating from Add for a target price to  \u20b9200. The brokerage has also recommended a Buy rating on SAIL, Jindal Steel, and JSW Steel.",
+      "source": "Livemint Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/tata-steel-sail-jindal-steel-jsw-steel-kotaks-top-stocks-to-buy-from-metal-sector-for-30-returns-with-target-price-11797330340219.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Gala Precision Engineering shares pop 16% in biggest 1-day rise in 10 months; what's behind the sudden surge?",
+      "summary": "Gala Precision Engineering shares rose 16% to an 18-month high of  \u20b91,390, supported by trading volumes nearly 125 times the weekly average.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Tue, 15 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/gala-precision-engineering-shares-pop-16-in-biggest-1-day-rise-in-10-months-whats-behind-the-sudden-surge-11797329363168.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -202,61 +259,36 @@
       ]
     },
     {
-      "title": "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
-      "summary": "Rico Auto Industries shares rose nearly 12% on Tuesday amid strength in auto ancillary stocks, optimism over new orders, FY27 revenue targets and potential tariff relief from an India-US trade deal.&amp;nbsp;",
-      "source": "Livemint Markets",
+      "title": "Bill Ackman\u2019s Pershing Square avoids Nvidia, favours Microsoft, Netflix and Uber",
+      "summary": "Hedge fund sees difficulty in forecasting Nvidia\u2019s future growth; Microsoft remains its largest holding, accounting for 12.4% of the portfolio",
+      "source": "Livemint Companies",
       "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?",
-      "summary": "Godrej Properties reported first-half FY27 gross sales bookings of  \u20b9167 billion, up 7% year on year. ICICI Securities expects a strong launch pipeline and improved cash flows to support growth, retaining its Buy rating.",
-      "source": "Livemint Markets",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Svatantra Microfin IPO: rapid growth, low bad loans and a credit-cycle risk",
-      "summary": "Ananya Birla-backed Svatantra Microfin has expanded rapidly despite a two-year industry downturn, but investors must weigh its growth and relatively low bad loans against the risks of unsecured lending.",
-      "source": "Livemint Markets",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-rapid-growth-low-bad-loans-credit-cycle-risk-11797312835792.html",
+      "url": "https://www.livemint.com/companies/bill-ackman-s-pershing-square-avoids-nvidia-favours-microsoft-netflix-and-uber-11797332457614.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Guaranteed 12% fixed return: Explore this bond with A credit rating; check maturity date, interest payout",
-      "summary": "Yeemak bond comes with an annual fixed interest rate of 12 per cent and an \u2018A\u2019 credit rating. The bond pays interest to the investors four times in a year.",
-      "source": "Livemint Markets",
+      "title": "Licious set for $220-240 million funding round led by ADIA",
+      "summary": "The proposed round will include a mix of primary and secondary investments, with ADIA set to buy out early investors and facilitate an employee stock options buyback ahead of Licious\u2019s planned 2028 IPO.",
+      "source": "Livemint Companies",
       "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/guaranteed-12-fixed-return-explore-this-bond-with-a-credit-rating-check-maturity-date-interest-payout-11797324934507.html",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/companies/licious-set-for-220-240-million-funding-round-led-by-adia-11797330426134.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
-      "title": "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?",
-      "summary": "Silver has plunged about 65% from its January 2026 record, with prices near $42.58 an ounce and domestic futures down 64.67% from their peak. Higher-rate expectations, a stronger dollar, market turmoil and ETF outflows have weighed on price",
-      "source": "Livemint Markets",
+      "title": "US trade deal gives India strategic GPU, electronics fillip",
+      "summary": "Up to $150 billion-200 billion of the trade deal\u2019s goal of India buying $500 billion worth of goods from the US in five years could come from the import of chips and associated networking equipment for data centres",
+      "source": "Livemint Companies",
       "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/companies/news/us-trade-deal-india-strategic-gpu-electronics-fillip-11797329105689.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Gold & Commodities"
+        "Financial Services"
       ]
     },
     {
@@ -296,39 +328,6 @@
       ]
     },
     {
-      "title": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
-      "summary": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
-      "source": "Livemint Companies",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Country Delight raises $25 million from existing investor Temasek",
-      "summary": "Country Delight will use the fresh capital towards capex and capacity expansion, drive business growth and enhance brand building.",
-      "source": "Livemint Companies",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction"
-      ]
-    },
-    {
-      "title": "Embassy Reit, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru",
-      "summary": "India\u2019s hospitality opportunity is becoming increasingly diverse, with growth both in the top metros and beyond traditional hotel markets and formats.",
-      "source": "Livemint Companies",
-      "date": "Tue, 15 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/embassy-reit-hilton-waldorf-astoria-hotel-industry-india-11797311032888.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -361,7 +360,7 @@
     },
     {
       "name": "SENSEX",
-      "val": "84,460.53",
+      "val": "84,459.91",
       "chg": -0.17
     },
     {
