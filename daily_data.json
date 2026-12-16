@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "16 Dec 2026, 04:26 PM IST",
-  "market_total_listed": 5858,
+  "updated_at_ist": "16 Dec 2026, 08:27 PM IST",
+  "market_total_listed": 5810,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,11 +121,71 @@
   },
   "news": [
     {
-      "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-      "summary": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
+      "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
+      "summary": "European luxury stocks sank to four-year lows on Wednesday as analyst downgrades and weakening demand dimmed hopes for a recovery. The STOXX Luxury 10 fell 2.6%, its lowest mark since November 2022. Lower price targets for Moncler, Ferragam",
       "source": "Economic Times Markets",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+      "summary": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank report",
+      "source": "Economic Times Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "FMCG"
+      ]
+    },
+    {
+      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+      "summary": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach. HSBC ",
+      "source": "Economic Times Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
+      "summary": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading s",
+      "source": "Economic Times Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+      "summary": "InCred Holdings shares ended higher on debut, recovering from an initial listing discount on both exchanges. The stock listed at Rs 129 on BSE and Rs 129.80 on NSE, below its Rs 130 issue price. It closed at Rs 139.70 on BSE and Rs 141.09 o",
+      "source": "Economic Times Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
+      "summary": "Mahindra Lifespace has leased 41.32 acres at its Chennai industrial park to Princeton Digital Group (PDG), expanding the company\u2019s development footprint at Origins by Mahindra to more than 51 acres. The park is a joint venture between Mahin",
+      "source": "Economic Times Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology",
@@ -133,44 +193,11 @@
       ]
     },
     {
-      "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
-      "summary": "",
-      "source": "Economic Times Markets",
+      "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
+      "summary": "Stocks to buy tomorrow for short term: Harish Jujarey of Prithvi Finmart has recommended four stocks to buy for swing trading. The top stocks to buy recommendations are: Lupin, HAL, Groww, and Bajaj Auto.",
+      "source": "Livemint Markets",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
-      "summary": "Motilal Oswal has initiated coverage on Rentomojo and reiterated its Buy call on UltraTech Cement. The brokerage also maintained Neutral ratings on three other stocks, with revised targets.",
-      "source": "Economic Times Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rentomojo-ultratech-cement-among-5-stocks-on-motilal-oswals-radar-check-target-price/slideshow/136780803.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
-      "summary": "Nvidia shares have fallen nearly 50% from their October peak, wiping out about $2.9 trillion in market value amid concerns over regulation, governance, export restrictions and the durability of AI spending.",
-      "source": "Economic Times Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Indian bonds tiptoe as oil, US yields turn higher",
-      "summary": "Indian bonds halted Wednesday\u2019s rally as rising crude prices and US Treasury yields pressured thin trading. The benchmark 2036 bond yield ticked up after dropping six basis points across the previous three sessions. Brent touched $84 a barr",
-      "source": "Economic Times Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
       "sentiment": "Bullish",
       "sectors": [
         "Capital Goods",
@@ -178,148 +205,127 @@
       ]
     },
     {
-      "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
-      "summary": "Absci shares plunge despite promising hair-loss trial results, as limited data sparks investor concerns. ARK Invest buys $49.8 million in shares, while rival Veradermics gains.",
-      "source": "Economic Times Markets",
+      "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
+      "summary": "Nifty prediction for tomorrow, December 17: Experts have turned cautious as Nifty closed just above 20-DEMA, placed at 25,605. Experts said that 25,500 would now act as a crucial support. On the other hand, 25,820-25,850 is likely to act as",
+      "source": "Livemint Markets",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "India is world's costliest market for index futures trading; costs 265 times US, 12 times China: Report",
-      "summary": "Higher costs aim to curb excessive trading but risk making India less attractive to low-margin trading firms.",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/india-is-worlds-costliest-market-for-index-futures-trading-costs-265-times-us-12-times-china-report-11797416324752.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Tata Motors PV shares in focus as company to invest  \u20b94,000 crore in new plant; stock down 30% in 2026",
-      "summary": "Tata Motors Passenger Vehicles signed an MoU with Gujarat to invest about  \u20b94,000 crore in a new vehicle plant at Sanand, expected to begin operations in 2028. The project supports plans to raise annual capacity to 1.3 million vehicles by F",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Gold, silver prices today: MCX gold rate in India at  \u20b91.26 lakh, silver near  \u20b91.49 lakh | Is it a right time to buy?",
-      "summary": "Gold, silver rates today, 16 December: Gold and silver prices today opened with downside gap on MCX",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
-      "summary": "Jefferies is bullish on Max Healthcare's expansion plan. Notably, the hospital aims to increase bed capacity to 14,000 by FY32 from around 6,000 currently. The brokerage has recommended buy rating on Max Healthcare stock and sees nearly 10 ",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/why-jefferies-is-bullish-on-max-healthcares-plan-to-double-bed-capacity-recommends-buy-rating-target-price-11797414796108.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "GAIL Dividend 2026: Maharatna PSU stock declares interim dividend for FY27 - check amount, record date",
-      "summary": "GAIL approved an interim dividend of  \u20b95 per share for FY27, with December 22, 2026, set as the record date. Its shares have gained 11.4% over one year, while JPMorgan downgraded the stock to Neutral, citing potential margin pressure in gas",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
-      "summary": "Kotak raised its FY27 two-wheeler growth forecast to 14%, but expects growth to moderate to 5\u20137% thereafter. Premium motorcycles and electric scooters should outperform. It upgraded earnings estimates for major automakers but downgraded TVS",
-      "source": "Livemint Markets",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Delhi HC raises bar for online trademark infringement suits",
-      "summary": "Brands must show that rivals targeted consumers in a particular market and caused, or were likely to cause, harm there, limiting where companies can pursue online infringement cases.",
-      "source": "Livemint Companies",
+      "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
+      "summary": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to  \u20b92,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential order wins and exports, as growth drivers.&",
+      "source": "Livemint Markets",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/delhi-hc-raises-bar-for-online-trademark-infringement-suits-11797410547041.html",
+      "url": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
+      "summary": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance around 26,050\u201326,100, while recommending Da",
+      "source": "Livemint Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
       "sentiment": "Watch",
       "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
+      "summary": "US stock market futures climbed as Nvidia, Anthropic and major chip stocks rallied in pre-market trade. Investors now await US retail sales and PMI data for fresh cues on consumer demand, economic growth and the Federal Reserve's rate outlo",
+      "source": "Livemint Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
         "Consumer Services"
       ]
     },
     {
-      "title": "Janhvi Kapoor forays into beauty industry, launches Jahn in collaboration with Purplle; pays tribute to mother Sridevi",
-      "summary": "Janhvi Kapoor has ventured into the beauty industry with the launch of her own brand, Jahn, in collaboration with Purplle. Announcing the new venture, the actor shared an emotional note about her inspiration and paid tribute to her late mot",
+      "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
+      "summary": "Motilal Oswal upgraded IndusInd Bank to Buy from Neutral, setting a target price of  \u20b91,250, about 30% above the report-date price. The brokerage cited improving asset quality, stronger leadership and growth plans.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "SpiceJet revival: Laxmi Prasad's Cow Group to submit \u20ac3 billion turnaround plan to MoCA on December 18",
+      "summary": "Laxmi Prasad's Cow Group will submit an Expression of Interest for SpiceJet on December 18, outlining a proposed \u20ac3 billion revival plan.",
       "source": "Livemint Companies",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/janhvi-kapoor-forays-into-beauty-industry-launches-jahn-in-collaboration-with-purplle-pays-tribute-to-mother-sridevi-11797408864942.html",
+      "url": "https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "AM Naik, L&amp;T chairman emeritus and its longest-serving boss, dies at 84",
+      "summary": "AM Naik, who joined Larsen &amp;amp; Toubro as a junior engineer in 1965, passed away at 84 after transforming the company into a global engineering conglomerate.",
+      "source": "Livemint Companies",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Motherson bets on brakes, electronics with $533 million acquisitions",
+      "summary": "The acquisitions of Japan\u2019s Akebono Brake Industry and the Philippines\u2019 Integrated Micro-Electronics take the Vivek Chaand Sehgal-led firm\u2019s tally to 56 since 2002, including 34 in the past six years.",
+      "source": "Livemint Companies",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Warren Buffett put $1.3 billion into Coke and never sold. It\u2019s now $37 billion, a lesson in patience for investors",
+      "summary": "Warren Buffett invested $1.3 billion in Coca-Cola and never sold a share. Nearly four decades later, Berkshire Hathaway's stake is worth around $37 billion.",
+      "source": "Livemint Companies",
+      "date": "Wed, 16 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/warren-buffett-put-1-3-billion-into-coke-and-never-sold-it-s-now-37-billion-a-lesson-in-patience-for-investors-11797425797765.html",
       "sentiment": "Watch",
       "sectors": [
         "Automobiles"
       ]
     },
     {
-      "title": "ED raids Subhash Chandra-linked premises in LIC loan case: Inside his insolvency proceedings and NCLT order",
-      "summary": "The searches come amid Chandra's ongoing personal insolvency proceedings, in which the National Company Law Tribunal (NCLT) has directed him to disclose details of his assets, including those held when he furnished personal guarantees for l",
+      "title": "SpiceJet says Maran breached 2015 deal, disputes obligation to issue shares",
+      "summary": "The airline says it is not obligated to issue cumulative redeemable preference shares until Kalanithi Maran and Kal Airways pay the remaining  \u20b9100 crore promised under a 2015 agreement.",
       "source": "Livemint Companies",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/ed-raids-subhash-chandra-linked-premises-in-lic-loan-case-inside-his-insolvency-proceedings-and-nclt-order-11797407231812.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "ED raids Subhash Chandra: Inside the  \u20b91,322 crore LIC Housing Finance loan fraud probe",
-      "summary": "The ED has searched 17 premises linked to Essel Group chairman Subhash Chandra in a money laundering probe into alleged  \u20b91,322 crore losses at LIC Housing Finance. The case involves  \u20b9980 crore in loans secured using Chandra's personal gua",
-      "source": "Livemint Companies",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/ed-searches-17-premises-linked-to-essel-groups-subhash-chandra-in-rs-1-322-crore-loan-fraud-case-11797400209654.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "ED searches premises linked to Subhash Chandra-led Essel Group in money laundering case",
-      "summary": "A total of 15 premises across three states, including Chandra's house in the national capital, are being covered as part of the action.",
-      "source": "Livemint Companies",
-      "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ed-searches-against-subhash-chandra-essel-group-11797398108586.html",
+      "url": "https://www.livemint.com/companies/news/spicejet-kalanithi-maran-dispute-kal-airways-spicejet-financial-crisis-11797409420101.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Information Technology"
       ]
     },
     {
-      "title": "Beyond venture capital: Blockmaze, Minerva FC test community-led equity fundraising",
-      "summary": "Community capital markets offer businesses a way to raise funds from the very communities that support their products and services.",
+      "title": "Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027",
+      "summary": "Infosys will raise minimum daily office hours from 3.5 to six from 1 January 2027, retaining its 10-day monthly attendance mandate. The change increases minimum monthly office hours from 35 to 60, tightening the IT major's hybrid work polic",
       "source": "Livemint Companies",
       "date": "Wed, 16 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/beyond-venture-capital-blockmaze-minerva-fc-test-community-led-equity-fundraising-11797394760846.html",
+      "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Information Technology"
       ]
     },
     {
@@ -351,22 +357,22 @@
     {
       "name": "NIFTY 50",
       "val": "25,666.70",
-      "chg": -1.02
+      "chg": -0.9
     },
     {
       "name": "SENSEX",
-      "val": "83,537.32",
-      "chg": -1.26
+      "val": "83,528.36",
+      "chg": -1.1
     },
     {
       "name": "BANK NIFTY",
       "val": "63,250.95",
-      "chg": -1.77
+      "chg": -1.3
     },
     {
       "name": "INDIA VIX",
       "val": "14.58",
-      "chg": -2.62
+      "chg": 2.3
     },
     {
       "name": "GOLD BeES",
@@ -1375,57 +1381,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -1.77,
+      "chg": -1.3,
       "note": "Close 63,250.95 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -2.91,
+      "chg": -2.71,
       "note": "Close 32,949.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.47,
+      "chg": -1.27,
       "note": "Close 28,539.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.6,
+      "chg": -0.61,
       "note": "Close 30,808.05 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.18,
+      "chg": 0.28,
       "note": "Close 48,712.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -1.33,
+      "chg": -0.49,
       "note": "Close 36,170.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.56,
+      "chg": -0.61,
       "note": "Close 9,315.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.12,
+      "chg": -0.4,
       "note": "Close 12,384.50 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 25,
+    "score": 28,
     "label": "Extreme Fear",
-    "nifty_chg": -1.02,
-    "bank_chg": -1.77,
+    "nifty_chg": -0.9,
+    "bank_chg": -1.3,
     "vix": 14.58
   }
 }
