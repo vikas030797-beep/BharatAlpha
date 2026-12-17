@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "17 Dec 2026, 04:20 PM IST",
-  "market_total_listed": 5813,
+  "updated_at_ist": "17 Dec 2026, 08:25 PM IST",
+  "market_total_listed": 5834,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,141 +121,197 @@
   },
   "news": [
     {
-      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-      "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after ",
+      "title": "US Stock Market Live: US stock futures extend rally as chipmakers climb, Micron earnings in focus",
+      "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India\u2019s import bill, pressure the ru",
+      "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the \u2018mother of all trade deals\u2019",
+      "summary": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across manuf",
       "source": "Economic Times Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while",
-      "source": "Economic Times Markets",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
-      "summary": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip ",
-      "source": "Economic Times Markets",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
-      "sentiment": "Bullish",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
+      "sentiment": "Caution",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-      "summary": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore\u2014about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and R",
+      "title": "How the Government of India\u2019s top 10 stock holdings performed in 2026 so far",
+      "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank leads the top 10 with 29.54% gains in 20",
       "source": "Economic Times Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "India-EU Trade Deal: 50+ Stocks That Could Win Big",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-trade-deal-50-stocks-that-could-win-big/videoshow/136821802.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
+      "summary": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
       "sentiment": "Caution",
       "sectors": [
         "Financial Services",
-        "Information Technology"
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "How crypto markets evolved between 2025 and 2026",
-      "summary": "After Bitcoin\u2019s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cryptography risks, blockchain application",
+      "title": "Accenture reports $19.44 billion quarterly revenue, beats estimates on consulting demand",
+      "summary": "Consulting revenue rose 5% to $9.82 billion, topping analysts' average estimate of $9.63 billion, while managed services revenue gained 4% to $9.62 billion, slightly shy of the $9.65 billion estimate.",
       "source": "Economic Times Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology",
+        "Financial Services",
         "Automobiles"
       ]
     },
     {
-      "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
-      "summary": "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%. Investors now await Micron's earnings and key US economic data for fresh cue",
+      "title": "PVR Inox shares: Up 81% in 6 months - Can Avengers: Doomsday, Dune: Part Three, King fuel next rally? Experts decode",
+      "summary": "PVR Inox shares have risen sharply as major December releases, including Avengers: Doomsday, Dune: Part Three and Shah Rukh Khan\u2019s King, are expected to lift box-office revenue.",
       "source": "Livemint Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
+      "url": "https://www.livemint.com/market/stock-market-news/pvr-inox-shares-up-81-in-6-months-can-avengers-doomsday-dune-part-three-king-fuel-next-rally-experts-decode-11797516339276.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
-      "title": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
-      "summary": "Unimech Aerospace shares rose about 10% after Nuvama initiated coverage with a Buy rating and a  \u20b92,282 target, implying 24.4% upside. The brokerage cited long-term contracts, a growing order book and expansion into precision components.",
+      "title": "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
+      "summary": "Nifty prediction for tomorrow: Experts said that Nifty 50 index is likely to remain in consolidation phase in the near-term. A sustain move above 25,800 will turn the outlook bullish and the recovery could continue till 26,100.&amp;nbsp;",
       "source": "Livemint Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Multibagger Voltamp Transformers shares to be in focus after  \u20b9341 crore order win; stock up 350% in last five years",
+      "summary": "Voltamp Transformers received a  \u20b9341.5 crore order from GETCO to design, manufacture, test and supply power transformers within 16 months. The contract adds to its order book, though recent margins have weakened amid rising costs and compe",
+      "source": "Livemint Markets",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-voltamp-transformers-shares-to-be-in-focus-after-rs-341-crore-order-win-stock-up-350-in-last-five-years-11797515727316.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Power"
+      ]
+    },
+    {
+      "title": "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
+      "summary": "Gold and silver rebounded on December 17 as a softer US dollar and weaker rupee supported prices. MCX gold rose 1.35% and silver 2.75%, though both remain below January levels.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-outlook-december-2026-bullion-rebounds-as-dollar-rally-stalls-can-precious-metals-end-the-year-in-green-11797506736258.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Raymond Lifestyle shares surge 12%, rally 23% in five sessions but remain 79% below peak. Is the worst over?",
+      "summary": "Raymond Lifestyle shares rose 12.3% to  \u20b9650, their biggest one-day gain since January, as trading volume surged to more than 10 times its weekly average. The stock has gained 23% in five sessions, supported by optimism over US-India and In",
+      "source": "Livemint Markets",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/market/raymond-lifestyle-shares-surge-12-rally-23-in-five-sessions-but-remain-79-below-peak-is-the-worst-over-11797505156482.html",
       "sentiment": "Bullish",
       "sectors": [
         "Capital Goods"
       ]
     },
     {
-      "title": "Bears hold Bitcoin, loses 50% value this year, faring worse than stocks, bonds, commodities, gold amid tumultuous year",
-      "summary": "Bitcoin has lost about half its value in 2026, underperforming stocks, bonds, commodities and gold as investors retreat from risk. With the asset in worse condition than traditional options, market sentiment remains in extreme fear.",
+      "title": "Accenture Q1 results impact on shares: 7% jump in pre-market as IT giant delivers better-than-expected Q1FY27 results",
+      "summary": "Accenture shares rose more than 7% in premarket trading after the company reported first-quarter revenue of $19.44 billion, beating estimates.&amp;nbsp;",
       "source": "Livemint Markets",
       "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/cryptocurrency/bears-hold-bitcoin-loses-50-pc-value-this-year-faring-worse-than-stocks-bonds-commodities-and-gold-amid-tumultuous-2026-11797499603188.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Capital Goods",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?",
-      "summary": "Tata Group stock to buy: Experts believe Tata Motors offers an automobile growth story, while Tata Steel is a cyclical metals recovery play",
-      "source": "Livemint Markets",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/willing-to-pick-a-tata-group-stock-tata-motors-vs-tata-steel-which-stock-to-buy-amid-indian-stock-markets-rebound-11797495418314.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Bonus issue, dividend on cards: Up 323% from 52-week low, this multibagger small-cap stock board to meet on Dec 23",
-      "summary": "Shukra MedTech shares hit a 52-week high after the company said its December 23 board meeting would consider a bonus issue, a  \u20b90.50-per-share dividend and an increase in authorised share capital. The proposals require approvals; no bonus r",
-      "source": "Livemint Markets",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/bonus-issue-dividend-on-cards-up-323-from-52-week-low-this-multibagger-small-cap-stock-board-to-meet-on-dec-23-11797498042928.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
-      "summary": "TCS led the 2026 dividend rankings with  \u20b9112 per share and an aggregate payout of  \u20b940,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies.",
-      "source": "Livemint Markets",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
+      "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-impact-on-shares-7-jump-in-pre-market-as-it-giant-delivers-better-than-expected-q1fy27-results-11797510218997.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Information Technology"
+      ]
+    },
+    {
+      "title": "Founder mode on: Sergey Brin steps up on AI as Hassabis steps aside, top talent exits in Google\u2019s $205bn spending year",
+      "summary": "Sergey Brin is tightening his grip on Google's AI strategy as Demis Hassabis steps aside, senior researchers exit and the tech giant prepares for $205 billion in spending amid an intensifying race against OpenAI and Anthropic.",
+      "source": "Livemint Companies",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/founder-mode-on-sergey-brin-steps-up-on-ai-as-hassabis-steps-aside-top-talent-exits-in-google-s-205bn-spending-year-11797509231345.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Up to $211bn of Nvidia\u2019s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
+      "summary": "Up to $211 billion in potential Nvidia sales next year depends on 11 major neocloud partners, but funding shortages, delayed data centres and tighter lending are threatening their expansion plans. How far will Jensen Huang go to keep the AI",
+      "source": "Livemint Companies",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Construction",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "TVS family dispute: Will Venu Srinivasan block daughter Lakshmi Venu's share claim? What he told Madras HC",
+      "summary": "The Madras High Court has reserved its order on Lakshmi Venu's property plea against her father, Venu Srinivasan. Here's what both sides argued in the  \u20b91 lakh crore TVS family dispute.",
+      "source": "Livemint Companies",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/tvs-family-dispute-will-venu-srinivasan-block-daughter-lakshmi-venus-share-claim-what-he-told-madras-hc-11797511223664.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "Godrej Petcare aims to anchor India\u2019s pet-food market",
+      "summary": "A  \u20b9500 crore investment and expansion into Maharashtra and Delhi-NCR mark the company's push to build Godrej Ninja into a leading brand in a fast-growing, underpenetrated category.",
+      "source": "Livemint Companies",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/godrej-petcare-aims-to-anchor-india-s-pet-food-market-11797502635145.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Vijay Mallya case: SC stays Diageo\u2019s win in  \u20b92,700-crore UBL share dispute",
+      "summary": "The State Bank of India-led consortium of banks maintains that more than  \u20b98,000 crore in dues owed by the defunct Kingfisher Airlines remained outstanding.",
+      "source": "Livemint Companies",
+      "date": "Thu, 17 Dec 2026",
+      "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -271,59 +327,26 @@
       ]
     },
     {
-      "title": "Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next?",
-      "summary": "Vikas Bansal resigned as Amazon Pay's India Chief Executive Officer (CEO), according to the company's statement on Thursday, December 17.",
-      "source": "Livemint Companies",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/amazon-pays-india-ceo-vikas-bansal-resigns-who-is-he-why-did-he-step-down-and-whats-next-11797496958216.html",
-      "sentiment": "Watch",
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
+      "source": "Moneycontrol Markets",
+      "date": "Tue, 23 Apr 2024",
+      "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Capital Goods",
+        "Healthcare"
       ]
     },
     {
-      "title": "Amazon Pay India CEO Vikas Bansal quits to pursue opportunities outside company",
-      "summary": "During the transition, Mahendra Nerurkar, vice-president, Payments IES, will work closely with the Amazon Pay team to ensure continuity, the company said in a statement. Amazon Pay has yet to name a successor to Bansal. The development was ",
-      "source": "Livemint Companies",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/amazon-pay-ceo-vikas-bansal-quits-to-pursue-opportunities-outside-company-11797493904917.html",
-      "sentiment": "Watch",
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/S/Share-Market-New-4-4_200.jpg\" alt=\"Sensex, Nifty gain for third day in a row; easing volatility to support bull trend\" title=\"Sensex, Nifty gain for third day in a row; ",
+      "source": "Moneycontrol Markets",
+      "date": "Tue, 23 Apr 2024",
+      "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Citi's Kaustubh Kulkarni to head Asia South business",
-      "summary": "Kaustubh Kulkarni will lead Asia South and jointly oversee regional banking with ex-JPMorgan banker Alex To.",
-      "source": "Livemint Companies",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/citi-appoints-kaustubh-kulkarni-head-of-asia-south-11797490431377.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "A $2 billion trail of unfulfilled deals. Now, a \u20ac3 billion SpiceJet promise",
-      "summary": "The man promising \u20ac3 billion to SpiceJet has a history of deals that went nowhere",
-      "source": "Livemint Companies",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-investor-laxmi-prasad-palaypu-3-billion-euro-takeover-plan-11797441211268.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Deep Industries secures  \u20b9208 crore ONGC contract for gas services in Karaikal: All you need to know",
-      "summary": "Deep Industries has secured a three-year,  \u20b9208 crore contract from ONGC to provide gas compression, dehydration and dew point depression services at various locations of its Cauvery Asset in Karaikal.",
-      "source": "Livemint Companies",
-      "date": "Thu, 17 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
+        "Capital Goods"
       ]
     }
   ],
@@ -356,8 +379,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.09",
-      "chg": 0.09
+      "val": "\u20b992.28",
+      "chg": 0.3
     }
   ],
   "history": {
