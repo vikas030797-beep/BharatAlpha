@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "18 Dec 2026, 08:24 PM IST",
+  "updated_at_ist": "19 Dec 2026, 10:29 AM IST",
   "market_total_listed": 5870,
   "my_holdings": [],
   "prices": {
@@ -21,7 +21,7 @@
       "chg": -1.75
     },
     "GOLDBEES": {
-      "cmp": 102.39,
+      "cmp": NaN,
       "high52": 148.14,
       "low52": 99.88
     },
@@ -121,208 +121,204 @@
   },
   "news": [
     {
-      "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
-      "summary": "Sebi introduced a common advertising code requiring prior approval for celebrity-led promotions by regulated entities. Celebrities must clarify their appearance promotes a brand, not investment advice, recommendations, endorsements, or assu",
+      "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+      "summary": "ICICI Direct remains bullish on Indian equities for 2027, projecting Sensex at 1 lakh and Nifty at 30,000, while recommending 10 stocks offering up to 28% upside potential.",
       "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Jain Group plans Rs 900cr investment in real estate, hospitality in Bengal over four years",
-      "summary": "Jain Group plans Rs 900 crore in West Bengal property and hospitality investment through 2030. Vision 2030 targets 20 million square feet of housing and 2,080 homes across 11 projects, focused on North Kolkata, the airport corridor, Durgapu",
-      "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Dow Jones Live Updates: S&amp;P 500, Nasdaq open subdued as Micron results halt AI rally",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
-      "title": "India bonds end week flat as oil spike spooks bulls",
-      "summary": "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand. Brent rose 4.9% amid supply fears after tanker attacks in the Middle East during the US-Iran war. November inflation reached 6.17%, above the",
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed to",
       "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
-      "sentiment": "Caution",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services",
         "Information Technology"
       ]
     },
     {
-      "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-      "summary": "Five BSE 100 stocks, including Apollo Hospitals, Cipla, Eternal, Marico and Sun Pharma, hit fresh 52-week highs as Sensex gained 67 points to close at 83,654. The stocks recorded monthly gains ranging from over 7% to nearly 16%.",
+      "title": "European shares gain as investors digest ECB rate decision",
+      "summary": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB\u2019s quarter-point rate hike and its signal that another increase could come next",
       "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Healthcare",
-        "Information Technology"
+        "Financial Services",
+        "Telecommunication"
       ]
     },
     {
-      "title": "Rupee slips to one-week low on dollar rally, debt outflows",
-      "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rate",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "summary": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, ci",
       "source": "Economic Times Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?",
-      "summary": "Indian equities ended the week lower after two weeks of gains, with the Nifty 50 down 0.75% and the Sensex off 1.12%. Global rate hikes, inflation worries, a stronger US dollar and geopolitical risks outweighed support from trade deals and ",
-      "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
-      "summary": "Several companies, including TCS, 3M India, Indo Borax &amp;amp; Chemicals, Nestle India, ABB India and Uni Abex Alloy Products, announced special dividends in 2026.",
-      "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology",
-        "Automobiles"
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Pulse of the Street: Trade deal lifts exporters, but benchmarks post weekly loss",
-      "summary": "While the prospect of lower US tariffs lifted shares of some export-oriented companies, the relief offered little support to heavyweight stocks that have a greater influence on benchmark indices, analysts said.",
-      "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-trade-deal-lifts-exporters-but-benchmarks-post-weekly-loss-11797596200371.html",
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "summary": "Gold prices slid on Friday, extending their weekly decline as a stronger dollar and rising Treasury yields weighed on bullion. Spot gold dropped 1%, and futures also closed lower amid expectations of higher interest rates. Fed officials rem",
+      "source": "Economic Times Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
       "sentiment": "Caution",
       "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "summary": "Investors are looking to Wednesday\u2019s inflation report for signals about Federal Reserve policy and the outlook for rates in 2027. The S&amp;P 500 advanced this week after volatile sessions, though it remains 6% below its October high. Conce",
+      "source": "Economic Times Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set to report numbers; check full list",
-      "summary": "17 US-listed companies are due to report earnings Friday. Carnival, Darden Restaurants, and Winnebago Industries are among the prominent names, with results expected to shed light on travel, dining, and consumer demand.",
+      "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+      "summary": "Investors have three corporate actions to track: GAIL\u2019s  \u20b95 interim dividend record date is December 22, while December 23 is the record date for Bambino Agro\u2019s  \u20b91.60 final dividend and Bosch\u2019s 3:1 bonus issue and 5:1 stock split.",
       "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-q1-results-today-carnival-darden-winnebago-among-17-companies-set-to-report-numbers-check-full-list-11797599019888.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
-      "summary": "Atomberg made a strong market debut, rising nearly 30% above its IPO price at listing and briefly gaining as much as 49%. Its valuation is far higher than peers Havells and Orient Electric, while analysts say investors should wait for the s",
-      "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/atomberg-vs-havells-vs-orient-electric-can-new-age-fan-maker-beat-legacy-players-on-d-street-after-stellar-ipo-listing-11797595499328.html",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "Gold, silver prices today: MCX gold falls  \u20b91,944, silver  \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
-      "summary": "Gold and silver fell on Friday, putting both metals on course for a second consecutive weekly decline. A stronger US dollar, expectations of further Federal Reserve rate hikes, elevated Treasury yields and inflation concerns weighed on pric",
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+      "summary": "Stock market outlook: Sumeet Bagadia of Choice Broking believes that Dalal Street bias is moderately positive",
       "source": "Livemint Markets",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "75,000 units gone in two months: Vijay Deverakonda\u2019s skincare brand Unhype races to restock, eyes quick commerce",
-      "summary": "Deverakonda apologised to Unhype buyers after heavier-than-expected orders triggered stock shortages",
-      "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/75000-units-gone-in-two-months-vijay-deverakonda-s-skincare-brand-unhype-races-to-restock-eyes-quick-commerce-11797603726146.html",
-      "sentiment": "Bullish",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+      "sentiment": "Watch",
       "sectors": [
         "Capital Goods",
         "Automobiles"
       ]
     },
     {
-      "title": "SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks",
-      "summary": "The investment comes at a time when ageing energy infrastructure and rising electricity demand are putting pressure on power networks globally.",
-      "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html",
-      "sentiment": "Watch",
+      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+      "summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+      "source": "Livemint Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Construction",
-        "Power"
+        "Capital Goods"
       ]
     },
     {
-      "title": "\u2018Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO",
-      "summary": "A Microsoft engineer in India has raised concerns about the loss of institutional knowledge and uncertainty facing teams as colleagues accept the company\u2019s voluntary exit offer. She questioned how departing employees\u2019 responsibilities will ",
-      "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/most-uncertain-december-of-my-career-microsoft-engineer-shares-concerns-over-team-roles-as-colleagues-accept-veo-11797598206097.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Kwality Wall\u2019s CEO: Missing India is like missing the Avengers movie",
-      "summary": "Kwality Wall\u2019s Go Zero acquisition will help it gain a foothold in quick commerce, tap the growing demand for healthier indulgence and reduce its dependence on seasonal ice-cream sales",
-      "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/kwality-walls-ice-cream-go-zero-acquisition-quick-commerce-india-11797587989460.html",
+      "title": "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
+      "summary": "Anthropic shares jumped 12%, lifting the company\u2019s market capitalization above $2 trillion as investors grew more confident in the AI trade.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "Meet Sunny Gupta: Chandigarh-born ex-IBM coder who sold Apptio to his former employer for  \u20b940,000 crore",
-      "summary": "Sunny Gupta spent over two years at IBM, moved to Boston for another corporate stint, and left salaried work in 1996 to launch his first company.",
-      "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/meet-sunny-gupta-chandigarh-born-ex-ibm-coder-who-sold-apptio-to-his-former-employer-for-40-000-crore-11797591381728.html",
+      "title": "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
+      "summary": "InCred Holdings lists on 16 December, and Poonawalla Fincorp is valued at five times its IPO price. We compare both NBFCs on growth, profit, NPAs, returns, dividends, and valuation.",
+      "source": "Livemint Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+      "source": "Livemint Markets",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Who is Sanjay Khanna? Aviation veteran with 30 years of experience appointed Noida International Airport CEO",
-      "summary": "According to Noida International Airport, his professional experience also includes working with aviation regulators, government authorities and other industry stakeholders.",
+      "title": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
+      "summary": "Microsoft has moved its target for making products quantum-safe forward to the end of 2027, citing growing concerns that advances in AI and future computing could threaten encryption.&amp;nbsp;",
       "source": "Livemint Companies",
-      "date": "Fri, 18 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/who-is-sanjay-khanna-aviation-veteran-with-30-years-of-experience-appointed-noida-international-airport-ceo-11797591075740.html",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Binance hack: How the biggest crypto heist unfolded \u2014 the mystery firm, North Korea links behind $6.3 billion theft",
+      "summary": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a \u201cfictitious company.\u201d",
+      "source": "Livemint Companies",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report",
+      "summary": "Skydance is delaying employee salary hikes and bonuses until March, while planning to begin layoffs in February, according to a report. The move comes as CEO David Ellison-led company works to integrate Paramount and Warner Bros. Discovery ",
+      "source": "Livemint Companies",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Why OpenAI reversed its decision to put research and safety divisions under Mia Glaese \u2014 new report reveals",
+      "summary": "The company assigned its head of safety, Saachi Jain, to report to chief research officer Mark Chen, reversing a decision made earlier in the summer to put its research and safety divisions under Mia Glaese, a more junior executive who has ",
+      "source": "Livemint Companies",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/why-openai-reversed-its-decision-to-put-research-and-safety-divisions-under-mia-glaese-new-report-reveals-11797646500741.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "summary": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "Livemint Companies",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Takeover target Imperial should seek \u00a352 a share or walk away, investor says",
+      "summary": "IMPERIAL BRANDS-M",
+      "source": "Livemint Companies",
+      "date": "Sat, 19 Dec 2026",
+      "url": "https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
@@ -361,8 +357,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "83,912.12",
-      "chg": 0.39
+      "val": "83,654.40",
+      "chg": 0.08
     },
     {
       "name": "BANK NIFTY",
@@ -372,17 +368,17 @@
     {
       "name": "INDIA VIX",
       "val": "13.39",
-      "chg": -5.42
+      "chg": -5.44
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.39",
-      "chg": -0.63
+      "val": "\u20b9nan",
+      "chg": NaN
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.29",
-      "chg": 0.22
+      "val": "\u20b992.31",
+      "chg": 0.02
     }
   ],
   "history": {
@@ -567,8 +563,8 @@
         112.71,
         102.22
       ],
-      "dma50": 111.01,
-      "dma200": 120.79
+      "dma50": 111.18,
+      "dma200": 120.88
     },
     "HAL": {
       "dates": [
