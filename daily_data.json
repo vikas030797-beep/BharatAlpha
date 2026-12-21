@@ -1,120 +1,120 @@
 {
-  "updated_at_ist": "21 Dec 2026, 01:47 PM IST",
+  "updated_at_ist": "21 Dec 2026, 03:07 PM IST",
   "market_total_listed": 5880,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1084.1,
+      "cmp": 1084.0,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -0.36
+      "chg": -0.37
     },
     "BEL": {
-      "cmp": 425.45,
+      "cmp": 425.5,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 2008.2,
+      "cmp": 2007.3,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 0.29
+      "chg": 0.24
     },
     "GOLDBEES": {
-      "cmp": 102.37,
+      "cmp": 102.4,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5767.0,
+      "cmp": 5766.0,
       "high52": 5965.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1449.0,
+      "cmp": 1451.4,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 0.2
+      "chg": 0.34
     },
     "HDFCBANK": {
-      "cmp": 873.7,
+      "cmp": 874.25,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": -0.34
+      "chg": -0.28
     },
     "HINDUNILVR": {
-      "cmp": 2167.3,
+      "cmp": 2169.9,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1628.5,
+      "cmp": 1624.7,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.47
+      "chg": -0.72
     },
     "INFY": {
-      "cmp": 1112.0,
+      "cmp": 1114.6,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 1.19
+      "chg": 1.43
     },
     "ITC": {
-      "cmp": 302.75,
+      "cmp": 302.8,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4283.7,
+      "cmp": 4296.6,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.94
+      "chg": -0.65
     },
     "M&M": {
-      "cmp": 3479.2,
+      "cmp": 3468.0,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13522.0,
+      "cmp": 13590.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 319.0,
+      "cmp": 318.75,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1233.9,
+      "cmp": 1230.1,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.97
+      "chg": -1.28
     },
     "RVNL": {
-      "cmp": 182.1,
+      "cmp": 182.42,
       "high52": 398.2,
       "low52": 177.86
     },
     "SBIN": {
-      "cmp": 1092.0,
+      "cmp": 1081.1,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": -1.81
+      "chg": -2.78
     },
     "SUNPHARMA": {
-      "cmp": 2163.6,
+      "cmp": 2157.0,
       "high52": 2182.2,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2502.0,
+      "cmp": 2503.8,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -1.5
+      "chg": -1.43
     },
     "TITAN": {
-      "cmp": 4691.3,
+      "cmp": 4755.2,
       "high52": 5186.7,
       "low52": 3812.49
     }
@@ -190,73 +190,98 @@
       ]
     },
     {
-      "title": "Small-cap IT stock under  \u20b950 retraces after rising 7% despite weak trends on Dalal Street; do you own?",
-      "summary": "Small-cap IT under  \u20b950: The small-cap IT opened at  \u20b913.90 apiece on NSE today, as compared to previous close of  \u20b913.86 on Friday last week and touched an intraday high of  \u20b914.80 on December 21.",
+      "title": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra",
+      "summary": "Analyst Gaurav Sharma views Indian Bank as the best balance of performance and scale among major public sector banks, citing strong margins, returns, asset quality and guided loan growth. Bank of Maharashtra tops reported ratios, and SBI le",
       "source": "Livemint Markets",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-50-retraces-after-rising-7-despite-weak-trends-on-dalal-street-do-you-own-11797838722382.html",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html",
       "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets",
+      "summary": "Stocks to buy in 2027: Nirmal Bang has shared its list of fundamental stock picks for 2027. The list includes HDFC Bank, Nestle India, GNG Electronics, Godawari Power and Ispat, Rentomojo and Symbiotec Pharmalab.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Power"
+      ]
+    },
+    {
+      "title": "Gold price prediction: Yellow metal continues its weak trend | Can it fall below  \u20b91,21,000 per 10 gm? Forecast by expert",
+      "summary": "Gold price prediction: On the Multi Commodity Exchange (MCX), February 2027 gold futures were trading at around  \u20b91,25,738 per 10 grams, down  \u20b91,335 or 1.05% from the previous close of  \u20b91,27,073.",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-yellow-metal-continues-its-weak-trend-can-it-fall-below-1-21-000-per-10-gm-forecast-by-expert-11797842172572.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "NSE, Jio Platforms, LG Electronics could enter large-cap club in AMFI rejig 2027; check full list",
+      "summary": "NSE, Jio Platforms and Bosch are among 10 stocks that may enter the large-cap category in the AMFI rejig. Meanwhile, Vedanta, IRFC and HDFC AMC may slip to mid-cap, according to Nuvama",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nse-jio-platforms-lg-electronics-could-enter-large-cap-club-in-amfi-rejig-2027-check-full-list-11797841936552.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Telecommunication"
+      ]
+    },
+    {
+      "title": "Stock market outlook 2027: Nifty may hit 28,000; Mirae Asset Sharekhan's Saurabh Prasad prefers largecaps | Shares List",
+      "summary": "Stock market outlook 2027: Saurabh Prasad of Mirae Asset Sharekhan said that Indian stock market may deliver 10-12% return in 2027, with Nifty showing the levels of 28,000. The market expert also said that he prefers largecaps for the next ",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-nifty-may-hit-28-000-mirae-asset-sharekhans-saurabh-prasad-prefers-largecaps-shares-list-11797841841790.html",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "City Union Bank shares sink 9% to 6-month low despite no bank-specific trigger; here's what is spooking investors",
-      "summary": "City Union Bank shares fell nearly 9% on December 21, reaching a six-month low amid a broader sell-off in banking stocks. The decline followed Bank of Maharashtra\u2019s disclosure of a cybersecurity incident, though it reported no expected mate",
+      "title": "Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views",
+      "summary": "Vedanta Oil and Gas share price today opened with downside gap at  \u20b926.50 per share and touched an intraday low of  \u20b924.45 per share, logging 8% loss against previous close of  \u20b926.68 per share",
       "source": "Livemint Markets",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-sink-9-to-6-month-low-despite-no-bank-specific-trigger-heres-what-is-spooking-investors-11797836576788.html",
+      "url": "https://www.livemint.com/market/stock-market-news/vedanta-oil-and-gas-shares-anil-agarwal-owned-stock-crashes-6-opportunity-to-buy-or-wait-for-more-dip-experts-views-11797837250402.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
-      "summary": "Nazara Technologies opened at  \u20b9370 apiece on NSE today, as compared to previous close of  \u20b9369.75 on Friday last week and touched an intraday high of  \u20b9408 apiece on December 21.",
-      "source": "Livemint Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nazara-technologies-shares-jump-9-defying-stock-market-trend-whats-driving-the-rally-check-stock-returns-11797834903277.html",
-      "sentiment": "Bullish",
-      "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "PVR set for an action-packed H2 with strong content visibility",
-      "summary": "While balance sheet strength has improved and the aggression from OTT platforms has reduced, slowdown in consumer discretionary spends and poor content remain potential downside risks for PVR&amp;nbsp;",
-      "source": "Livemint Markets",
+      "title": "\u2018Our aspiration to rebuild SpiceJet\u2019: Amid operational and financial woes, acquisition offer sparks hope among employees",
+      "summary": "Cow Group says it submitted a proposal to acquire SpiceJet and revive its finances and global operations. The announcement drew hope and scepticism on LinkedIn.",
+      "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/mark-to-market/pvr-inox-share-price-box-office-collection-entertainment-industry-india-ott-11797834505766.html",
+      "url": "https://www.livemint.com/companies/news/our-aspiration-to-rebuild-spicejet-amid-operational-and-financial-woes-acquisition-offer-sparks-hope-among-employees-11797842890865.html",
       "sentiment": "Watch",
       "sectors": [
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Bank of Maharashtra shares fall 6% after cyber attack,  \u20b992.54 crore fraud; should you buy, sell or hold?",
-      "summary": "Bank of Maharashtra shares fell over 6% after an alleged  \u20b992.54 crore cyber fraud. With the stock near its crucial support level of  \u20b988, should you buy on dips or wait?",
-      "source": "Livemint Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-fall-6-after-cyber-attack-92-54-crore-fraud-should-you-buy-sell-or-hold-11797835354470.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
-      "summary": "Asian stocks rose, following Friday\u2019s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China\u2019s access to AI te",
-      "source": "Livemint Markets",
+      "title": "Who is B Chandra Sekhar? Meet former IAF Marshal with 5,400 hours of flying experience joining Apollyon Dynamics",
+      "summary": "Former IAF Air Marshal B Chandra Sekhar has joined Hyderabad-based defence technology startup Apollyon Dynamics as Strategic Advisor. A veteran of nearly 40 years in the Air Force, he brings over 5,400 hours of flying experience and experti",
+      "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/people/who-is-b-chandra-sekhar-meet-former-iaf-marshal-with-5-400-hours-of-flying-experience-joining-apollyon-dynamics-11797842517119.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Capital Goods"
       ]
     },
     {
@@ -283,7 +308,7 @@
       ]
     },
     {
-      "title": "Five top Indian Oil Corporation executives retire after serving the PUS for more than three decades",
+      "title": "Five top Indian Oil Corporation executives retire after serving the PSU for more than three decades",
       "summary": "IndianOil paid tribute to five senior executives retiring after more than 170 years of combined service. Their contributions spanned LPG logistics, supply chains, retail and digital initiatives, energy infrastructure, refinery operations, p",
       "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
@@ -303,30 +328,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Tata Motors vs Foxconn: Madras HC blocks Model A SUV's manufacture, sale and advertising \u2014 here's why",
-      "summary": "Tata Motors Passenger Vehicles reportedly approached the court, alleging that the design of Foxconn's Model A SUV closely resembles the Tata Sierra model.",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/tata-motors-vs-foxconn-madras-hc-blocks-model-a-suvs-manufacture-sale-and-advertising-heres-why-11797836888467.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "PC Jeweller\u2019s  \u20b9750 crore bet: What is its expansion plan after releasing first tranche of  \u20b9400 crore?",
-      "summary": "The  \u20b9400 crore investment, made via zero-coupon optionally convertible debentures, is the first part of a planned  \u20b9750 crore push into lightweight gold, demi-fine and lab-grown diamond jewellery.",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/pc-jeweller-s-rs-750-crore-bet-what-is-its-expansion-plan-as-it-releases-first-tranche-of-rs-400-crore-11797829320160.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Consumer Services",
-        "Gold & Commodities"
       ]
     },
     {
@@ -357,33 +358,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,573.05",
-      "chg": -0.6
+      "val": "25,558.60",
+      "chg": -0.66
     },
     {
       "name": "SENSEX",
-      "val": "83,277.56",
-      "chg": -0.45
+      "val": "83,171.15",
+      "chg": -0.58
     },
     {
       "name": "BANK NIFTY",
-      "val": "63,117.65",
-      "chg": -1.24
+      "val": "62,959.60",
+      "chg": -1.49
     },
     {
       "name": "INDIA VIX",
-      "val": "13.67",
-      "chg": 2.07
+      "val": "13.62",
+      "chg": 1.7
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9102.34",
-      "chg": -0.68
+      "val": "\u20b9102.40",
+      "chg": -0.62
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.38",
-      "chg": 0.09
+      "val": "\u20b992.44",
+      "chg": 0.16
     }
   ],
   "history": {
@@ -522,7 +523,7 @@
         2153.5,
         2049.0
       ],
-      "dma50": 2011.11,
+      "dma50": 2011.09,
       "dma200": 1889.9
     },
     "GOLDBEES": {
@@ -614,7 +615,7 @@
         4789.0,
         5452.0
       ],
-      "dma50": 5060.21,
+      "dma50": 5060.19,
       "dma200": 4593.71
     },
     "HCLTECH": {
@@ -660,8 +661,8 @@
         1384.6,
         1438.8
       ],
-      "dma50": 1409.08,
-      "dma200": 1278.74
+      "dma50": 1409.12,
+      "dma200": 1278.75
     },
     "HDFCBANK": {
       "dates": [
@@ -706,7 +707,7 @@
         816.5,
         862.1
       ],
-      "dma50": 791.02,
+      "dma50": 791.03,
       "dma200": 768.6
     },
     "HINDUNILVR": {
@@ -752,8 +753,8 @@
         2000.3,
         2207.0
       ],
-      "dma50": 2011.34,
-      "dma200": 2071.01
+      "dma50": 2011.39,
+      "dma200": 2071.02
     },
     "ICICIBANK": {
       "dates": [
@@ -798,8 +799,8 @@
         1585.0,
         1663.0
       ],
-      "dma50": 1533.08,
-      "dma200": 1385.19
+      "dma50": 1533.0,
+      "dma200": 1385.17
     },
     "INFY": {
       "dates": [
@@ -844,8 +845,8 @@
         1145.1,
         1171.3
       ],
-      "dma50": 1134.36,
-      "dma200": 1120.91
+      "dma50": 1134.41,
+      "dma200": 1120.92
     },
     "ITC": {
       "dates": [
@@ -936,8 +937,8 @@
         4140.0,
         4110.7
       ],
-      "dma50": 4001.48,
-      "dma200": 3939.97
+      "dma50": 4001.73,
+      "dma200": 3940.03
     },
     "M&M": {
       "dates": [
@@ -982,8 +983,8 @@
         3339.0,
         3385.0
       ],
-      "dma50": 3209.66,
-      "dma200": 3160.25
+      "dma50": 3209.44,
+      "dma200": 3160.19
     },
     "MARUTI": {
       "dates": [
@@ -1028,8 +1029,8 @@
         12571.0,
         13521.0
       ],
-      "dma50": 12673.66,
-      "dma200": 13051.14
+      "dma50": 12675.02,
+      "dma200": 13051.48
     },
     "NTPC": {
       "dates": [
@@ -1075,7 +1076,7 @@
         322.0
       ],
       "dma50": 316.26,
-      "dma200": 344.43
+      "dma200": 344.42
     },
     "RELIANCE": {
       "dates": [
@@ -1120,8 +1121,8 @@
         1344.8,
         1341.6
       ],
-      "dma50": 1280.47,
-      "dma200": 1309.47
+      "dma50": 1280.4,
+      "dma200": 1309.45
     },
     "RVNL": {
       "dates": [
@@ -1166,7 +1167,7 @@
         194.36,
         185.9
       ],
-      "dma50": 189.76,
+      "dma50": 189.77,
       "dma200": 231.91
     },
     "SBIN": {
@@ -1212,8 +1213,8 @@
         1090.5,
         1126.9
       ],
-      "dma50": 1053.89,
-      "dma200": 1033.91
+      "dma50": 1053.67,
+      "dma200": 1033.85
     },
     "SUNPHARMA": {
       "dates": [
@@ -1258,8 +1259,8 @@
         1867.5,
         1872.4
       ],
-      "dma50": 1866.84,
-      "dma200": 1846.06
+      "dma50": 1866.71,
+      "dma200": 1846.02
     },
     "TCS": {
       "dates": [
@@ -1304,8 +1305,8 @@
         2405.0,
         2546.0
       ],
-      "dma50": 2480.14,
-      "dma200": 2327.51
+      "dma50": 2480.18,
+      "dma200": 2327.52
     },
     "TITAN": {
       "dates": [
@@ -1350,8 +1351,8 @@
         4910.0,
         4575.0
       ],
-      "dma50": 4632.38,
-      "dma200": 4538.74
+      "dma50": 4633.66,
+      "dma200": 4539.06
     }
   },
   "corp_actions": {
@@ -1382,57 +1383,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -1.24,
-      "note": "Close 63,117.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.49,
+      "note": "Close 62,959.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -0.22,
-      "note": "Close 32,620.75 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.12,
+      "note": "Close 32,652.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.75,
-      "note": "Close 28,183.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.72,
+      "note": "Close 28,192.05 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -1.26,
-      "note": "Close 31,294.25 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.49,
+      "note": "Close 31,222.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -1.06,
-      "note": "Close 48,582.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.99,
+      "note": "Close 48,619.70 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.72,
-      "note": "Close 36,303.10 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.77,
+      "note": "Close 36,286.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.72,
-      "note": "Close 9,255.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.76,
+      "note": "Close 9,251.55 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.57,
-      "note": "Close 12,321.45 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.44,
+      "note": "Close 12,338.15 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 34,
+    "score": 32,
     "label": "Fear",
-    "nifty_chg": -0.6,
-    "bank_chg": -1.24,
-    "vix": 13.67
+    "nifty_chg": -0.66,
+    "bank_chg": -1.49,
+    "vix": 13.62
   }
 }
