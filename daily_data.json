@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "21 Dec 2026, 04:28 PM IST",
-  "market_total_listed": 5943,
+  "updated_at_ist": "21 Dec 2026, 08:29 PM IST",
+  "market_total_listed": 5953,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,52 @@
   },
   "news": [
     {
+      "title": "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+      "summary": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+      "summary": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing significant selling pressure.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+      "summary": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24",
+      "source": "Economic Times Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
       "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
       "source": "Economic Times Markets",
@@ -145,52 +191,64 @@
       ]
     },
     {
-      "title": "India bonds tread water; oil rally keeps traders wary",
-      "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and infla",
-      "source": "Economic Times Markets",
+      "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
+      "summary": "Jefferies estimates Nvidia's Blackwell B300 and B200 GPU rental rates could fall another 48% and 40%, respectively, while allowing operators to recover their investments within 24 months, amid expanding AI computing capacity in 2027.",
+      "source": "Livemint Markets",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "url": "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
+      "summary": "Anthropic shares fell 2% ahead of joining the Nasdaq 100, where the AI company is expected to attract significant passive investment. The inclusion comes as more than 1.3 billion shares are set to become eligible for sale in coming weeks.&a",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+      "summary": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersec",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?",
+      "summary": "Belrise Industries shares jumped 15.6% to  \u20b9279, their biggest single-day gain since listing, after the company agreed to acquire Spanish aerostructures maker AE Group for about  \u20b9900 crore. The deal advances its expansion beyond automotive",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/this-small-cap-auto-stock-surged-210-since-listing-aerospace-acquisition-adds-a-new-growth-engine-good-time-to-buy-11797853180418.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks",
+      "summary": "Nifty prediction for tomorrow: Nifty 50 ended lower on Monday amid profit booking in banking and metal stocks. Will the 25,400 support hold, or could the index slide towards 25,000?",
+      "source": "Livemint Markets",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services",
-        "Automobiles"
+        "Information Technology"
       ]
     },
     {
-      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
-      "summary": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
-      "summary": "Global markets face a volatile 2027 as geopolitical tensions, inflation, rising interest rates and recession fears cloud the outlook. Investors will track US inflation data and key economic indicators from China and Japan.",
-      "source": "Economic Times Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
-      "summary": "The rupee rose 14 paise to 92.24 against the US dollar in early Monday trading, aided by inflows, despite concerns over higher oil prices, a stronger dollar and possible Federal Reserve rate hikes. Foreign investor purchases may offer suppo",
-      "source": "Economic Times Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Narayana Hrudayalaya share price tanks 13% top-level exit; time to buy the dip or stay away? Check key levels",
+      "title": "Narayana Hrudayalaya share price tanks 13% on top-level exit; time to buy the dip or stay away? Check key levels",
       "summary": "Narayana Hrudayalaya shares tumbled nearly 13 per cent on Monday after Viren Prasad Shetty stepped down as Executive Vice Chairman. Can the stock recover from the sharp fall, or is more downside in store? Here's what a technical expert says",
       "source": "Livemint Markets",
       "date": "Mon, 21 Dec 2026",
@@ -201,22 +259,45 @@
       ]
     },
     {
-      "title": "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
-      "summary": "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
-      "source": "Livemint Markets",
+      "title": "Who is Phanikumar Penukonda? Wipro elevates tech executive to VP, COO and Global Delivery Head of Engineering",
+      "summary": "Wipro has appointed Phanikumar Penukonda as Vice President, COO and Global Delivery Head of its Engineering business. He will oversee operations and global delivery, drawing on more than a decade of experience in business integration, digit",
+      "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/people/who-is-phanikumar-penukonda-wipro-elevates-tech-executive-to-vp-coo-and-global-delivery-head-of-engineering-11797861692224.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
-      "title": "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
-      "summary": "Motilal Oswal initiated coverage of Azad Engineering with a Buy rating and a  \u20b93,600 target price, implying 38% upside. It cited the company\u2019s strong order book, capacity expansion, and growth opportunities in aerospace and oil and gas.",
-      "source": "Livemint Markets",
+      "title": "PC Jeweller approves  \u20b9750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan",
+      "summary": "PC Jeweller approved an investment of up to  \u20b9750 crore in its wholly-owned subsidiary, Luxury Products Trendsetter, to fund working capital for a new jewellery business. The funds will support a range including demi-fine, lightweight, lowe",
+      "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/motilal-oswal-initiates-buy-on-this-multibagger-stock-after-74-rally-in-2026-sees-another-25-upside-time-to-buy-11797848131460.html",
+      "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Consumer Services",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Anil Agarwal unveils Vedanta\u2019s  \u20b91 lakh cr investment plan in Bihar: Manufacturing hub, mineral exploration and IPL team",
+      "summary": "Vedanta plans to invest up to  \u20b91 lakh crore in Bihar, with a manufacturing hub in the Buxar-Bhagalpur region and critical mineral exploration near Gayaji. Chairman Anil Agarwal also pitched an IPL team and world-class cricket stadium for t",
+      "source": "Livemint Companies",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/anil-agarwal-unveils-vedanta-s-1-lakh-cr-investment-plan-in-bihar-manufacturing-hub-mineral-exploration-and-ipl-team-11797856884832.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Sriharsha Majety\u2019s Eternal challenge: can he arrest Swiggy\u2019s slide?",
+      "summary": "Eternal\u2019s quick commerce arm Blinkit is turning rapid delivery into a habit, while Zomato is comfortably and profitably the leader in food delivery. Swiggy\u2019s founder has cash and ideas. What he has yet to prove is that he can close the exec",
+      "source": "Livemint Companies",
+      "date": "Mon, 21 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/sriharsha-majety-eternal-challenge-swiggy-11797842558978.html",
       "sentiment": "Bullish",
       "sectors": [
         "Capital Goods",
@@ -224,38 +305,14 @@
       ]
     },
     {
-      "title": "Bitcoin price above $45,000 level today: Is there confirmed recovery in crypto markets? Here's what experts say\u2026",
-      "summary": "Bitcoin fell 2.46% to $45,363.17 as renewed selling, institutional fund withdrawals and macroeconomic uncertainty weighed on crypto markets. The total market value dropped 2.19% to $1.68 trillion, while sentiment remained in extreme fear.&a",
-      "source": "Livemint Markets",
+      "title": "JetSynthesys looks to list in 24 months, expects revenue to double in FY27",
+      "summary": "The Sachin Tendulkar-backed company is building a business across mobile games, esports, regional music and live events; eyes public listing in 18-24 months",
+      "source": "Livemint Companies",
       "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-price-above-45-000-level-today-is-there-confirmed-recovery-in-crypto-markets-heres-what-experts-say-11797845104881.html",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Automobiles",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
-      "summary": "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
-      "source": "Livemint Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "IIFL Finance share price crashes 13% to 6-month low on  \u20b99,292 crore tax penalty threat; key levels to watch",
-      "summary": "IIFL Finance shares crashed more than 13 per cent to hit a six-month low amid reports of a potential  \u20b99,292 crore tax penalty",
-      "source": "Livemint Markets",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
@@ -268,64 +325,6 @@
       "sectors": [
         "Information Technology",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "\u2018Our aspiration to rebuild SpiceJet\u2019: Amid operational and financial woes, acquisition offer sparks hope among employees",
-      "summary": "Cow Group says it submitted a proposal to acquire SpiceJet and revive its finances and global operations. The announcement drew hope and scepticism on LinkedIn.",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/our-aspiration-to-rebuild-spicejet-amid-operational-and-financial-woes-acquisition-offer-sparks-hope-among-employees-11797842890865.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Who is B Chandra Sekhar? Meet former IAF Marshal with 5,400 hours of flying experience joining Apollyon Dynamics",
-      "summary": "Former IAF Air Marshal B Chandra Sekhar has joined Hyderabad-based defence technology startup Apollyon Dynamics as Strategic Advisor. A veteran of nearly 40 years in the Air Force, he brings over 5,400 hours of flying experience and experti",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/who-is-b-chandra-sekhar-meet-former-iaf-marshal-with-5-400-hours-of-flying-experience-joining-apollyon-dynamics-11797842517119.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "Mint Explainer | What the corporate law amendment bill means for India Inc",
-      "summary": "The proposed corporate law overhaul aims to reduce compliance burdens and attract investment through decriminalized minor offences, simpler procedures and updated rules for companies",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/corporate-law-amendment-bill-2026-buybacks-csr-audit-rules-11797829780718.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Anand Mahindra marvels at 900-year-old Lord Shiva temple in Karnataka: Why is he asking engineers to visit?",
-      "summary": "Mahindra Group Chairman Anand Mahindra wants his manufacturing teams to mandatorily visit the Hoysaleshwara Temple in Karnataka.",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/anand-mahindra-marvels-at-900-year-old-lord-shiva-temple-in-karnataka-why-is-he-a-11797839264295.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Five top Indian Oil Corporation executives retire after serving the PSU for more than three decades",
-      "summary": "IndianOil paid tribute to five senior executives retiring after more than 170 years of combined service. Their contributions spanned LPG logistics, supply chains, retail and digital initiatives, energy infrastructure, refinery operations, p",
-      "source": "Livemint Companies",
-      "date": "Mon, 21 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/five-top-indian-oil-corporation-executives-retire-after-serving-the-pus-for-more-than-three-decades-11797838703846.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction",
-        "Power"
       ]
     },
     {
@@ -361,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "83,277.82",
-      "chg": -0.45
+      "val": "83,165.62",
+      "chg": -0.58
     },
     {
       "name": "BANK NIFTY",
