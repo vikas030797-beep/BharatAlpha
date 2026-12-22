@@ -1,125 +1,148 @@
 {
-  "updated_at_ist": "22 Dec 2026, 11:46 AM IST",
+  "updated_at_ist": "22 Dec 2026, 01:26 PM IST",
   "market_total_listed": 5952,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1067.2,
+      "cmp": 1063.2,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -1.63
+      "chg": -2.01
     },
     "BEL": {
-      "cmp": 421.9,
+      "cmp": 420.05,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 1979.1,
+      "cmp": 1971.1,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -1.87
+      "chg": -2.26
     },
     "GOLDBEES": {
-      "cmp": 101.4,
+      "cmp": 101.22,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5694.0,
+      "cmp": 5676.0,
       "high52": 5965.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1437.7,
+      "cmp": 1422.9,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -0.94
+      "chg": -1.98
     },
     "HDFCBANK": {
-      "cmp": 862.25,
+      "cmp": 862.55,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": -0.72
+      "chg": -0.69
     },
     "HINDUNILVR": {
-      "cmp": 2153.0,
+      "cmp": 2137.6,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1617.7,
+      "cmp": 1618.5,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": -0.41
+      "chg": -0.38
     },
     "INFY": {
-      "cmp": 1115.9,
+      "cmp": 1107.1,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": 0.08
+      "chg": -0.7
     },
     "ITC": {
-      "cmp": 301.45,
+      "cmp": 298.9,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4285.0,
+      "cmp": 4243.8,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.12
+      "chg": -1.06
     },
     "M&M": {
-      "cmp": 3465.5,
+      "cmp": 3441.2,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13566.0,
+      "cmp": 13545.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 316.9,
+      "cmp": 313.4,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1228.0,
+      "cmp": 1222.4,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.61
+      "chg": -1.07
     },
     "RVNL": {
-      "cmp": 178.55,
+      "cmp": 177.42,
       "high52": 398.2,
-      "low52": 177.4
+      "low52": 176.8
     },
     "SBIN": {
-      "cmp": 1072.9,
+      "cmp": 1068.7,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": -0.94
+      "chg": -1.32
     },
     "SUNPHARMA": {
-      "cmp": 2129.2,
+      "cmp": 2139.2,
       "high52": 2182.2,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2513.5,
+      "cmp": 2501.7,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 0.02
+      "chg": -0.48
     },
     "TITAN": {
-      "cmp": 4771.0,
+      "cmp": 4776.0,
       "high52": 5186.7,
       "low52": 3812.49
     }
   },
   "news": [
+    {
+      "title": "India bonds find footing after supply fears trigger selloff",
+      "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in addition",
+      "source": "Economic Times Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
+      "summary": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
     {
       "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
       "summary": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesday. Brent traded at U",
@@ -166,94 +189,127 @@
       ]
     },
     {
-      "title": "\u200bNegative Breakout: These 4 stocks closed below their 200-DMAs",
-      "summary": "Trading below the 200 DMA is generally considered a negative signal",
-      "source": "Economic Times Markets",
+      "title": "Gold, silver price prediction: Forecast 2027 by financial firm ING; gold rate at  \u20b91.34 lk/10g, silver at 1.60 lk/kg",
+      "summary": "ING expects gold and silver to remain under pressure early in 2027 as US rates stay high, then strengthen as markets anticipate Federal Reserve cuts and a weaker dollar. It forecasts average prices of $4,200 an ounce for gold and $49 for si",
+      "source": "Livemint Markets",
       "date": "Tue, 22 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/136937562.cms",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-price-prediction-forecast-2027-by-financial-firm-ing-gold-rate-at-rs-1-34-lk-10g-silver-at-1-60-lkkg-11797923259329.html",
       "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "RVNL dividend 2026: Stock with over 400% returns in 5 yrs fixes board meeting date to announce amount, record date",
+      "summary": "RVNL dividend 2026: Rail Vikas Nigam Limited has fixed a board meeting on December 24. RVNL dividend record date will most likely be announced along with the dividend amount on the same date.",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Construction"
+      ]
+    },
+    {
+      "title": "Bharat Coking Coal shares rebound 14% after hitting record low, set to snap 6-day losing run; what's driving recovery?",
+      "summary": "Bharat Coking Coal shares rose as much as 14% on Tuesday after hitting a record low, amid a sharp increase in trading volumes. The stock remains below its  \u20b945 listing price but above its  \u20b923 IPO price. The Coal India subsidiary returned t",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/bharat-coking-coal-shares-rebound-14-after-hitting-record-low-set-to-snap-6-day-losing-run-whats-driving-recovery-11797922623159.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Tejas induction clearance lifts HAL; sustained deliveries are key",
+      "summary": "The clearance could remove a major overhang on HAL and pave the way for a material ramp-up in deliveries of Light Combat Aircraft.",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/mark-to-market/hal-shares-tejas-mk1a-clearance-aircraft-deliveries-11797919844834.html",
+      "sentiment": "Watch",
       "sectors": [
         "Capital Goods"
       ]
     },
     {
-      "title": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
-      "summary": "Aiming to join India\u2019s busy IPO market, Acko has submitted draft papers for a planned early 2027 listing on the BSE and NSE. The offering would raise 12.5 billion rupees through new shares and include sales of up to 19 million shares by inv",
-      "source": "Economic Times Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Korean $10 Billion Pension to Boost Alternative Asset Investment",
-      "summary": "One of South Korea\u2019s major pension funds is seeking to invest about $400 million in alternative assets to diversify away from markets increasingly driven by US politics and developments in artificial intelligence.",
+      "title": "Capri Global Capital shares plunge 15% in 2 sessions: Gold loan jitters overshadow  \u20b93,500 crore QIP fundraising | Buy?",
+      "summary": "Capri Global Capital shares fell 8.5% on Tuesday, extending a two-session decline to 15.4%, despite raising  \u20b93,500 crore through a QIP. Investor concerns about gold-loan risks and falling gold prices weighed on the stock. A technical analy",
       "source": "Livemint Markets",
       "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/korean-10-billion-pension-to-boost-alternative-asset-investment-11797918861904.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "PSU stock under  \u20b9100 jumps 13%: SJVN share price surges on heavy volumes; Navratna stock falls 23% in 2026 | Buy?",
-      "summary": "SJVN shares rose 13% on heavy trading, supported by developments in renewable energy and battery storage. Tamil Nadu approved a 700 MW renewable power procurement, while SJVN signed a 12-year agreement tied to a 265 MW / 530 MWh battery pro",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/psu-stock-under-rs-100-jumps-13-sjvn-share-price-surges-on-heavy-volumes-navratna-stock-falls-23-in-2026-buy-11797917947408.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Power",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Down 56% in 2026! Vijay Kedia portfolio stock Zaggle Prepaid jumps 8% on fresh order win | Buy or sell?",
-      "summary": "Zaggle Prepaid shares opened at  \u20b9157.01 apiece on NSE today, as compared to previous close of  \u20b9154.54 on Monday and touched an intraday high of  \u20b9167.61 on December 22.",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/down-56-in-2026-vijay-kedia-portfolio-stock-zaggle-prepaid-jumps-8-on-fresh-order-win-buy-or-sell-11797916108321.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Acme Solar, Premier Energies, Waaree Energies to Vikram: Solar stocks dip up to 3%! Time for best solar stock to buy?",
-      "summary": "Stocks of the solar manufacturing companies are under pressure from a temporary freeze on new PM Surya Ghar rooftop solar applications, say experts",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/acme-solar-premier-energies-waaree-energies-to-vikram-solar-stocks-dip-up-to-3-time-for-best-solar-stock-to-buy-11797913755264.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Power"
-      ]
-    },
-    {
-      "title": "Bank stock under  \u20b9200: City Union Bank shares recover after biggest fall since Feb 2023 | RBI gold loan rules in focus",
-      "summary": "City Union Bank shares rose about 4% on Tuesday after plunging 7.66% in the previous session amid renewed scrutiny of gold-backed lending. RBI safeguards require notice before auctions, transparent charges and timely collateral returns.&amp",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/bank-stock-under-rs-200-city-union-bank-shares-recover-after-biggest-fall-since-feb-2023-rbi-gold-loan-rules-in-focus-11797916023083.html",
+      "url": "https://www.livemint.com/market/stock-market-news/capri-global-capital-shares-plunge-15-in-2-sessions-gold-loan-jitters-overshadow-3-500-crore-qip-fundraising-buy-11797920874124.html",
       "sentiment": "Caution",
       "sectors": [
-        "Financial Services",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Park Medi World retraces after coming close to 52-week high; should you buy after fundraise move?",
+      "summary": "The stock opened higher at  \u20b9226 apiece on the NSE and advanced over 1.31% to hit an intraday high of  \u20b9228.37.",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/park-medi-world-retraces-after-coming-close-to-52-week-high-should-you-buy-after-fundraise-move-11797919245472.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "SpiceJet revival: Five major challenges the airline must overcome to get back in the air and rebuild its operations",
+      "summary": "SpiceJet has extended the suspension of its scheduled flight operations for the second time, keeping services grounded until 31 December 2026. The airline had initially suspended flights from 5 to 10 December, then extended the pause until ",
+      "source": "Livemint Companies",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/spicejet-revival-five-major-challenges-the-airline-must-overcome-to-get-back-in-the-air-and-rebuild-its-operations-11797923939379.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
         "Automobiles"
       ]
     },
     {
-      "title": "Defence stock Shipping Corporation of India jumps 8% despite Sensex, Nifty fall; here's why | What lies ahead?",
-      "summary": "Shipping Corporation of India shares opened at  \u20b9203 per share on BSE today, as compared to previous close of  \u20b9206.35 on Monday and touched an intraday high of  \u20b9225.20 on December 22.",
-      "source": "Livemint Markets",
+      "title": "Another setback for SpiceJet? Aircraft lessors seek deregistration of six grounded planes amid employees' protest",
+      "summary": "SpiceJet faces mounting troubles as aircraft lessors seek the deregistration of six grounded planes, employees protest over unpaid salaries and pilots flag safety concerns. The airline is also grappling with a cash crunch, insolvency petiti",
+      "source": "Livemint Companies",
       "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/defence-stock-shipping-corporation-of-india-jumps-8-despite-sensex-nifty-fall-heres-why-what-lies-ahead-11797912805090.html",
+      "url": "https://www.livemint.com/companies/news/another-setback-for-spicejet-aircraft-lessors-seek-deregistration-of-six-grounded-planes-amid-employees-protest-11797924769008.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "Acko General breaches expense limits for third year, seeks Irdai exemption ahead of parent's IPO",
+      "summary": "The repeated breaches add to the regulatory risks facing Acko Technology ahead of its proposed IPO and could also squeeze its business",
+      "source": "Livemint Companies",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/acko-general-insurance-irdai-expense-limit-breach-ipo-11797915722226.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Microsoft\u2019s \u2018Voluntary Exit Offer\u2019 reached its deadline, HR head Amy Coleman\u2019s memo in focus: Here\u2019s what she said",
+      "summary": "Microsoft's first-ever Voluntary Exit Offer has reached its deadline, giving around 60,000 employees across four countries the option to leave with severance benefits. The tech giant expects fewer than 3,000 employees to accept the offer.",
+      "source": "Livemint Companies",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/microsofts-voluntary-exit-offer-reached-its-deadline-hr-head-amy-coleman-s-memo-in-focus-here-s-what-she-said-11797921770032.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Shyam Metalics to expand presence in higher-value steel with  \u20b91,800 cr investment in pipe, cold rolling facilities",
+      "summary": "Shyam Metalics will invest  \u20b91,800 crore in new steel facilities in West Bengal and Andhra Pradesh, adding 1.2 MTPA of ERW pipe capacity and a 0.7 MTPA cold rolling mill. The expansion aims to grow its value-added product portfolio and supp",
+      "source": "Livemint Companies",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/shyam-metalics-to-expand-presence-in-higher-value-steel-with-rs-1-800-cr-investment-in-pipe-cold-rolling-facilities-11797920853310.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
         "Automobiles"
       ]
     },
@@ -267,64 +323,6 @@
       "sectors": [
         "Capital Goods",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Samsung exits microwave business in India, plans shifting of some AC production to OEMs amid restructuring efforts",
-      "summary": "Samsung is exiting India\u2019s microwave market, clearing inventory after its share fell from a 2017 peak of 35.5% by value to 12% in 2025. The company is also reassessing air-conditioner production and has already left the vacuum cleaner and d",
-      "source": "Livemint Companies",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/samsung-exits-microwave-business-in-india-plans-shifting-of-some-ac-production-to-oems-amid-restructuring-efforts-11797918086908.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "In 2027, India\u2019s fintech hopefuls must prove they\u2019re worth backing",
-      "summary": "Blockbuster listings revived investor interest in 2026, but fewer deals, tougher valuations and higher revenue expectations will make fundraising harder for early-stage fintechs next year.",
-      "source": "Livemint Companies",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/in-2027-india-s-fintech-hopefuls-must-prove-they-re-worth-backing-11796925188670.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Japan\u2019s Marubeni, Mt K Kapital launch $450 million India real estate fund",
-      "summary": "The fund will provide credit to middle and upper-middle-income housing projects across four key markets, with plans to expand into other real estate asset classes.",
-      "source": "Livemint Companies",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Akasa Air considering adding widebody aircraft to its fleet, CEO says India\u2019s youngest airline could IPO before 2030",
-      "summary": "Akasa Air is considering a new aircraft order within two years, potentially including more than 200 Boeing 737 MAX jets, as it plans deliveries beyond 2032. CEO Vinay Dube also said the airline is preparing for an IPO between 2028 and 2030.",
-      "source": "Livemint Companies",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Seed funding gets bigger as deeptech startups demand more capital",
-      "summary": "Deeptech startups are raising increasingly larger seed rounds as capital-intensive technologies such as AI and semiconductors require significant upfront investment in research, development and infrastructure.",
-      "source": "Livemint Companies",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/seed-funding-gets-bigger-as-deeptech-startups-demand-more-capital-11796829110290.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction",
-        "Information Technology"
       ]
     },
     {
@@ -355,33 +353,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,384.95",
-      "chg": -0.69
+      "val": "25,299.40",
+      "chg": -1.03
     },
     {
       "name": "SENSEX",
-      "val": "82,673.98",
-      "chg": -0.73
+      "val": "82,240.11",
+      "chg": -1.25
     },
     {
       "name": "BANK NIFTY",
-      "val": "62,185.15",
-      "chg": -1.15
+      "val": "62,168.35",
+      "chg": -1.17
     },
     {
       "name": "INDIA VIX",
-      "val": "13.40",
-      "chg": -1.63
+      "val": "13.74",
+      "chg": 0.86
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9101.40",
-      "chg": -1.59
+      "val": "\u20b9101.23",
+      "chg": -1.76
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.55",
-      "chg": 0.27
+      "val": "\u20b992.59",
+      "chg": 0.31
     }
   ],
   "history": {
@@ -428,8 +426,8 @@
         1110.0,
         1060.5
       ],
-      "dma50": 1040.49,
-      "dma200": 989.58
+      "dma50": 1040.41,
+      "dma200": 989.56
     },
     "BEL": {
       "dates": [
@@ -474,8 +472,8 @@
         401.4,
         420.55
       ],
-      "dma50": 397.48,
-      "dma200": 411.37
+      "dma50": 397.44,
+      "dma200": 411.36
     },
     "BHARTIARTL": {
       "dates": [
@@ -520,8 +518,8 @@
         2153.5,
         2049.0
       ],
-      "dma50": 2014.77,
-      "dma200": 1890.31
+      "dma50": 2014.61,
+      "dma200": 1890.27
     },
     "GOLDBEES": {
       "dates": [
@@ -566,7 +564,7 @@
         110.06,
         102.56
       ],
-      "dma50": 110.99,
+      "dma50": 110.98,
       "dma200": 120.78
     },
     "HAL": {
@@ -612,8 +610,8 @@
         4789.0,
         5452.0
       ],
-      "dma50": 5081.06,
-      "dma200": 4602.16
+      "dma50": 5080.7,
+      "dma200": 4602.07
     },
     "HCLTECH": {
       "dates": [
@@ -658,8 +656,8 @@
         1384.6,
         1438.8
       ],
-      "dma50": 1414.55,
-      "dma200": 1279.33
+      "dma50": 1414.26,
+      "dma200": 1279.26
     },
     "HDFCBANK": {
       "dates": [
@@ -704,7 +702,7 @@
         816.5,
         862.1
       ],
-      "dma50": 794.31,
+      "dma50": 794.32,
       "dma200": 768.46
     },
     "HINDUNILVR": {
@@ -750,8 +748,8 @@
         2000.3,
         2207.0
       ],
-      "dma50": 2011.05,
-      "dma200": 2070.94
+      "dma50": 2010.75,
+      "dma200": 2070.86
     },
     "ICICIBANK": {
       "dates": [
@@ -796,7 +794,7 @@
         1585.0,
         1663.0
       ],
-      "dma50": 1538.37,
+      "dma50": 1538.38,
       "dma200": 1386.3
     },
     "INFY": {
@@ -842,8 +840,8 @@
         1145.1,
         1171.3
       ],
-      "dma50": 1137.24,
-      "dma200": 1120.34
+      "dma50": 1137.07,
+      "dma200": 1120.29
     },
     "ITC": {
       "dates": [
@@ -888,8 +886,8 @@
         295.1,
         302.15
       ],
-      "dma50": 285.87,
-      "dma200": 284.64
+      "dma50": 285.81,
+      "dma200": 284.63
     },
     "LT": {
       "dates": [
@@ -934,8 +932,8 @@
         4140.0,
         4110.7
       ],
-      "dma50": 4014.8,
-      "dma200": 3940.2
+      "dma50": 4013.98,
+      "dma200": 3939.99
     },
     "M&M": {
       "dates": [
@@ -980,8 +978,8 @@
         3339.0,
         3385.0
       ],
-      "dma50": 3224.05,
-      "dma200": 3160.36
+      "dma50": 3223.57,
+      "dma200": 3160.24
     },
     "MARUTI": {
       "dates": [
@@ -1026,8 +1024,8 @@
         12571.0,
         13521.0
       ],
-      "dma50": 12674.54,
-      "dma200": 13051.36
+      "dma50": 12674.12,
+      "dma200": 13051.25
     },
     "NTPC": {
       "dates": [
@@ -1072,8 +1070,8 @@
         321.25,
         322.0
       ],
-      "dma50": 316.47,
-      "dma200": 344.14
+      "dma50": 316.4,
+      "dma200": 344.12
     },
     "RELIANCE": {
       "dates": [
@@ -1118,8 +1116,8 @@
         1344.8,
         1341.6
       ],
-      "dma50": 1281.5,
-      "dma200": 1308.61
+      "dma50": 1281.39,
+      "dma200": 1308.58
     },
     "RVNL": {
       "dates": [
@@ -1164,8 +1162,8 @@
         194.36,
         185.9
       ],
-      "dma50": 189.58,
-      "dma200": 231.22
+      "dma50": 189.56,
+      "dma200": 231.21
     },
     "SBIN": {
       "dates": [
@@ -1210,8 +1208,8 @@
         1090.5,
         1126.9
       ],
-      "dma50": 1056.37,
-      "dma200": 1033.29
+      "dma50": 1056.28,
+      "dma200": 1033.27
     },
     "SUNPHARMA": {
       "dates": [
@@ -1256,8 +1254,8 @@
         1867.5,
         1872.4
       ],
-      "dma50": 1874.16,
-      "dma200": 1847.78
+      "dma50": 1874.36,
+      "dma200": 1847.83
     },
     "TCS": {
       "dates": [
@@ -1302,8 +1300,8 @@
         2405.0,
         2546.0
       ],
-      "dma50": 2489.34,
-      "dma200": 2327.21
+      "dma50": 2489.11,
+      "dma200": 2327.16
     },
     "TITAN": {
       "dates": [
@@ -1348,8 +1346,8 @@
         4910.0,
         4575.0
       ],
-      "dma50": 4641.63,
-      "dma200": 4541.21
+      "dma50": 4641.73,
+      "dma200": 4541.24
     }
   },
   "corp_actions": {
@@ -1380,57 +1378,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -1.15,
-      "note": "Close 62,185.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.17,
+      "note": "Close 62,168.35 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -0.37,
-      "note": "Close 32,619.80 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.08,
+      "note": "Close 32,389.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.85,
-      "note": "Close 28,003.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.09,
+      "note": "Close 27,935.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -0.02,
-      "note": "Close 31,221.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.25,
+      "note": "Close 31,304.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.72,
-      "note": "Close 48,207.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.31,
+      "note": "Close 47,918.70 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -1.01,
-      "note": "Close 35,943.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.38,
+      "note": "Close 35,806.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.91,
-      "note": "Close 9,184.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.38,
+      "note": "Close 9,140.80 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.9,
-      "note": "Close 12,235.30 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.24,
+      "note": "Close 12,192.20 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 31,
-    "label": "Fear",
-    "nifty_chg": -0.69,
-    "bank_chg": -1.15,
-    "vix": 13.4
+    "score": 24,
+    "label": "Extreme Fear",
+    "nifty_chg": -1.03,
+    "bank_chg": -1.17,
+    "vix": 13.74
   }
 }
