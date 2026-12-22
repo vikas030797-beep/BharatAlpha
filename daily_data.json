@@ -1,120 +1,120 @@
 {
-  "updated_at_ist": "22 Dec 2026, 02:58 PM IST",
+  "updated_at_ist": "22 Dec 2026, 04:23 PM IST",
   "market_total_listed": 5952,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1068.3,
+      "cmp": 1067.7,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -1.54
+      "chg": -1.59
     },
     "BEL": {
-      "cmp": 425.95,
+      "cmp": 426.0,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 1981.1,
+      "cmp": 1990.0,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": -1.78
+      "chg": -1.33
     },
     "GOLDBEES": {
-      "cmp": 101.33,
+      "cmp": 101.27,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5743.0,
+      "cmp": 5750.0,
       "high52": 5965.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1430.8,
+      "cmp": 1443.1,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": -1.44
+      "chg": -0.59
     },
     "HDFCBANK": {
-      "cmp": 865.4,
+      "cmp": 864.7,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": -0.35
+      "chg": -0.43
     },
     "HINDUNILVR": {
-      "cmp": 2144.2,
+      "cmp": 2152.5,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1624.3,
+      "cmp": 1620.0,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 0.01
+      "chg": -0.27
     },
     "INFY": {
-      "cmp": 1109.5,
+      "cmp": 1118.1,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -0.49
+      "chg": 0.28
     },
     "ITC": {
-      "cmp": 300.9,
+      "cmp": 301.9,
       "high52": 390.46,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4254.2,
+      "cmp": 4259.0,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": -0.82
+      "chg": -0.72
     },
     "M&M": {
-      "cmp": 3459.4,
+      "cmp": 3478.2,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 13583.0,
+      "cmp": 13625.0,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 314.8,
+      "cmp": 317.9,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1225.7,
+      "cmp": 1235.0,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": -0.78
+      "chg": -0.04
     },
     "RVNL": {
-      "cmp": 180.94,
+      "cmp": 181.6,
       "high52": 398.2,
       "low52": 176.8
     },
     "SBIN": {
-      "cmp": 1083.0,
+      "cmp": 1086.2,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": 0.0
+      "chg": 0.3
     },
     "SUNPHARMA": {
-      "cmp": 2145.3,
+      "cmp": 2150.0,
       "high52": 2182.2,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2513.5,
+      "cmp": 2533.0,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": -0.01
+      "chg": 0.77
     },
     "TITAN": {
-      "cmp": 4769.2,
+      "cmp": 4800.0,
       "high52": 5186.7,
       "low52": 3812.49
     }
@@ -188,6 +188,63 @@
       ]
     },
     {
+      "title": "GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target",
+      "summary": "PL Capital downgraded GAIL to Accumulate from Buy and Petronet LNG to Reduce from Accumulate, citing tight global LNG supply, elevated prices and weaker demand prospects.",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/gail-vs-petronet-pl-capital-turns-cautious-on-psu-stock-downgrades-lng-major-too-what-should-investors-do-target-11797933167018.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",
+      "summary": "Adani Enterprises shares have fallen nearly 24 per cent in three months amid large stake sales by GQG Partners and Goldman Sachs Trust. What is weighing on the stock, and should investors buy, sell or hold? Here's what analysts say",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "$1,000 to invest: Coca-Cola or Realty Income? The Motley Fool picks its top dividend stock for 2027. Time to invest?",
+      "summary": "Coca-Cola and Realty Income offer established dividend records but serve different investor priorities. Coca-Cola has raised dividends for 64 consecutive years and yields about 2.3%; Realty Income yields about 5.6% and pays monthly.&amp;nbs",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/1000-to-invest-coca-cola-or-realty-income-the-motley-fool-picks-its-top-dividend-stock-for-2027-time-to-invest-11797930501863.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns",
+      "summary": "Santa Rally 2026: Axis Capital has highlighted 8 stocks that have historically delivered positive returns during the Santa Rally period. These stocks are: SAIL, Jindal Steel, Varun Beverages, YES Bank, REC, BHEL, PFC and Adani Power.",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Power"
+      ]
+    },
+    {
+      "title": "Stock Market Holiday Calendar 2027: Republic Day to Diwali - BSE, NSE to remain closed on these dates next year | List",
+      "summary": "Stock market holiday calendar for 2027 lists 10 weekday closures for regular equity and equity derivatives trading. Diwali Laxmi Pujan falls on October 29, when the exchange will also hold Muhurat Trading; session timings are yet to be anno",
+      "source": "Livemint Markets",
+      "date": "Tue, 22 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-calendar-2027-republic-day-to-diwali-bse-nse-to-remain-closed-on-these-dates-next-year-list-11797929236777.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "99% returns in 2026! Why experts remain bullish on Welspun Living shares despite 5% fall today? Here's target, stop-loss",
       "summary": "Welspun Living shares opened at  \u20b9272.55, compared with its previous close of  \u20b9275.35, and touched an intraday low of  \u20b9260.10.",
       "source": "Livemint Markets",
@@ -195,64 +252,6 @@
       "url": "https://www.livemint.com/market/stock-market-news/99-returns-in-2026-why-experts-remain-bullish-on-welspun-living-shares-despite-5-fall-today-heres-target-stoploss-11797928948827.html",
       "sentiment": "Caution",
       "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Azad Engineering vs MTAR Tech vs PTC Industries vs Raymond: Best defence stock to buy? Experts' views, target price",
-      "summary": "Amid escalation in the US-Iran war, defence stocks are under the radar of Dalal Street investors",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/azad-engineering-vs-mtar-tech-vs-ptc-industries-vs-raymond-best-defence-stock-to-buy-experts-views-target-price-11797921787831.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "AGI Infra share price crashes 20% to lower circuit, biggest fall since mainboard listing: Here's why",
-      "summary": "AGI Infra share price hit a 20 per cent lower circuit on Tuesday amid reports of ED raids at multiple locations in Punjab, including the premises of its managing director. The stock saw its biggest single-day fall since its migration to the",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/agi-infra-share-price-crashes-20-to-lower-circuit-biggest-fall-since-mainboard-listing-heres-why-11797928486584.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services",
-        "Construction"
-      ]
-    },
-    {
-      "title": "South Indian Bank share price crash: Bank stock down 5% - Buying opportunity or value trap? Check technical targets",
-      "summary": "South Indian Bank shares fell about 5.3% in Tuesday trading amid weakness across banking stocks. The stock is down 18% over the past month and trades below key moving averages.",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/south-indian-bank-share-price-crash-bank-stock-down-5-buying-opportunity-or-value-trap-check-technical-targets-11797926894898.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",
-      "summary": "HCLTech will announce its Q3 FY27 results on January 12, 2027, when its board will also consider a fourth interim dividend. The trading window is closed from December 25 until 48 hours after the results. The dividend amount has not been ann",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/hcl-tech-q3-results-dividend-2026-announcement-news-check-earnings-schedule-share-price-history-yield-for-it-major-11797925723015.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?",
-      "summary": "Kross shares surged 19% to  \u20b9284.30 on Tuesday, backed by trading volumes 26.8 times the weekly average. The rally followed strong Q2FY27 results: revenue rose 79.6%, EBITDA 107.4%, and profit after tax 143.5% year on year.",
-      "source": "Livemint Markets",
-      "date": "Tue, 22 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/kross-shares-jump-19-in-biggest-rally-since-ipo-trading-volumes-surge-what-triggered-the-sudden-buying-interest-11797926786541.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
         "Automobiles"
       ]
     },
@@ -353,33 +352,33 @@
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,411.80",
-      "chg": -0.59
+      "val": "25,465.20",
+      "chg": -0.38
     },
     {
       "name": "SENSEX",
-      "val": "82,810.86",
-      "chg": -0.56
+      "val": "82,831.56",
+      "chg": -0.54
     },
     {
       "name": "BANK NIFTY",
-      "val": "62,759.35",
-      "chg": -0.23
+      "val": "62,739.00",
+      "chg": -0.27
     },
     {
       "name": "INDIA VIX",
-      "val": "13.39",
-      "chg": -1.71
+      "val": "13.38",
+      "chg": -1.78
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9101.35",
-      "chg": -1.64
+      "val": "\u20b9101.27",
+      "chg": -1.72
     },
     {
       "name": "USD/INR",
       "val": "\u20b992.79",
-      "chg": 0.52
+      "chg": 0.53
     }
   ],
   "history": {
@@ -426,7 +425,7 @@
         1110.0,
         1060.5
       ],
-      "dma50": 1040.52,
+      "dma50": 1040.5,
       "dma200": 989.58
     },
     "BEL": {
@@ -518,8 +517,8 @@
         2153.5,
         2049.0
       ],
-      "dma50": 2014.81,
-      "dma200": 1890.32
+      "dma50": 2014.99,
+      "dma200": 1890.37
     },
     "GOLDBEES": {
       "dates": [
@@ -564,7 +563,7 @@
         110.06,
         102.56
       ],
-      "dma50": 110.99,
+      "dma50": 110.98,
       "dma200": 120.78
     },
     "HAL": {
@@ -610,8 +609,8 @@
         4789.0,
         5452.0
       ],
-      "dma50": 5082.04,
-      "dma200": 4602.4
+      "dma50": 5082.18,
+      "dma200": 4602.44
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +655,8 @@
         1384.6,
         1438.8
       ],
-      "dma50": 1414.42,
-      "dma200": 1279.3
+      "dma50": 1414.66,
+      "dma200": 1279.36
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +701,8 @@
         816.5,
         862.1
       ],
-      "dma50": 794.38,
-      "dma200": 768.48
+      "dma50": 794.36,
+      "dma200": 768.47
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +747,8 @@
         2000.3,
         2207.0
       ],
-      "dma50": 2017.84,
-      "dma200": 2070.09
+      "dma50": 2018.01,
+      "dma200": 2070.13
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +793,8 @@
         1585.0,
         1663.0
       ],
-      "dma50": 1538.5,
-      "dma200": 1386.33
+      "dma50": 1538.41,
+      "dma200": 1386.31
     },
     "INFY": {
       "dates": [
@@ -840,8 +839,8 @@
         1145.1,
         1171.3
       ],
-      "dma50": 1137.11,
-      "dma200": 1120.3
+      "dma50": 1137.29,
+      "dma200": 1120.35
     },
     "ITC": {
       "dates": [
@@ -886,7 +885,7 @@
         295.1,
         302.15
       ],
-      "dma50": 285.85,
+      "dma50": 285.87,
       "dma200": 284.64
     },
     "LT": {
@@ -932,8 +931,8 @@
         4140.0,
         4110.7
       ],
-      "dma50": 4014.18,
-      "dma200": 3940.05
+      "dma50": 4014.28,
+      "dma200": 3940.07
     },
     "M&M": {
       "dates": [
@@ -978,8 +977,8 @@
         3339.0,
         3385.0
       ],
-      "dma50": 3223.93,
-      "dma200": 3160.33
+      "dma50": 3224.31,
+      "dma200": 3160.43
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +1023,8 @@
         12571.0,
         13521.0
       ],
-      "dma50": 12723.1,
-      "dma200": 13044.33
+      "dma50": 12723.94,
+      "dma200": 13044.54
     },
     "NTPC": {
       "dates": [
@@ -1070,8 +1069,8 @@
         321.25,
         322.0
       ],
-      "dma50": 316.42,
-      "dma200": 344.13
+      "dma50": 316.49,
+      "dma200": 344.14
     },
     "RELIANCE": {
       "dates": [
@@ -1116,8 +1115,8 @@
         1344.8,
         1341.6
       ],
-      "dma50": 1281.46,
-      "dma200": 1308.6
+      "dma50": 1281.64,
+      "dma200": 1308.65
     },
     "RVNL": {
       "dates": [
@@ -1162,7 +1161,7 @@
         194.36,
         185.9
       ],
-      "dma50": 189.63,
+      "dma50": 189.64,
       "dma200": 231.23
     },
     "SBIN": {
@@ -1208,8 +1207,8 @@
         1090.5,
         1126.9
       ],
-      "dma50": 1056.57,
-      "dma200": 1033.34
+      "dma50": 1056.63,
+      "dma200": 1033.35
     },
     "SUNPHARMA": {
       "dates": [
@@ -1254,8 +1253,8 @@
         1867.5,
         1872.4
       ],
-      "dma50": 1874.48,
-      "dma200": 1847.86
+      "dma50": 1874.57,
+      "dma200": 1847.88
     },
     "TCS": {
       "dates": [
@@ -1300,8 +1299,8 @@
         2405.0,
         2546.0
       ],
-      "dma50": 2489.34,
-      "dma200": 2327.21
+      "dma50": 2489.73,
+      "dma200": 2327.31
     },
     "TITAN": {
       "dates": [
@@ -1346,8 +1345,8 @@
         4910.0,
         4575.0
       ],
-      "dma50": 4641.59,
-      "dma200": 4541.2
+      "dma50": 4642.21,
+      "dma200": 4541.36
     }
   },
   "corp_actions": {
@@ -1378,57 +1377,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": -0.23,
-      "note": "Close 62,759.35 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.27,
+      "note": "Close 62,739.00 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": -0.62,
-      "note": "Close 32,537.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.09,
+      "note": "Close 32,772.10 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": -0.58,
-      "note": "Close 28,077.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.46,
+      "note": "Close 28,111.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": 0.57,
-      "note": "Close 31,406.05 \u00b7 Auto-synced via GitHub Action"
+      "chg": 0.75,
+      "note": "Close 31,460.85 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": -0.87,
-      "note": "Close 48,132.90 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.55,
+      "note": "Close 48,290.85 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": -0.85,
-      "note": "Close 36,000.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.49,
+      "note": "Close 36,131.90 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": -0.97,
-      "note": "Close 9,179.15 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.6,
+      "note": "Close 9,213.60 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": -0.84,
-      "note": "Close 12,242.00 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.56,
+      "note": "Close 12,276.35 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 35,
+    "score": 41,
     "label": "Fear",
-    "nifty_chg": -0.59,
-    "bank_chg": -0.23,
-    "vix": 13.39
+    "nifty_chg": -0.38,
+    "bank_chg": -0.27,
+    "vix": 13.38
   }
 }
