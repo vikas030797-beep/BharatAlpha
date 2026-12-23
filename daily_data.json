@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "23 Dec 2026, 04:47 PM IST",
-  "market_total_listed": 5798,
+  "updated_at_ist": "23 Dec 2026, 06:06 PM IST",
+  "market_total_listed": 5796,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,17 @@
   },
   "news": [
     {
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its i",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "Rupee dips as year-end flows, oil worries pinch",
       "summary": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed on the currency. State-run banks sold do",
       "source": "Economic Times Markets",
@@ -178,14 +189,14 @@
       ]
     },
     {
-      "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
-      "summary": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar applications.",
-      "source": "Economic Times Markets",
+      "title": "Chemical stock under  \u20b9200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
+      "summary": "Shalimar Paints denied social media claims of Enforcement Directorate raids, calling them false and baseless. Its subsidiaries secured tile export orders worth about \u20ac10.62 million and a  \u20b950.30 crore concrete contract.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Power"
+        "Capital Goods"
       ]
     },
     {
@@ -243,18 +254,6 @@
       "sectors": [
         "Capital Goods",
         "Financial Services"
-      ]
-    },
-    {
-      "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
-      "summary": "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender\u2019s shares have rallied nearly 22% so far this year. The bank\u2019s board will also review the financial results for the nine months en",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Automobiles"
       ]
     },
     {
