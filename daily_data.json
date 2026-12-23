@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "23 Dec 2026, 08:07 PM IST",
+  "updated_at_ist": "23 Dec 2026, 09:29 PM IST",
   "market_total_listed": 5796,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,30 @@
   },
   "news": [
     {
+      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+      "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Construction"
+      ]
+    },
+    {
+      "title": "US stocks open subdued after inflation data; AI worries linger",
+      "summary": "Wall Street opened on a muted note on Wednesday as investors assessed the latest US inflation data and its implications for Federal Reserve policy. Expectations of further monetary tightening next year weighed on sentiment, while investors ",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
       "title": "India bonds climb as oil slide sparks bargain buying",
       "summary": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded after nearing technical resistance. Brent fel",
       "source": "Economic Times Markets",
@@ -133,14 +157,13 @@
       ]
     },
     {
-      "title": "US Market Live Updates: US Market Live Updates: Dow, S&amp;P 500 futures pare gains after inflation data; Nasdaq slips",
+      "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Wed, 23 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-      "sentiment": "Watch",
+      "sentiment": "Caution",
       "sectors": [
-        "Information Technology",
         "Gold & Commodities"
       ]
     },
@@ -167,26 +190,13 @@
       ]
     },
     {
-      "title": "Rupee dips as year-end flows, oil worries pinch",
-      "summary": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed on the currency. State-run banks sold do",
-      "source": "Economic Times Markets",
+      "title": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
+      "summary": "Bernstein warned that stricter subsidies, a shift from net metering to net billing, or battery-storage requirements could raise costs and lengthen payback periods for rooftop solar households after the PM Surya Ghar scheme ends in March 202",
+      "source": "Livemint Markets",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
-      "summary": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor allocation across sectors.",
-      "source": "Economic Times Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
         "Power"
       ]
     },
@@ -250,14 +260,26 @@
       ]
     },
     {
-      "title": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels",
-      "summary": "Nifty prediction for tomorrow, December 24: Nifty bulls are eyeing the 26,000 mark after a sharp recovery on Wednesday. But can the index clear the 25,550 hurdle, or will bears strike again?",
-      "source": "Livemint Markets",
+      "title": "Steel lifts Lakshmi Mittal to biggest percentage jump on Forbes India list, his wealth up 74% to $34.7 billion",
+      "summary": "Lakshmi Mittal's wealth jumped 74% to $34.7 billion, making him the biggest percentage gainer on Forbes' India's 100 Richest 2026 list.",
+      "source": "Livemint Companies",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-24-bulls-eye-26000-but-this-crucial-level-could-spoil-the-party-check-levels-11798028682107.html",
+      "url": "https://www.livemint.com/companies/people/steel-lifts-lakshmi-mittal-to-biggest-percentage-jump-on-forbes-india-list-his-wealth-up-74-per-cent-to-34-7-billion-11798038138608.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Automobiles"
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
+      "summary": "The reported halt follows working capital constraints and alleged vehicle EMI defaults after investor caution deepened around airport mobility startups in the wake of BluSmart\u2019s April 2025 shutdown",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Financial Services"
       ]
     },
     {
@@ -301,29 +323,6 @@
       "date": "Wed, 23 Dec 2026",
       "url": "https://www.livemint.com/companies/people/gautam-adani-is-richest-indian-spot-in-2026-forbes-list-ambani-savitri-jindal-follow-how-rankings-changed-from-2025-11798019214265.html",
       "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
-      "summary": "Oracle shares have surged 23% since December 14 following better-than-expected earnings, but its $300 billion partnership with OpenAI is raising fresh investor concerns.",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "From selling SIM cards to a $2.8 billion company: How Ritesh Agarwal built OYO from the ground up",
-      "summary": "From selling SIM cards in Odisha to building OYO, Ritesh Agarwal's entrepreneurial journey has reached a new milestone with the listing of the company's parent, Oravel Stays, at a valuation of about $2.8 billion.",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/from-selling-sim-cards-to-a-2-8-billion-company-how-ritesh-agarwal-built-oyo-from-the-ground-up-11798015063222.html",
-      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
