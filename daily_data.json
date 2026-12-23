@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "23 Dec 2026, 06:06 PM IST",
+  "updated_at_ist": "23 Dec 2026, 08:07 PM IST",
   "market_total_listed": 5796,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,41 @@
   },
   "news": [
     {
+      "title": "India bonds climb as oil slide sparks bargain buying",
+      "summary": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded after nearing technical resistance. Brent fel",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "US Market Live Updates: US Market Live Updates: Dow, S&amp;P 500 futures pare gains after inflation data; Nasdaq slips",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+      "summary": "127 NSE 500 stocks gained over 20% in 2026, with earnings growth driving outperformance. What does this mean for investors as Emkay sees Nifty at 29,500 in 2027?",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
       "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its i",
       "source": "Economic Times Markets",
@@ -156,101 +191,93 @@
       ]
     },
     {
-      "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
-      "summary": "",
-      "source": "Economic Times Markets",
+      "title": "Sebi bars 12 entities, orders deposit of  \u20b947.59 crore over unregistered investment advice",
+      "summary": "The regulator received 55 complaints alleging false profit assurances and promises to recover trading losses; its probe found  \u20b947.59 crore in credits across 18 bank accounts.",
+      "source": "Livemint Markets",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
-      "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
-      "source": "Economic Times Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
-      "sentiment": "Caution",
-      "sectors": [
+        "Capital Goods",
         "Financial Services"
       ]
     },
     {
-      "title": "MP Materials stock surges 13%: What's driving the rally?",
-      "summary": "MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance.",
-      "source": "Economic Times Markets",
+      "title": "SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds  \u20b947.59 crore",
+      "summary": "SEBI bars 12 entities and individuals over alleged unregistered stock market advice disguised as trading software and orders impounding of  \u20b947.59 crore.",
+      "source": "Livemint Markets",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+      "url": "https://www.livemint.com/market/sebi-bans-infinite-intelligence-infinix-infotech-winwealth-algos-and-9-others-impounds-rs-47-59-crore-11798033960587.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Chemical stock under  \u20b9200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
-      "summary": "Shalimar Paints denied social media claims of Enforcement Directorate raids, calling them false and baseless. Its subsidiaries secured tile export orders worth about \u20ac10.62 million and a  \u20b950.30 crore concrete contract.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
-      ]
-    },
-    {
-      "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF",
-      "summary": "Indian stock markets will close on 10 weekdays in 2027 for national and religious holidays, according to BSE. Nine additional festivals fall on weekends. Although October 29 is a regular market holiday for Diwali Laxmi Pujan, BSE plans a sh",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-india-full-list-check-nse-bse-calendar-for-trading-and-non-trading-days-download-pdf-11798022426062.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Stocks to buy tomorrow, December 24: SBI Securities picks Groww, SJS Enterprises; check target prices",
-      "summary": "Stocks to buy tomorrow, December 24: Sudeep Shah of SBI Securities has recommended two stocks to buy tomorrow for short term. The two stocks are: Groww and SJS Enterprises.",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-december-24-sbi-securities-picks-groww-sjs-enterprises-check-target-prices-11798023932573.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
-      "summary": "Nifty 50 prediction December 2027: Emkay Global sees up to 27 per cent upside in the Nifty 50 by December 2027 in its bull case. The brokerage favours financials, consumer discretionary and industrials",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "US Markets Today: AMD stock drops 6%, still up 113% YTD; Should you buy after multibagger return in 2026? Experts advise",
-      "summary": "AMD Stock Price: Stock market experts said that AMD stock price has been driven by rising demand for AI infrastructure and solid business growth. AMD shares are listed on the Nasdaq.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-amd-stock-drops-6-still-up-113-ytd-should-you-buy-after-multibagger-return-in-2026-experts-advise-11798022107089.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction",
+        "Capital Goods",
         "Information Technology"
       ]
     },
     {
-      "title": "Bank of Maharashtra shares: Up 50% in 2026! Stock rises 5% after long-term consolidation; do you own?",
-      "summary": "Despite a sharp recent share-price correction, Bank of Maharashtra\u2019s year-to-date return remained 50%. The bank posted robust first-half growth, though some profit drivers were non-recurring",
+      "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street\u2019s hedge-fund riches",
+      "summary": "AI-driven trading is turning Asia into a Wall Street profit hub, with hedge-fund revenues projected to reach $18.8 billion this year.",
       "source": "Livemint Markets",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-up-50-in-2026-stock-rises-5-after-long-term-consolidation-do-you-own-11798013630760.html",
+      "url": "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html",
       "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
+      "summary": "TCS will meet on January 12, 2027, to review its Q3FY27 results and consider a third interim dividend. January 16 is the record date if the dividend is declared. The company previously paid interim dividends of  \u20b912 per share in each of FY2",
+      "source": "Livemint Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Stock up 25550% in 5 years; Bonus share, interim dividend announced: What shareholders should know",
+      "summary": "Shukra Medtech\u2019s board recommended a 1:1 bonus issue and declared an interim dividend of  \u20b90.50 per share for FY27. Both the bonus issue and a proposed increase in authorised share capital from  \u20b949 crore to  \u20b9100 crore require shareholder ",
+      "source": "Livemint Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-up-25550-in-5-years-bonus-share-interim-dividend-announced-what-shareholders-should-know-11798027409014.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels",
+      "summary": "Nifty prediction for tomorrow, December 24: Nifty bulls are eyeing the 26,000 mark after a sharp recovery on Wednesday. But can the index clear the 25,550 hurdle, or will bears strike again?",
+      "source": "Livemint Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-24-bulls-eye-26000-but-this-crucial-level-could-spoil-the-party-check-levels-11798028682107.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Tata Sons chair Chandra strikes caution, offers little vision for future in annual employee letter",
+      "summary": "In his annual letter to over 1.1 million employees, Chandrasekaran highlighted record financial performance and subsidiary milestones but offered little strategic direction, even as a battle over his reappointment puts the group's future un",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+      "summary": "Co-CEO Clay Magouyrk has repeatedly told company leaders he could run Oracle\u2019s cloud business with 500 people or fewer",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+      "sentiment": "Watch",
       "sectors": [
         "Capital Goods",
         "Financial Services"
@@ -298,30 +325,6 @@
       "url": "https://www.livemint.com/companies/people/from-selling-sim-cards-to-a-2-8-billion-company-how-ritesh-agarwal-built-oyo-from-the-ground-up-11798015063222.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
-      "summary": "The Centre has appointed former Nokia India head Tarun Chhabra as BSNL's CMD for three years, marking the first time a private-sector industry executive has been chosen to lead the state-owned telecom operator amid subscriber and financial ",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Telecommunication"
-      ]
-    },
-    {
-      "title": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
-      "summary": "Akasa Air new jet order: Akasa Air is in talks to buy more than 200 Boeing Co. 737 Max jets, according to a Bloomberg report. Meanwhile, Akasa Air is also planning to launch its IPO in the next 2 to 4 years.",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
         "Financial Services"
       ]
     },
@@ -378,8 +381,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.85",
-      "chg": 0.51
+      "val": "\u20b992.83",
+      "chg": 0.5
     }
   ],
   "history": {
