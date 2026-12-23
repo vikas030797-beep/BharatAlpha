@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "23 Dec 2026, 09:29 PM IST",
+  "updated_at_ist": "23 Dec 2026, 10:44 PM IST",
   "market_total_listed": 5796,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,17 @@
   },
   "news": [
     {
+      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+      "summary": "Choice Equity Broking's Sachin Gupta recommends buying ASK Automotive, Paytm and Medanta for Thursday, citing improving technical indicators, key support levels and potential upside towards their respective price targets.",
+      "source": "Economic Times Markets",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
       "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
       "source": "Economic Times Markets",
@@ -133,15 +144,15 @@
       ]
     },
     {
-      "title": "US stocks open subdued after inflation data; AI worries linger",
-      "summary": "Wall Street opened on a muted note on Wednesday as investors assessed the latest US inflation data and its implications for Federal Reserve policy. Expectations of further monetary tightening next year weighed on sentiment, while investors ",
+      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+      "summary": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates could rise in January. Microsoft and Micron",
       "source": "Economic Times Markets",
       "date": "Wed, 23 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
-      "sentiment": "Bullish",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
@@ -174,17 +185,6 @@
       "date": "Wed, 23 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
       "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-      "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its i",
-      "source": "Economic Times Markets",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
@@ -260,71 +260,72 @@
       ]
     },
     {
-      "title": "Steel lifts Lakshmi Mittal to biggest percentage jump on Forbes India list, his wealth up 74% to $34.7 billion",
-      "summary": "Lakshmi Mittal's wealth jumped 74% to $34.7 billion, making him the biggest percentage gainer on Forbes' India's 100 Richest 2026 list.",
+      "title": "Delhi HC allows SpiceJet lessor to inspect leased aircraft assets",
+      "summary": "Delhi HC has allowed Irish lessor Sky High Leasing to inspect engines, aircraft parts and technical records after the company alleged that SpiceJet failed to return the assets following lease termination.",
       "source": "Livemint Companies",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/steel-lifts-lakshmi-mittal-to-biggest-percentage-jump-on-forbes-india-list-his-wealth-up-74-per-cent-to-34-7-billion-11798038138608.html",
+      "url": "https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Capital Goods"
       ]
     },
     {
-      "title": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
-      "summary": "The reported halt follows working capital constraints and alleged vehicle EMI defaults after investor caution deepened around airport mobility startups in the wake of BluSmart\u2019s April 2025 shutdown",
+      "title": "TVS ends Norton\u2019s dual leadership, taps Ducati veteran to lead global push",
+      "summary": "Jason Chinnock's appointment marks a return to a CEO-led structure as the British luxury motorcycle maker prepares to expand across key international markets, with TVS seeking returns on its nearly  \u20b92,000 crore investment.",
       "source": "Livemint Companies",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Tata Sons chair Chandra strikes caution, offers little vision for future in annual employee letter",
-      "summary": "In his annual letter to over 1.1 million employees, Chandrasekaran highlighted record financial performance and subsidiary milestones but offered little strategic direction, even as a battle over his reappointment puts the group's future un",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
-      "summary": "Co-CEO Clay Magouyrk has repeatedly told company leaders he could run Oracle\u2019s cloud business with 500 people or fewer",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat",
-      "summary": "Tata chairman N Chandrasekaran warns of rising AI-driven cyber threats and says global instability is the new normal in his New Year 2027 letter.",
-      "source": "Livemint Companies",
-      "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
+      "url": "https://www.livemint.com/companies/news/tvs-ends-norton-s-dual-leadership-taps-ducati-veteran-to-lead-global-push-11798041748286.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Adani reclaims richest Indian spot in 2026 Forbes List, Ambani &amp; Savitri Jindal follow: How rankings changed from 2025",
-      "summary": "Gautam Adani tops the 2026 Forbes India Rich List with $112.7 billion, overtaking Mukesh Ambani. See how India's richest ranked against 2025.",
+      "title": "Encompass Design India PAT jumps 83% to  \u20b99.3 crore in H1 FY27 as consumer brands drive earnings",
+      "summary": "For Encompass Design, potential strategic partnerships, acquisitions and brand monetisation could offer additional avenues for value creation. However, the company has not indicated any specific monetisation transaction involving its existi",
       "source": "Livemint Companies",
       "date": "Wed, 23 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/gautam-adani-is-richest-indian-spot-in-2026-forbes-list-ambani-savitri-jindal-follow-how-rankings-changed-from-2025-11798019214265.html",
+      "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Automobiles",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Tata to build cybersecurity platform as AI threats increase",
+      "summary": "The plan for a Tata cybersecurity platform comes a little over a year after a cyberattack crippled production at Tata Motors PV's British unit Jaguar Land Rover.",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/tata-cybersecurity-platform-ai-jlr-cyberattack-11798042759570.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "L&amp;T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for  \u20b9661.5 crore",
+      "summary": "Larsen &amp;amp; Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for  \u20b9661.50 crore, taking full ownership of its boiler and turbine-generator businesses. The deals are expected to close by March ",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Power"
+      ]
+    },
+    {
+      "title": "Abu Dhabi\u2019s IRH to invest $1.25 billion in Essar Group's energy business",
+      "summary": "The investment adds to the momentum the Essar Group is building, as it rebuilds after a brush with bankruptcy in the late 2010s, when it lost its key steel and refinery businesses in India.",
+      "source": "Livemint Companies",
+      "date": "Wed, 23 Dec 2026",
+      "url": "https://www.livemint.com/companies/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-groups-energy-business-11798039030079.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
