@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "24 Dec 2026, 04:46 PM IST",
-  "market_total_listed": 5815,
+  "updated_at_ist": "24 Dec 2026, 06:14 PM IST",
+  "market_total_listed": 5803,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,18 @@
   },
   "news": [
     {
+      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+      "summary": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and ",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
       "summary": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer am",
       "source": "Economic Times Markets",
@@ -177,14 +189,37 @@
       ]
     },
     {
-      "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
-      "summary": "REalloys shares surged 21% amid renewed US-China trade tensions and concerns over rare-earth export restrictions. Rising demand for alternative supply chains boosted critical-minerals stocks, despite ongoing volatility and uncertainty surro",
-      "source": "Economic Times Markets",
+      "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+      "summary": "India\u2019s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.&a",
+      "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
+      "summary": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech\u2019s split is 10:1, while Hypersoft\u2019s is 1:5. Investors must hold the shares by the applicable record ",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+      "summary": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
       ]
     },
     {
@@ -222,38 +257,27 @@
       ]
     },
     {
-      "title": "Smallcap stock surges 6% on  \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
-      "summary": "Smallcap stock: Aeroflex Industries shares surged 6% on plans to raise  \u20b9200.53 crore, expand liquid cooling capacity and enter the US market. With the stock already up 175% YTD, should you buy at current levels? Here's what analysts recomm",
-      "source": "Livemint Markets",
+      "title": "Godrej Foods likely to outpace 5-year growth plan as consumer business takes off",
+      "summary": "Branded chicken and frozen snacks are helping Godrej Foods pull ahead of its five-year growth targets. With consumer sales growing nearly 50% in the September quarter, the company expects to achieve its target of generating 60-70% of revenu",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-surges-up-to-6-percent-on-rs-200-crore-fundraise-capex-us-entry-plans-shares-up-174-ytd-buy-11798103225133.html",
+      "url": "https://www.livemint.com/companies/godrej-foods-likely-to-outpace-5-year-growth-plan-as-consumer-business-takes-off-11798095249445.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction",
+        "Automobiles",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Nuclear fusion startup Pranos in early talks with Premji Invest, Paytm founder's family office to raise  \u20b9100 crore",
+      "summary": "The Bengaluru startup is seeking capital to move from a small, experimental machine to a larger one designed to achieve fusion, a technology that\u2019s still years away from commercial power.",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/start-ups/nuclear-fusion-startup-pranos-in-early-talks-with-premji-invest-vss-family-office-to-raise-100-crore-11798099577241.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "RVNL dividend: Railway company announces  \u20b91 payout per share; check record date and payment date",
-      "summary": "RVNL has announced an interim dividend of Re 1 per share for its shareholdrers. RVNL dividend 2026 record date is on December 31, while the dividend payout will be done within 30 days of dividend declaration.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-railway-company-announces-rs-1-payout-per-share-check-record-date-and-payment-date-11798107864781.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction"
-      ]
-    },
-    {
-      "title": "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
-      "summary": "Best Adani stock to buy: Experts believe Adani Enterprises shares have a broad risk-reward potential, whereas Adani Power shares stands out on valuation and profitability metrics",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Power"
       ]
     },
     {
@@ -300,29 +324,6 @@
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
-      ]
-    },
-    {
-      "title": "Don't have space for solar? Mumbaikars can now install batteries to cut their power bills",
-      "summary": "Tata Power is the first utility company to experiment with this business model.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/tata-power-battery-storage-mumbai-consumers-electricity-bills-11798090132589.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Power"
-      ]
-    },
-    {
-      "title": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "summary": "The decision follows pressure from affected carriers, which had threatened diplomatic escalation and retaliatory action against Indian airlines. Mumbai airport\u2019s Terminal 1 will now be redeveloped in phases.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
       ]
     },
     {
