@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "24 Dec 2026, 08:07 PM IST",
+  "updated_at_ist": "24 Dec 2026, 09:25 PM IST",
   "market_total_listed": 5803,
   "my_holdings": [],
   "prices": {
@@ -121,12 +121,34 @@
   },
   "news": [
     {
-      "title": "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
+      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "summary": "The Securities and Exchange Board of India (SEBI) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including ",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+      "summary": "Wall Street advanced during a shortened pre-Christmas session, with megacap gains lifting all major indexes. An extension of the US-China trade truce supported sentiment, although chip-export restrictions remained an overhang. All S&amp;P 5",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "US Stock Market live: US stocks rise on trade optimism, megacap gains ahead of Christmas",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
-      "sentiment": "Watch",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
@@ -167,25 +189,14 @@
       ]
     },
     {
-      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-      "summary": "India\u2019s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported",
-      "source": "Economic Times Markets",
+      "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+      "summary": "Xerox shares surged 172% in six trading sessions. The rally followed reports that global executives were asking staff to print critical information in preparation for potential cyberattacks, while heavy short interest may have amplified gai",
+      "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction"
-      ]
-    },
-    {
-      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-      "summary": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in two weeks. The optimism has spilled over ",
-      "source": "Economic Times Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Power",
+        "Financial Services",
         "Information Technology"
       ]
     },
@@ -248,14 +259,36 @@
       ]
     },
     {
-      "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
-      "summary": "Among the four companies, Coal India was 2026\u2019s dividend king with  \u20b926.50 per share. NALCO followed with  \u20b912, Hindustan Zinc with  \u20b911, and NMDC with  \u20b93.50.",
-      "source": "Livemint Markets",
+      "title": "Did BYD\u2019s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit \u2014 what is the case?",
+      "summary": "The judge ruled that JLR did not need a fresh ban because another Dutch court had already blocked BYD from selling the Ti7 in the European Union.",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
+      "url": "https://www.livemint.com/companies/news/did-byd-s-ti7-copy-the-land-rover-defender-dutch-court-dismisses-jlr-lawsuit-what-is-the-case-11798124444659.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Firing line: Sebi says it may oust Sundaram-Clayton company secretary",
+      "summary": "Sebi says Sundaram-Clayton breached listing rules by using a company secretary paid by TVS Motor, and is considering action that could include his removal. The notice adds to governance tensions at the company, amid a dispute between TVS fa",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/firing-line-sebi-says-it-may-oust-sundaram-clayton-company-secretary-11798118847210.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Why Donald Trump thanked Air India as airline deploys new 787-9 aircraft on Mumbai-New York route from Jan 9",
+      "summary": "US President Donald Trump praised Air India for buying Boeing aircraft after the airline announced plans to operate new Boeing 787-9 Dreamliners on all Mumbai\u2013New York flights from January 2027. The planes will offer updated Business, Premi",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/why-donald-trump-thanked-air-india-as-airline-deploys-new-787-9-aircraft-on-mumbai-new-york-route-from-jan-9-11798120646818.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Capital Goods"
       ]
     },
     {
@@ -289,41 +322,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Godrej Foods likely to outpace 5-year growth plan as consumer business takes off",
-      "summary": "Branded chicken and frozen snacks are helping Godrej Foods pull ahead of its five-year growth targets. With consumer sales growing nearly 50% in the September quarter, the company expects to achieve its target of generating 60-70% of revenu",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/godrej-foods-likely-to-outpace-5-year-growth-plan-as-consumer-business-takes-off-11798095249445.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles",
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Nuclear fusion startup Pranos in early talks with Premji Invest, Paytm founder's family office to raise  \u20b9100 crore",
-      "summary": "The Bengaluru startup is seeking capital to move from a small, experimental machine to a larger one designed to achieve fusion, a technology that\u2019s still years away from commercial power.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/nuclear-fusion-startup-pranos-in-early-talks-with-premji-invest-vss-family-office-to-raise-100-crore-11798099577241.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Power",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Larry Ellison loses $86 billion in a year: Why Oracle billionaire\u2019s fortune plunged in 2026",
-      "summary": "Larry Ellison lost an estimated $86 billion in 2026 as Oracle shares plunged 40% amid concerns over AI spending, rising debt and its dependence on OpenAI. His fortune fell from a peak of over $400 billion in 2025 to $159 billion.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-2026-11798108658094.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Information Technology"
       ]
     },
     {
