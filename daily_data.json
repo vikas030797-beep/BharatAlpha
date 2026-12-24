@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "24 Dec 2026, 06:14 PM IST",
+  "updated_at_ist": "24 Dec 2026, 08:07 PM IST",
   "market_total_listed": 5803,
   "my_holdings": [],
   "prices": {
@@ -121,139 +121,174 @@
   },
   "news": [
     {
-      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
-      "summary": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and ",
-      "source": "Economic Times Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-      "summary": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer am",
-      "source": "Economic Times Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Power"
-      ]
-    },
-    {
-      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "title": "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "summary": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven",
+      "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
+      "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "summary": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified m",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
       "sentiment": "Caution",
       "sectors": [
+        "Capital Goods",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "summary": "India's rupee rose eight paise to 92.71 against the dollar Thursday as Brent dropped 3.5 per cent after Trump signalled no immediate action against Iran. Cheaper oil eased pressure, but traders said firm dollar demand may limit recovery. Br",
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "summary": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record ",
       "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
       "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wed",
-      "source": "Economic Times Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "sentiment": "Caution",
       "sectors": [
         "Financial Services",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
-      "summary": "India\u2019s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.&a",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
-      "summary": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech\u2019s split is 10:1, while Hypersoft\u2019s is 1:5. Investors must hold the shares by the applicable record ",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
-      "sentiment": "Bullish",
-      "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
-      "summary": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
-      "source": "Livemint Markets",
+      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+      "summary": "India\u2019s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported",
+      "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology",
-        "Gold & Commodities"
+        "Construction"
       ]
     },
     {
-      "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
-      "summary": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a  \u20b92,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopa",
+      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
+      "summary": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in two weeks. The optimism has spilled over ",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Power",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
+      "summary": "Cyient DLM lowered its FY27 revenue growth forecast to 20\u201325% from 25\u201330% and EBITDA margin guidance to 7.5\u20138% from 9\u201310%, citing raw material shortages and supply chain disruptions. It expects performance to recover in Q4 FY27, supported b",
       "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
+      "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
       "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "500% return in 5 years: BEL bags  \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+      "summary": "Bharat Electronics Limited secured orders worth  \u20b91,035 crore in under two weeks, supporting its FY27 order-inflow target of  \u20b925,000 crore. Geojit Financial Services maintained a Buy rating and  \u20b9517 target price, citing strong execution, ",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+      "summary": "FMCG and IT stocks dragged benchmarks lower for a second straight week as foreign investors turned net sellers, while elevated crude prices and global yield pressures weighed on sentiment.",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
+      "sentiment": "Caution",
       "sectors": [
         "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-      "summary": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 ",
+      "title": "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+      "summary": "GMDC shares rose 7.5% to  \u20b9462 on Thursday, lifting the stock 7% for the holiday-shortened week and ending a three-week losing streak. Trading volumes surged sharply.&amp;nbsp;",
       "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
+      "url": "https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
-      "summary": "While some analysts argue the immediate sell-off in chipmakers may be overdone, they caution that overlooked US giants in agriculture and aerospace could sit directly in Beijing\u2019s line of fire if tensions escalate.",
+      "title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
+      "summary": "CDSL share price target: Market experts have shares a positive outlook on CDSL stock, saying 20 crore demat accounts milestone is the reflection of its leadership. Religare Broking has recommended Buy rating on CDSL shares for a target pric",
       "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/uschina-truce-fails-to-ease-trade-war-risks-for-stocks-chip-rare-earth-shares-whipsaw-farm-aerospace-next-11798106979882.html",
+      "url": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
+      "summary": "Among the four companies, Coal India was 2026\u2019s dividend king with  \u20b926.50 per share. NALCO followed with  \u20b912, Hindustan Zinc with  \u20b911, and NMDC with  \u20b93.50.",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "CSB Bank flags cyberattack after suspicious transactions in customer accounts: Are your deposits safe? What to know",
+      "summary": "CSB Bank detects unauthorised transactions in customer accounts after a suspected cyber incident. Here's what the lender told stock exchanges.",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Who is Tom Lee? Fundstrat co-founder defends whopping $188 Million Bitmine pay package",
+      "summary": "Who is Tom Lee? The Fundstrat co-founder has defended his whopping $188 million Bitmine pay package, saying most of it depends on five-year performance targets.",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
+      ]
+    },
+    {
+      "title": "Royal Enfield maker Eicher Motors invests  \u20b943 crore in Bounce as EV startup raises  \u20b9225 crore: What the deal means",
+      "summary": "The latest investment represents a strategic move by Eicher into the commercial electric mobility and vehicle rental ecosystem.",
+      "source": "Livemint Companies",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/royal-enfield-maker-eicher-motors-invests-43-crore-in-bounce-as-ev-startup-raises-225-crore-what-the-deal-means-11798113314181.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
       ]
     },
     {
@@ -289,41 +324,6 @@
       "sentiment": "Caution",
       "sectors": [
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Certus Capital looks beyond real estate to tap India\u2019s corporate credit gap",
-      "summary": "The firm is targeting  \u20b950-150 crore deals in financial services and operating companies, offering working capital, acquisition financing and bridge loans to businesses underserved by banks and the bond market.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/certus-capital-looks-beyond-real-estate-to-tap-india-corporate-credit-gap-11798086770823.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "UAE ruling family-linked investors quit Trump's crypto firm amid potential scrutiny over US AI chip access: Report",
-      "summary": "Emirati officials viewed the investment as a potential source of friction in US-UAE relations, especially with Democrats expected to gain control of the US House of Representatives and Senate in January 2027.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Lessons from Barbarians at the Gate: How media framing and public backlash influence companies",
-      "summary": "The RJR Nabisco buyout battle showed how public perception can shape corporate decisions. Ross Johnson\u2019s lucrative management agreement fueled a story of greed, damaging his reputation and prompting concessions.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/lessons-from-barbarians-at-the-gate-how-media-framing-and-public-backlash-influence-companies-11798103702447.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
       ]
     },
     {
@@ -379,8 +379,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b992.92",
-      "chg": 0.19
+      "val": "\u20b992.83",
+      "chg": 0.08
     }
   ],
   "history": {
