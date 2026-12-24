@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "24 Dec 2026, 03:43 PM IST",
-  "market_total_listed": 5011,
+  "updated_at_ist": "24 Dec 2026, 04:46 PM IST",
+  "market_total_listed": 5815,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,17 @@
   },
   "news": [
     {
+      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+      "summary": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer am",
+      "source": "Economic Times Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
       "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
       "summary": "",
       "source": "Economic Times Markets",
@@ -177,14 +188,60 @@
       ]
     },
     {
-      "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-      "summary": "Nissan shares surged nearly 15% following reports of potential cooperation with Toyota on engine procurement and hybrid technology. The discussions could strengthen Nissan\u2019s product portfolio, reduce costs and support its restructuring effo",
-      "source": "Economic Times Markets",
+      "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
+      "summary": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a  \u20b92,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopa",
+      "source": "Livemint Markets",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
+      "summary": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 ",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
       "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
+      "summary": "While some analysts argue the immediate sell-off in chipmakers may be overdone, they caution that overlooked US giants in agriculture and aerospace could sit directly in Beijing\u2019s line of fire if tensions escalate.",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/uschina-truce-fails-to-ease-trade-war-risks-for-stocks-chip-rare-earth-shares-whipsaw-farm-aerospace-next-11798106979882.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Smallcap stock surges 6% on  \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
+      "summary": "Smallcap stock: Aeroflex Industries shares surged 6% on plans to raise  \u20b9200.53 crore, expand liquid cooling capacity and enter the US market. With the stock already up 175% YTD, should you buy at current levels? Here's what analysts recomm",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-surges-up-to-6-percent-on-rs-200-crore-fundraise-capex-us-entry-plans-shares-up-174-ytd-buy-11798103225133.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Construction",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "RVNL dividend: Railway company announces  \u20b91 payout per share; check record date and payment date",
+      "summary": "RVNL has announced an interim dividend of Re 1 per share for its shareholdrers. RVNL dividend 2026 record date is on December 31, while the dividend payout will be done within 30 days of dividend declaration.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-railway-company-announces-rs-1-payout-per-share-check-record-date-and-payment-date-11798107864781.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Construction"
       ]
     },
     {
@@ -200,59 +257,38 @@
       ]
     },
     {
-      "title": "How IPO-bound PhonePe become a profitable fintech firm in H-1FY27? Check expected timeline, issue size, dividend policy",
-      "summary": "PhonePe reported a net profit of  \u20b9201 crore in the first half of FY27, compared with a loss of  \u20b91,684 crore a year earlier. Revenue rose 24.9% to  \u20b94,889 crore, while the company reportedly prepared a revised IPO filing ahead of a planned",
-      "source": "Livemint Markets",
+      "title": "Larry Ellison loses $86 billion in a year: Why Oracle billionaire\u2019s fortune plunged in 2026",
+      "summary": "Larry Ellison lost an estimated $86 billion in 2026 as Oracle shares plunged 40% amid concerns over AI spending, rising debt and its dependence on OpenAI. His fortune fell from a peak of over $400 billion in 2025 to $159 billion.",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
-      "summary": "Stock market holiday: The Indian stock market will observe its last trading holiday of 2026 on Friday, December 25, on account of Christmas",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Penny stock under  \u20b910 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
-      "summary": "Going by exchange data, Elitecon International shares have crashed 56% in the past three months and nosedived 85% in six months. In one year, the stock has tumbled 95.95%.",
-      "source": "Livemint Markets",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-crashes-95-in-2026-do-you-own-hint-it-is-a-tobacco-company-11798103091402.html",
+      "url": "https://www.livemint.com/companies/news/larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-2026-11798108658094.html",
       "sentiment": "Caution",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
-      "summary": "Can Fin Homes declared an interim dividend of  \u20b98.50 per share for FY27, with December 29, 2026, set as the record date and payment due by January 20, 2027. The housing finance company reported higher profits and loan assets in H1FY26, whil",
-      "source": "Livemint Markets",
+      "title": "Certus Capital looks beyond real estate to tap India\u2019s corporate credit gap",
+      "summary": "The firm is targeting  \u20b950-150 crore deals in financial services and operating companies, offering working capital, acquisition financing and bridge loans to businesses underserved by banks and the bond market.",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rs-8-5-per-share-dividend-do-you-own-can-fin-homes-shares-check-record-date-to-qualify-for-cash-reward-yield-history-11798100389197.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/certus-capital-looks-beyond-real-estate-to-tap-india-corporate-credit-gap-11798086770823.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
-      "title": "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
-      "summary": "IRCON International approved an interim dividend of  \u20b92 per share, equal to 100% of its face value, for FY2026-27. December 31 is the record date, and payment is due within 30 days of declaration.",
-      "source": "Livemint Markets",
+      "title": "UAE ruling family-linked investors quit Trump's crypto firm amid potential scrutiny over US AI chip access: Report",
+      "summary": "Emirati officials viewed the investment as a potential source of friction in US-UAE relations, especially with Democrats expected to gain control of the US House of Representatives and Senate in January 2027.",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ircon-dividend-out-navratna-railway-psu-declares-payout-check-record-date-amount-stock-return-and-other-details-11798101860310.html",
+      "url": "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction"
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
@@ -290,42 +326,6 @@
       ]
     },
     {
-      "title": "Air India has moved past operational impact of crash, looks to accelerate turnaround: Chandrasekaran",
-      "summary": "Air India plans to more than double international flights from Mumbai from April, as it adds aircraft and rebalances its hubs to expand global connectivity and accelerate its transformation.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/air-india-has-moved-past-operational-impact-of-crash-looks-to-accelerate-turnaround-chandrasekaran-11798099693514.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Capital Goods",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Hocco raises  \u20b9460 crore from Sofina: How it plans to expand manufacturing, distribution and cold chain network",
-      "summary": "Ahmedabad-based Hocco has raised  \u20b9460 crore from Belgian investor Sofina, including  \u20b9290 crore in fresh capital, to expand manufacturing, distribution and cold chain infrastructure as it targets a pan-India presence by 2028.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/hocco-raises-rs-460-crore-from-sofina-how-it-plans-to-expand-manufacturing-distribution-and-cold-chain-network-11798100598604.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
-      ]
-    },
-    {
-      "title": "LinkedIn CEO Daniel Shapero reveals 15-year work routine: 55-hour weeks, family dinners and late-night work",
-      "summary": "LinkedIn CEO Daniel Shapero says he has maintained a 55-hour workweek for nearly 15 years, leaving the office at 5 pm for family dinners before logging back in at night. He believes clear boundaries have helped his career.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/linkedin-ceo-daniel-shapero-reveals-15-year-work-routine-55-hour-weeks-family-dinners-and-late-night-work-11798099021158.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -358,8 +358,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "82,965.33",
-      "chg": 0.0
+      "val": "82,141.19",
+      "chg": -0.99
     },
     {
       "name": "BANK NIFTY",
@@ -368,8 +368,8 @@
     },
     {
       "name": "INDIA VIX",
-      "val": "12.60",
-      "chg": -3.56
+      "val": "12.65",
+      "chg": -3.18
     },
     {
       "name": "GOLD BeES",
@@ -1429,6 +1429,6 @@
     "label": "Fear",
     "nifty_chg": -0.96,
     "bank_chg": -0.02,
-    "vix": 12.6
+    "vix": 12.65
   }
 }
