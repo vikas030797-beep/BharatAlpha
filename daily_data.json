@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "24 Dec 2026, 09:25 PM IST",
-  "market_total_listed": 5803,
+  "updated_at_ist": "24 Dec 2026, 10:45 PM IST",
+  "market_total_listed": 5039,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,8 +121,8 @@
   },
   "news": [
     {
-      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
-      "summary": "The Securities and Exchange Board of India (SEBI) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including ",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including ",
       "source": "Economic Times Markets",
       "date": "Thu, 24 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
@@ -189,6 +189,18 @@
       ]
     },
     {
+      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+      "summary": "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing.",
+      "source": "Livemint Markets",
+      "date": "Thu, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
       "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
       "summary": "Xerox shares surged 172% in six trading sessions. The rally followed reports that global executives were asking staff to print critical information in preparation for potential cyberattacks, while heavy short interest may have amplified gai",
       "source": "Livemint Markets",
@@ -248,14 +260,14 @@
       ]
     },
     {
-      "title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
-      "summary": "CDSL share price target: Market experts have shares a positive outlook on CDSL stock, saying 20 crore demat accounts milestone is the reflection of its leadership. Religare Broking has recommended Buy rating on CDSL shares for a target pric",
-      "source": "Livemint Markets",
+      "title": "Murugan Idli opens its first Delhi outlet: What is restaurant bringing to national capital from Madurai? Check location",
+      "summary": "Madurai-based Murugan Idli has opened its first Delhi outlet in Karol Bagh, serving traditional Tamil dishes in a quick-service format. The launch takes the chain\u2019s network to 22 restaurants, including 18 in India and four overseas.",
+      "source": "Livemint Companies",
       "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/murugan-idli-opens-its-first-delhi-outlet-what-is-restaurant-bringing-to-national-capital-from-madurai-check-location-11798124626124.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
@@ -311,17 +323,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Royal Enfield maker Eicher Motors invests  \u20b943 crore in Bounce as EV startup raises  \u20b9225 crore: What the deal means",
-      "summary": "The latest investment represents a strategic move by Eicher into the commercial electric mobility and vehicle rental ecosystem.",
-      "source": "Livemint Companies",
-      "date": "Thu, 24 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/royal-enfield-maker-eicher-motors-invests-43-crore-in-bounce-as-ev-startup-raises-225-crore-what-the-deal-means-11798113314181.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
       ]
     },
     {
