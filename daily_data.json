@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "26 Dec 2026, 01:19 AM IST",
+  "updated_at_ist": "26 Dec 2026, 10:38 AM IST",
   "market_total_listed": 5803,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,41 @@
   },
   "news": [
     {
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "summary": "Adani Group:  A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+      "source": "Economic Times Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
+      "title": "US-China trade truce lifts emerging market stocks",
+      "summary": "Stocks and currencies rose after US and Chinese officials agreed to extend their trade truce by six months, easing concerns over global commerce and lifting demand for riskier assets in emerging markets. MSCI\u2019s developing-market equity inde",
+      "source": "Economic Times Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "summary": "Wall Street\u2019s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&amp;P 500 targets ",
+      "source": "Economic Times Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "Lu Wang",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Gold & Commodities"
+      ]
+    },
+    {
       "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "summary": "Here are the 10 biggest Nifty gainers of 2026.",
       "source": "Economic Times Markets",
@@ -154,103 +189,128 @@
       ]
     },
     {
-      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-      "summary": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
-      "source": "Economic Times Markets",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-      "sentiment": "Caution",
+      "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
+      "summary": "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries and Transline Technologies.&amp;nbsp;",
+      "source": "Livemint Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-      "summary": "Japan\u2019s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index\u2019s overall 161-point decline. Still, ",
-      "source": "Economic Times Markets",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-      "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, ",
-      "source": "Economic Times Markets",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+      "title": "Stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
+      "summary": "Stock market outlook: Mehul Kothari of Anand Rathi believes the near-term outlook remains cautious",
+      "source": "Livemint Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Capital Goods",
+        "Automobiles"
       ]
     },
     {
-      "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-      "summary": "RR Kabel shares have fallen nearly 39% in three months amid copper-price volatility and dealer destocking. Choice Institutional Equities expects near-term growth pressure but says margin and FMEG guidance remain intact.",
+      "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+      "summary": "After gold\u2019s sharp 2026 sell-off, analysts expect prices to recover in 2027, with a Financial Times survey\u2019s median forecast near $4,500 an ounce.&amp;nbsp;",
       "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
-      "sentiment": "Bullish",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Capital Goods"
+        "Information Technology",
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-      "summary": "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC\u2019s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final",
+      "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
+      "summary": "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027.&amp;nbsp;",
       "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Construction"
-      ]
-    },
-    {
-      "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
-      "summary": "Big Short investor Michael Burry is buying Broadcom, betting the chipmaker will gain as Nvidia's dominance in the AI market fades.",
-      "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
-      "summary": "Nine of India\u2019s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
-      "summary": "Ashish Kacholia added stakes in Asian Energy Services, ESDS Software Solutions, Ardee Industries and Credent Connect N Care during 2026. He also raised his SG Finserve holding to 2.3%.",
-      "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ashish-kacholia-portfolio-ace-investor-adds-4-new-stocks-in-2026-asian-energy-to-esds-check-returns-holdings-11798203151947.html",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
-      "summary": "Banking cyber attack: Banking stocks are expected to feel the heat of serial cyber attacks, which began last week from the Bank of Maharashtra",
+      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+      "summary": "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company\u2019s potential. .",
       "source": "Livemint Markets",
-      "date": "Cum, 25 Ara 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+      "summary": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
+      "source": "Livemint Markets",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Construction",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Coinbase \u2018exploited\u2019, \u2018$86 million\u2019 siphoned off, but chief says 'small amount' taken: Here's what happened",
+      "summary": "The largest US crypto exchange confirmed on Christmas Day that a flaw in how it processes deposits had been exploited to take corporate funds.",
+      "source": "Livemint Companies",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/companies/coinbase-exploited-86-million-siphoned-off-but-chief-says-small-amount-taken-heres-what-happened-11798255982359.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Andhra CM N Chandrababu Naidu inaugurates Bengaluru-based Ethereal's  \u20b9578 crore rocket testing facility | Details",
+      "summary": "Andhra Pradesh CM N Chandrababu Naidu inaugurated EtherealX's  \u20b9578-crore rocket testing facility in Tirupati, marking the first operational rocket facility in the state's proposed Space City. The project is expected to create 582 jobs and ",
+      "source": "Livemint Companies",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/andhra-cm-n-chandrababu-naidu-inaugurates-bengaluru-based-ethereals-rs-578-crore-rocket-testing-facility-details-11798255527817.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "summary": "JAPAN-DATACENTRE/GLP-LAWSUIT (CORRECTED, PIX):CORRECTED-Japan residents sue GLP to halt data centre project, first suit against developer",
+      "source": "Livemint Companies",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/companies/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer-11798256147161.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
+      "summary": "Toyota Motor Corp. is targeting global output of 10 million cars next year, capitalizing on growing demand for hybrid and electric vehicles in North America and China as popularity wanes for traditional gasoline-powered cars.",
+      "source": "Livemint Companies",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
+      "title": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho \u2014 what's the case?",
+      "summary": "To stop \u2018whack-a-mole\u2019 anti-evasive re-listing, the high court restrained 100 named sellers and John Doe defendants from infringing Manash Lifestyle\u2019s trademarks and copyrights.",
+      "source": "Livemint Companies",
+      "date": "Sat, 26 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
       ]
     },
     {
@@ -265,59 +325,26 @@
       ]
     },
     {
-      "title": "Why is UAE's \u2018Spy Sheikh\u2019 giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
-      "summary": "UAE's 'Spy Sheikh' exits Trump's crypto venture, giving up a 49% stake in the proposed crypto bank. Here's why the $500 million deal is being unwound.",
-      "source": "Livemint Companies",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/why-is-uae-spy-sheikh-giving-up-49-per-cent-stake-in-trumps-proposed-crypto-bank-heres-what-changed-11798213902914.html",
-      "sentiment": "Watch",
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
+      "source": "Moneycontrol Markets",
+      "date": "Tue, 23 Apr 2024",
+      "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Financial Services"
+        "Capital Goods",
+        "Healthcare"
       ]
     },
     {
-      "title": "New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts",
-      "summary": "The government has also stepped up its focus on dark patterns, which involve deceptive or manipulative online design practices that can influence consumer decisions without their knowledge.",
-      "source": "Livemint Companies",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/new-e-commerce-rules-from-january-1-2027-online-platforms-face-tighter-checks-on-misleading-ads-and-discounts-11798208867104.html",
-      "sentiment": "Watch",
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/S/Share-Market-New-4-4_200.jpg\" alt=\"Sensex, Nifty gain for third day in a row; easing volatility to support bull trend\" title=\"Sensex, Nifty gain for third day in a row; ",
+      "source": "Moneycontrol Markets",
+      "date": "Tue, 23 Apr 2024",
+      "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "sentiment": "Bullish",
       "sectors": [
-        "Consumer Services"
-      ]
-    },
-    {
-      "title": "Sarvam AI FY26 results: Net loss widens to  \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "summary": "The Bengaluru-based company saw its losses more than triple during the year despite a significant increase in revenue,",
-      "source": "Livemint Companies",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital;  \u20b9700 cr fund to back AI and deeptech startups",
-      "summary": "The launch follows upGrad\u2019s acquisition of Unacademy in September 2026 through an all-stock deal valued at just over $200 million.",
-      "source": "Livemint Companies",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "EQT-backed Straive files DRHP for  \u20b93,000 crore IPO; entire issue to be OFS \u2014 check details",
-      "summary": "The proposed IPO will comprise an offer for sale by existing shareholders, with no fresh issue of shares.",
-      "source": "Livemint Companies",
-      "date": "Fri, 25 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
+        "Capital Goods"
       ]
     }
   ],
