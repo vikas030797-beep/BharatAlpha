@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "29 Dec 2026, 02:18 AM IST",
+  "updated_at_ist": "29 Dec 2026, 05:18 AM IST",
   "market_total_listed": 6042,
   "my_holdings": [],
   "prices": {
@@ -178,14 +178,25 @@
       ]
     },
     {
-      "title": "US Stock Market Live Updates: US stocks fall as China chip curbs hit semiconductor shares, Cuba tensions weigh",
+      "title": "US Stock Market Highlights: US stocks end lower as Cuba strikes weigh on risk appetite",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Mon, 28 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
-      "sentiment": "Caution",
+      "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
+      "summary": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
+      "source": "Livemint Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/market/dollar-jumps-em-assets-dip-as-cuba-strike-boosts-haven-bets-11798494927048.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -241,18 +252,6 @@
       "sentiment": "Bullish",
       "sectors": [
         "Capital Goods"
-      ]
-    },
-    {
-      "title": "How are billionaires playing the AI boom in 2027? UBS survey reveals where the super-rich are investing",
-      "summary": "The world's richest investors want a piece of the AI boom but are becoming cautious. Here's where billionaires plan to invest and cut exposure in 2027.",
-      "source": "Livemint Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/how-are-billionaires-playing-the-ai-boom-in-2027-ubs-survey-reveals-where-the-super-rich-are-investing-11798463198356.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
       ]
     },
     {
