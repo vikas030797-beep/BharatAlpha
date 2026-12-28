@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "28 Dec 2026, 04:47 PM IST",
-  "market_total_listed": 5291,
+  "updated_at_ist": "28 Dec 2026, 08:14 PM IST",
+  "market_total_listed": 6042,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,64 @@
   },
   "news": [
     {
+      "title": "India bonds hemmed in by oil risks, cash crunch",
+      "summary": "Indian government bonds barely moved Monday as high oil prices and a cash squeeze kept traders cautious. Banking-system liquidity showed a 3.53 trillion rupee deficit, while Brent crude stayed above $90 a barrel. The 2036 bond yield was 7.2",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "From Apple to Nvidia: How MagSeven companies fared in 2026",
+      "summary": "Apple led the Magnificent Seven stocks in 2026 with a nearly 28% gain, while Nvidia was the biggest laggard, falling 24%, amid shifting investor preferences around AI spending.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "US Stock Market Live Updates: US stock futures slide as Cuba strikes, China chip curbs revive AI trade worries",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+      "summary": "Four BSE 500 stocks, including Fine Organic Industries, Engineers India and Honasa Consumer, touched fresh 52-week highs on Monday, with gains of up to 33% over a month.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Consumer Services"
+      ]
+    },
+    {
       "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
       "summary": "The rupee fell 0.6% to 93.4950 per dollar on Monday, its biggest one-day fall since July. Risk aversion lifted the dollar after President Donald Trump said US forces struck sites in Havana. Demand from oil companies and business clients add",
       "source": "Economic Times Markets",
@@ -132,128 +190,119 @@
       ]
     },
     {
-      "title": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
-      "summary": "Housing sales across seven Indian cities rose 1% in 2026 to 399,035 units. Sales value increased 2% to Rs 6.13 lakh crore, and average prices climbed 7%. Developers launched 469,640 homes, lifting fresh supply 12% to a record. Bengaluru and",
-      "source": "Economic Times Markets",
+      "title": "1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing  \u20b9375-crore order",
+      "summary": "Premier Explosives received a  \u20b9375 crore Ministry of Defence order for countermeasures, to be completed within 12 months. The order adds to recent domestic and export contracts, including a  \u20b9311 crore export deal.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/1600-rally-in-6-years-multibagger-small-cap-defence-stock-to-be-in-focus-after-securing-rs-375-crore-order-11798465002765.html",
       "sentiment": "Bullish",
       "sectors": [
+        "Capital Goods"
+      ]
+    },
+    {
+      "title": "How are billionaires playing the AI boom in 2027? UBS survey reveals where the super-rich are investing",
+      "summary": "The world's richest investors want a piece of the AI boom but are becoming cautious. Here's where billionaires plan to invest and cut exposure in 2027.",
+      "source": "Livemint Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/market/how-are-billionaires-playing-the-ai-boom-in-2027-ubs-survey-reveals-where-the-super-rich-are-investing-11798463198356.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "European shares muted as energy gains offset tech losses",
-      "summary": "European shares were flat Monday in a holiday-shortened week, with STOXX 600 up 0.09%. Energy shares advanced as attacks on Middle East infrastructure and tankers lifted oil prices, stoking supply concerns. Technology stocks fell after Trum",
-      "source": "Economic Times Markets",
+      "title": "IRCTC dividend 2026: Railway PSU declares highest-ever payout of  \u20b96 since stock split; record date, payment date fixed",
+      "summary": "IRCTC dividend 2026 announcement: IRCTC has announced highest-ever dividend of  \u20b96 per share since stock split. IRCTC has fixed January 1, 2027 as the record date for dividend payment.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Japan's Nikkei ends lower on chip industry worries",
-      "summary": "Japan\u2019s Nikkei slipped 0.49% on Monday as chip shares weakened amid industry uncertainty and geopolitical developments, while the Topix edged up 0.14% in subdued trading with few market cues. Advantest, Tokyo Electron and Kioxia declined af",
-      "source": "Economic Times Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
-      "summary": "RBI introduced a flexible route for foreign investment in corporate debt, removing investment limits and maturity requirements. NRIs, OCIs and overseas investors can buy eligible bonds without portfolio-investor registration. Foreign invest",
-      "source": "Economic Times Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Year-end lull, oil risks curb India bond moves",
-      "summary": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee liquid",
-      "source": "Economic Times Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?",
-      "summary": "Anjali LabTech shares have surged nearly 55% from their IPO price after a stellar debut. Should investors book profits or hold on to the stock for more gains?",
-      "source": "Livemint Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/ipo-listing-today-anjali-labtech-shares-up-55-from-issue-price-band-should-investors-book-profits-or-hold-11798452532321.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally?",
-      "summary": "US Markets today: US stock market futures indicated a weak start on Wall Street today. The Nasdaq 100 Futures declined more than 1% to trade at 27,973, with AI stocks leading the rout. Micron Technology, Anthropic, and Nvidia Corporation st",
-      "source": "Livemint Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-futures-down-1-nvidia-anthropic-micron-fall-up-to-4-can-cuba-tensions-spoil-santa-rally-11798453202283.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
-      "summary": "Cupid shares fell over 8% on 28 December amid recent profit-taking, despite approval for futures and options trading from 30 December 2026 and a proposed increase in promoter holding. The stock has surged 254% in 2026 but dropped about 15% ",
-      "source": "Livemint Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-8-multibagger-stock-still-up-260-in-2026-key-support-resistance-levels-to-watch-outlook-ahead-11798450835991.html",
-      "sentiment": "Watch",
-      "sectors": [
         "Automobiles"
       ]
     },
     {
-      "title": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
-      "summary": "HDFC Bank shares are poised to break a 12-year run of annual gains, down 13.5% in 2026 despite a November rebound. Leadership uncertainty, governance concerns, and questions about growth and profitability weighed on the stock.&amp;nbsp;",
+      "title": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
+      "summary": "Chip stocks fell as investors weighed tighter US restrictions on exports to China and rising geopolitical tensions. Nvidia, Broadcom and other technology shares slid in pre-market trading, while US stock futures declined and Treasury yields",
       "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-intel-broadcom-shares-fall-up-to-4-on-chip-concerns-cuba-strikes-rattle-wall-street-11798459983001.html",
+      "sentiment": "Caution",
       "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices",
-      "summary": "Top 10 stocks to buy in 2027: Motilal Oswal has picked 10 stocks for 2027, with potential upside of up to 37 per cent. From Titan to Tech Mahindra, here are the brokerage\u2019s top picks and their target prices",
+      "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
+      "summary": "Gold, silver fell on Monday as a stronger US dollar and expectations of Fed rate hikes weighed on prices. Analysts see cautious near-term prospects, with key support levels in focus, but say easier monetary policy, central-bank buying and s",
       "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/top-10-stocks-to-buy-in-2027-motilal-oswal-sees-up-to-37-upside-in-these-shares-check-target-prices-11798447041062.html",
+      "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Automobiles",
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&amp;O expiry? Check expert view",
+      "summary": "Nifty 50 prediction for tomorrow: The 50-share benchmark index rebounded from its intraday lows on Monday to close above 25,300, led by buying in banking, IT and realty stocks. Can the index reclaim 25,500 on Tuesday\u2019s F&amp;amp;O expiry? E",
+      "source": "Livemint Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-tuesday-december-29-can-nifty-50-reclaim-25500-on-f-and-o-expiry-check-expert-view-11798458342568.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
+      "summary": "Independent local brands could gain ground over Amazon and Flipkart as consumers seek reliable products, says Zerodha co-founder Nikhil Kamath.",
+      "source": "Livemint Companies",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "FMCG",
         "Consumer Services"
       ]
     },
     {
-      "title": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets",
-      "summary": "US markets today: Following the Santa rally on Wall Street and fear of AI-powered cyberattacks, Xerox share price ascended from $0.55 to $1.31 per stock in six straight sessions",
-      "source": "Livemint Markets",
+      "title": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
+      "summary": "YourNest plans to invest most of its  \u20b91,500 crore fourth fund in chips, clean energy, advanced computing and factory technology, betting on startups that may take years to generate revenue.&amp;nbsp;",
+      "source": "Livemint Companies",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-will-santa-rally-continue-in-xerox-kodak-shares-amid-ai-powered-cyberattacks-experts-views-targets-11798446562583.html",
+      "url": "https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html",
       "sentiment": "Watch",
       "sectors": [
-        "Power"
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Kirloskar family dispute: Brothers move to oust Sanjay as KBL managing director",
+      "summary": "A long-running Kirloskar family feud has reached a new flashpoint as Atul and Rahul move to block brother Sanjay\u2019s reappointment as Kirloskar Brothers managing director. Their branch\u2019s shareholding can defeat the resolution, which also seek",
+      "source": "Livemint Companies",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/kirloskar-brothers-sanjay-kirloskar-md-reappointment-atul-rahul-kil-vote-11798453715270.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "FMCG"
+      ]
+    },
+    {
+      "title": "The deeper data points behind PhonePe's first profit",
+      "summary": "PhonePe\u2019s first-half profit appears to reflect more than treasury income or accounting adjustments. Revenue rose 25%, lending\u2019s share increased, and spending on staffing, infrastructure and promotions grew more slowly or declined.&amp;nbsp;",
+      "source": "Livemint Companies",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Construction"
       ]
     },
     {
@@ -277,51 +326,6 @@
       "sectors": [
         "Financial Services",
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Net worth  \u20b99,000 crore: SpiceJet MD Ajay Singh accused of leading lavish lifestyle amid airline crisis | Reports",
-      "summary": "SpiceJet employees have accused management of diverting funds to luxury properties and a new business venture while salaries remain unpaid. They also allege large advances to Managing Director Ajay Singh and aircraft parts sales.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "SpiceJet to prioritise salary payments, MD Ajay Singh says \u2018willing to leave if necessary\u2019: Report",
-      "summary": "SpiceJet Chairman and Managing Director Ajay Singh reportedly told employees that his priority was to ensure they retained their jobs and that he wanted the company and the SpiceJet brand to survive.",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/spicejet-to-prioritise-salary-payments-md-ajay-singh-says-willing-to-leave-if-necessary-report-11798441766873.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Healthtech firms are hiring at the top. Growth plans drive leadership changes.",
-      "summary": "The top-level changes reflect an evolving leadership structure as companies bear down on profitability.",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/start-ups/healthtech-startups-leadership-reshuffle-profitability-growth-11798426339270.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Ultraviolette Automotive in talks with Fundamentum, Catamaran to raise  \u20b9300 crore",
-      "summary": "The Bengaluru-based electric motorcycle maker is exploring fresh capital after raising $85 million in September, as investor interest in India\u2019s EV sector gathers pace.",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ultraviolette-fundamentum-catamaran-rs-300-crore-fundraise-11798378306582.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
       ]
     },
     {
@@ -377,8 +381,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b993.50",
-      "chg": 0.7
+      "val": "\u20b993.48",
+      "chg": 0.68
     }
   ],
   "history": {
