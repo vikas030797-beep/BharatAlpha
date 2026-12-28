@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "29 Dec 2026, 12:56 AM IST",
+  "updated_at_ist": "29 Dec 2026, 02:18 AM IST",
   "market_total_listed": 6042,
   "my_holdings": [],
   "prices": {
@@ -189,6 +189,17 @@
       ]
     },
     {
+      "title": "US Treasury yields rise after weak auctions revive supply worries",
+      "summary": "USA-BONDS/ (UPDATE 1):TREASURIES-US Treasury yields rise after weak auctions revive supply worries",
+      "source": "Livemint Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Worst December Since 1981 Hits Munis as Investors Yank Cash",
       "summary": "It\u2019s a December to forget for the $4.6 trillion US municipal bond market.",
       "source": "Livemint Markets",
@@ -245,15 +256,14 @@
       ]
     },
     {
-      "title": "IRCTC dividend 2026: Railway PSU declares highest-ever payout of  \u20b96 since stock split; record date, payment date fixed",
-      "summary": "IRCTC dividend 2026 announcement: IRCTC has announced highest-ever dividend of  \u20b96 per share since stock split. IRCTC has fixed January 1, 2027 as the record date for dividend payment.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html",
+      "title": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
+      "summary": "Bill Gates quietly started a new nonprofit and seeded it with more than $10 billion last year, according to a tax filing for the entity called Gates Global Philanthropy Inc.",
+      "source": "Livemint Companies",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction",
-        "Automobiles"
+        "Information Technology"
       ]
     },
     {
@@ -312,17 +322,6 @@
       "sectors": [
         "FMCG",
         "Consumer Services"
-      ]
-    },
-    {
-      "title": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
-      "summary": "YourNest plans to invest most of its  \u20b91,500 crore fourth fund in chips, clean energy, advanced computing and factory technology, betting on startups that may take years to generate revenue.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
       ]
     }
   ],
