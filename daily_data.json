@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "28 Dec 2026, 08:14 PM IST",
+  "updated_at_ist": "28 Dec 2026, 10:57 PM IST",
   "market_total_listed": 6042,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,28 @@
   },
   "news": [
     {
+      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+      "summary": "U.S. stocks fell Monday as proposed Chinese restrictions on advanced chip exports weighed on technology shares and cooled AI-related trading. Nvidia, Intel and Micron slid, while rare-earth companies rose amid renewed Washington-Beijing ten",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
+      "summary": "Contra funds invest in stocks and sectors shunned by the market, betting on a recovery. Understand their strategy, risks, differences from value funds and suitability for your portfolio.",
+      "source": "Economic Times Markets",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "India bonds hemmed in by oil risks, cash crunch",
       "summary": "Indian government bonds barely moved Monday as high oil prices and a cash squeeze kept traders cautious. Banking-system liquidity showed a 3.53 trillion rupee deficit, while Brent crude stayed above $90 a barrel. The 2036 bond yield was 7.2",
       "source": "Economic Times Markets",
@@ -156,35 +178,34 @@
       ]
     },
     {
-      "title": "US Stock Market Live Updates: US stock futures slide as Cuba strikes, China chip curbs revive AI trade worries",
+      "title": "US Stock Market Live Updates: US stocks fall as China chip curbs hit semiconductor shares, Cuba tensions weigh",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Mon, 28 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
-      "sentiment": "Watch",
+      "sentiment": "Caution",
       "sectors": [
-        "Information Technology",
-        "Automobiles"
+        "Information Technology"
       ]
     },
     {
-      "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-      "summary": "Four BSE 500 stocks, including Fine Organic Industries, Engineers India and Honasa Consumer, touched fresh 52-week highs on Monday, with gains of up to 33% over a month.",
-      "source": "Economic Times Markets",
+      "title": "Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status",
+      "summary": "Vedanta Aluminium Metal share buyback record date is on Deceber 29. Vedanta Aluminium Metal has fixed the share buyback price at  \u20b9425 apiece. The company will repurchase 8 crore shares.",
+      "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Consumer Services"
+        "Financial Services"
       ]
     },
     {
-      "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
-      "summary": "The rupee fell 0.6% to 93.4950 per dollar on Monday, its biggest one-day fall since July. Risk aversion lifted the dollar after President Donald Trump said US forces struck sites in Havana. Demand from oil companies and business clients add",
-      "source": "Economic Times Markets",
+      "title": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
+      "summary": "Indian Oil Corporation set December 30, 2026, as the record date for its interim dividend of  \u20b93 per share. Investors must buy shares by December 29 to qualify. The company has not announced the payment date.",
+      "source": "Livemint Markets",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
@@ -236,27 +257,37 @@
       ]
     },
     {
-      "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
-      "summary": "Gold, silver fell on Monday as a stronger US dollar and expectations of Fed rate hikes weighed on prices. Analysts see cautious near-term prospects, with key support levels in focus, but say easier monetary policy, central-bank buying and s",
-      "source": "Livemint Markets",
+      "title": "\u2018Absolutely unwarranted\u2019: IIFL\u2019s Nirmal Jain slams tax notice",
+      "summary": "IIFL Finance says it will not provision for a tax notice alleging borrowers\u2019 cash repayments were split to evade the  \u20b92 lakh limit. The company cites records for more than 21,000 customers and says its legal challenge is supported by statu",
+      "source": "Livemint Companies",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+      "url": "https://www.livemint.com/companies/news/absolutely-unwarranted-iifl-nirmal-jain-slams-tax-notice-11798466269397.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Automobiles"
+        "Capital Goods",
+        "Information Technology"
       ]
     },
     {
-      "title": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&amp;O expiry? Check expert view",
-      "summary": "Nifty 50 prediction for tomorrow: The 50-share benchmark index rebounded from its intraday lows on Monday to close above 25,300, led by buying in banking, IT and realty stocks. Can the index reclaim 25,500 on Tuesday\u2019s F&amp;amp;O expiry? E",
-      "source": "Livemint Markets",
+      "title": "Nikhil Kamath raises \u2018fake\u2019 product concerns on Amazon, says consumers may prefer buying directly from brands",
+      "summary": "Nikhil Kamath said independent brands with a personality, a story and a connection with consumers are increasingly gaining preference over generic brands.",
+      "source": "Livemint Companies",
       "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-tuesday-december-29-can-nifty-50-reclaim-25500-on-f-and-o-expiry-check-expert-view-11798458342568.html",
+      "url": "https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Information Technology"
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "summary": "The deadline raises the stakes for Tata Sons as the internal tussle at the trusts leaves the holding company facing uncertainty over three key issues.&amp;nbsp;",
+      "source": "Livemint Companies",
+      "date": "Mon, 28 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -291,41 +322,6 @@
       "sentiment": "Watch",
       "sectors": [
         "FMCG"
-      ]
-    },
-    {
-      "title": "The deeper data points behind PhonePe's first profit",
-      "summary": "PhonePe\u2019s first-half profit appears to reflect more than treasury income or accounting adjustments. Revenue rose 25%, lending\u2019s share increased, and spending on staffing, infrastructure and promotions grew more slowly or declined.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Construction"
-      ]
-    },
-    {
-      "title": "Proxy adviser questions independence of Sundaram Clayton board; shares slide 10%",
-      "summary": "Proxy adviser IiAS said Sundaram Clayton board must demonstrate that it can act independently of the two TVS promoter factions",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/proxy-adviser-sundaram-clayton-share-price-tvs-group-promoter-conflict-11798451479102.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe",
-      "summary": "Samsung Electronics has reported a data breach after hackers used a stolen security certificate from an outside vendor to access its cloud systems. The incident exposed 1,625 employee records, including phone numbers and names.",
-      "source": "Livemint Companies",
-      "date": "Mon, 28 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/samsung-hit-by-data-breach-hackers-steal-1-625-employee-records-through-vendor-south-korea-launches-probe-11798455243380.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Information Technology"
       ]
     },
     {
@@ -567,8 +563,8 @@
         102.21,
         105.45
       ],
-      "dma50": 109.82,
-      "dma200": 120.35
+      "dma50": 109.44,
+      "dma200": 120.17
     },
     "HAL": {
       "dates": [
