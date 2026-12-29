@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "29 Dec 2026, 04:21 PM IST",
-  "market_total_listed": 6042,
+  "updated_at_ist": "29 Dec 2026, 05:41 PM IST",
+  "market_total_listed": 5901,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,30 @@
   },
   "news": [
     {
+      "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
+      "summary": "The rupee fell two paise to 93.60 against the dollar on Tuesday as market pressures mounted. A stronger dollar and rising crude prices, amid Middle East tensions and the Cuba strike, weighed on the currency. Trading ranged from 93.42 to 93.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
+      "summary": "FIIs invested in nearly 10 sectors in CY26 so far, with seven attracting inflows of over Rs 1,000 crore. Consumer Services led with Rs 19,591 crore, followed by Services and Others. IT, Metals &amp; Mining, Consumer Durables and Capital Goo",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
       "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank",
       "source": "Economic Times Markets",
@@ -168,25 +192,38 @@
       ]
     },
     {
-      "title": "USA Rare Earth stock jumps: What's driving the rally?",
-      "summary": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing commercialisation risks.",
-      "source": "Economic Times Markets",
+      "title": "Tata Group's 2026 roller coaster:  \u20b93 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
+      "summary": "Tata Group\u2019s combined market value fell by about  \u20b93.02 lakh crore in 2026, with TCS accounting for 88% of the decline, as AI-disruption concerns, subdued technology spending weighed on shares. Other businesses struggled, while the group ad",
+      "source": "Livemint Markets",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html",
+      "sentiment": "Caution",
       "sectors": [
-        "Capital Goods"
+        "Information Technology",
+        "Automobiles"
       ]
     },
     {
-      "title": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
-      "summary": "Four Nifty500 stocks that gained over 4.5% on December 28 featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below.",
-      "source": "Economic Times Markets",
+      "title": "Saudi Prince Alwaleed\u2019s Kingdom Holding sells $2 billion in global stocks, trims stakes in Meta, Uber, Citigroup",
+      "summary": "Saudi Prince Alwaleed bin Talal\u2019s Kingdom Holding has sold over $2 billion in shares across more than 10 global companies, including Meta, Uber, Citigroup and Alibaba. The divestments are part of its strategy to reshape its portfolio and re",
+      "source": "Livemint Markets",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+      "url": "https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets",
+      "summary": "IRCTC, RVNL and IRCON have upcoming dividend record dates, with per-share payouts of  \u20b96,  \u20b91 and  \u20b92, respectively. IRCTC offers the largest dividend. All three railway stocks have fallen over the past year and trade below key moving avera",
+      "source": "Livemint Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods"
+        "Capital Goods",
+        "Construction"
       ]
     },
     {
@@ -223,38 +260,36 @@
       ]
     },
     {
-      "title": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
-      "summary": "HUDCO shares rose 7% after fresh financing developments, including a $300 million AIIB loan for climate-resilient infrastructure in Amaravati and a  \u20b95,000 cr commitment to Mumbai\u2019s Dharavi redevelopment. Analysts remain cautious, identifyi",
-      "source": "Livemint Markets",
+      "title": "Ola, Uber, Rapido must get bike taxi permits by January 31: What Maharashtra Govt directive means for operators, drivers",
+      "summary": "Under the reported January 31 deadline, companies that continue to operate without the necessary permissions could face criminal proceedings. Company owners responsible for unauthorised services could also face action.",
+      "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html",
+      "url": "https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Match Group\u2019s India business revives as Tinder takes dating offline",
+      "summary": "After five years of decline, Match Group\u2019s India revenue surged 89% in FY26 as the Tinder and Hinge owner steps up marketing and explores offline events to attract younger users.",
+      "source": "Livemint Companies",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/companies/company-results/match-group-s-india-business-revives-as-tinder-takes-dating-offline-11798514485927.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Construction",
         "Automobiles"
       ]
     },
     {
-      "title": "Small-cap pharma stock under  \u20b9100 shows resilience against sharp sell-off in Indian stock market today; do you own it?",
-      "summary": "Lord\u2019s Mark Industries received EU MDR certification for its surgical and wound care products, enabling sales across EU and EEA markets. Shares initially rose on Tuesday but were down 1.37% at  \u20b956.10 by 3:10 PM.",
-      "source": "Livemint Markets",
+      "title": "Dolby brings world's first standalone cinema to Hyderabad's Mythri Ranga: What audiences can expect - 726 seats &amp; more",
+      "summary": "Mythri Ranga Cinemas has opened a 726-seat Dolby Cinema in Jeedimetla, Hyderabad. Dolby and its partners describe it as the world\u2019s first standalone Dolby Cinema, combining Dolby Vision and Dolby Atmos in a single-screen theatre.",
+      "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-pharma-stock-under-rs-100-shows-resilience-against-sharp-sell-off-in-indian-stock-market-today-do-you-own-11798535991082.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/dolby-brings-worlds-first-standalone-cinema-to-hyderabads-mythri-cinema-what-audiences-can-expect-726-seats-m-11798537503140.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
-      "summary": "Emami shares rose nearly 9% on Tuesday, reaching an intraday high of  \u20b9443, as trading volumes surged despite weak market sentiment. The move had no clear fundamental trigger.&amp;nbsp;",
-      "source": "Livemint Markets",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "FMCG"
+        "Information Technology"
       ]
     },
     {
@@ -293,41 +328,6 @@
       ]
     },
     {
-      "title": "Who is Rahul Arora? All about Vedanta Aluminium's new interim CFO with over 18 years of experience in finance",
-      "summary": "Vedanta Aluminium appoints Rahul Arora as interim CFO after Anup Agarwal's resignation. Separately, Vedanta Oil and Gas CFO Arpit Mundra also steps down, citing plans to pursue opportunities outside the group.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Platinum Equity eyes controlling stake in DifGen Pharma in $175 mn deal",
-      "summary": "The development comes over two years after Platinum Equity acquired a controlling stake in Mumbai-based Inventia Healthcare\u2019s core Oral Solid Dosage business in 2024 from InvAscent",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Healthcare",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "\u2018Phuket has changed dramatically, and not for the better\u2019: Zerodha's Nithin Kamath says amid Goa vs Phuket debate",
-      "summary": "Zerodha CEO Nithin Kamath says Phuket has changed dramatically after years of rapid tourism growth, with heavier crowds, traffic and construction. He worries development is damaging the island\u2019s character, though he acknowledges that fewer ",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/phuket-has-changed-dramatically-and-not-for-the-better-zerodhas-nithin-kamath-says-amid-goa-vs-phuket-debate-11798523850076.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -360,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "82,181.98",
-      "chg": -0.41
+      "val": "81,906.22",
+      "chg": -0.74
     },
     {
       "name": "BANK NIFTY",
