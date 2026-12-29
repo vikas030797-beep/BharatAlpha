@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "29 Dec 2026, 07:21 PM IST",
+  "updated_at_ist": "29 Dec 2026, 09:05 PM IST",
   "market_total_listed": 5901,
   "my_holdings": [],
   "prices": {
@@ -121,12 +121,46 @@
   },
   "news": [
     {
-      "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+      "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
+      "summary": "Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to over 127%. Here are their top bets across sectors.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+      "summary": "From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Under the revised advertising rules, every ad must carry a risk warning, and return-related language cannot suggest as",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "India bonds slide as US debt selloff compounds supply pain",
+      "summary": "Indian government bonds fell on Tuesday as rising US Treasury yields pushed domestic yields higher. The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since December 4. Borrowing concerns grew after law",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "US Stock Market live updates: US stocks open lower as AI concerns and rising yields weigh on sentiment",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Tue, 29 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
-      "sentiment": "Bullish",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
@@ -154,39 +188,25 @@
       ]
     },
     {
-      "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-      "summary": "The rupee fell two paise to 93.60 against the dollar on Tuesday as market pressures mounted. A stronger dollar and rising crude prices, amid Middle East tensions and the Cuba strike, weighed on the currency. Trading ranged from 93.42 to 93.",
-      "source": "Economic Times Markets",
+      "title": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
+      "summary": "BSE was the Nifty 100\u2019s top performer, gaining 60% year to date and extending a seven-year rise of about 7,500%. Strong derivatives market share, trading volumes, earnings and Nifty 50 inclusion supported the rally.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+      "url": "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
         "Automobiles"
       ]
     },
     {
-      "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
-      "summary": "FIIs invested in nearly 10 sectors in CY26 so far, with seven attracting inflows of over Rs 1,000 crore. Consumer Services led with Rs 19,591 crore, followed by Services and Others. IT, Metals &amp; Mining, Consumer Durables and Capital Goo",
-      "source": "Economic Times Markets",
+      "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
+      "summary": "US markets: Xerox shares have surged 245% in eight sessions, while Eastman Kodak has rallied 45% over past two weeks. What is driving the sharp rally in these traditional printing stocks, and can the gains sustain? Experts weigh in",
+      "source": "Livemint Markets",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-      "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank",
-      "source": "Economic Times Markets",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
       ]
     },
     {
@@ -236,27 +256,51 @@
       ]
     },
     {
-      "title": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
-      "summary": "Gold prices have corrected 33% from their peak, but SBI Funds Management sees 15% upside in a year. Should you buy gold on dips in 2027? Experts share their outlook",
-      "source": "Livemint Markets",
+      "title": "Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure",
+      "summary": "The Charity Commissioner partly lifted a seven-month freeze on Sir Ratan Tata Trust, allowing it to meet and appoint three trustees by 15 January. The order also requires two of its three current lifetime trustees to relinquish permanent st",
+      "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html",
+      "url": "https://www.livemint.com/companies/sir-ratan-tata-trust-freeze-lifted-charity-commissioner-section-30a-tata-sons-agm-11798554034073.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Financial Services",
-        "Gold & Commodities"
+        "Capital Goods",
+        "Information Technology"
       ]
     },
     {
-      "title": "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
-      "summary": "Indian markets fell Tuesday as escalating Middle East tensions and attacks on Strait of Hormuz shipping lifted Brent crude near $91 a barrel. The Nifty 50 lost 0.46% and the Sensex 0.41%, while broad sectoral weakness and oil-related econom",
-      "source": "Livemint Markets",
+      "title": "Jio Financial gets Irdai nod to start general insurance business with Allianz",
+      "summary": "A 50:50 venture with Germany's Allianz will add direct underwriting to Jio Financial's insurance distribution and reinsurance businesses.",
+      "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html",
+      "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology",
-        "Automobiles"
+        "Telecommunication"
+      ]
+    },
+    {
+      "title": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
+      "summary": "HDFC Bank and CEO Sashidhar Jagdishan face a US investor lawsuit over alleged  \u20b945 crore payments to MSRDC. Here's what the court has decided.",
+      "source": "Livemint Companies",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India\u2019s non-life insurance market",
+      "summary": "The General insurance covers non-life insurance products, including motor, property and travel insurance, offering financial protection to individuals and businesses against various risks.",
+      "source": "Livemint Companies",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Telecommunication"
       ]
     },
     {
@@ -279,52 +323,6 @@
       "sentiment": "Bullish",
       "sectors": [
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Dolby brings world's first standalone cinema to Hyderabad's Mythri Ranga: What audiences can expect - 726 seats &amp; more",
-      "summary": "Mythri Ranga Cinemas has opened a 726-seat Dolby Cinema in Jeedimetla, Hyderabad. Dolby and its partners describe it as the world\u2019s first standalone Dolby Cinema, combining Dolby Vision and Dolby Atmos in a single-screen theatre.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/dolby-brings-worlds-first-standalone-cinema-to-hyderabads-mythri-cinema-what-audiences-can-expect-726-seats-m-11798537503140.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "IBM\u2019s relocation-or-exit move, Microsoft\u2019s voluntary buyouts: What December 31 means for employees",
-      "summary": "The developments come against a backdrop of changing workforce requirements, tighter US immigration policies and efforts by technology companies to adapt their employee base to evolving business needs.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Mint Explainer: Who is responsible for the Himalayas' growing plastic problem?",
-      "summary": "A waste and brand audit across more than 80 Himalayan locations found packaging linked to some of India\u2019s biggest FMCG companies among the discarded waste, exposing gaps in producer accountability, recycling infrastructure and enforcement.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/himalayan-plastic-waste-audit-pepsico-itc-fmcg-brands-11798518263872.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Construction",
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Tata Trusts to meet on 4 January after Maharashtra Charity Commissioner sets deadline to resolve disputes",
-      "summary": "Tata Trusts will meet on 4 January as two member trusts face a 15 January deadline set by the Charity Commissioner to resolve their disputes or face legal action. The conflict has stalled Tata Sons\u2019 AGM and added to uncertainty ahead of a 2",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/tata-trusts-to-meet-on-january-4-after-maharashtra-charity-commissioner-sets-deadline-to-resolve-disputes-11798527920984.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
       ]
     },
     {
