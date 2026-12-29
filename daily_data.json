@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "29 Dec 2026, 10:17 PM IST",
+  "updated_at_ist": "29 Dec 2026, 11:27 PM IST",
   "market_total_listed": 5901,
   "my_holdings": [],
   "prices": {
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
+      "title": "US Stock Market live updates: US stocks edge lower as Cuba tensions and tech jitters dent year-end cheer",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Tue, 29 Dec 2026",
@@ -257,6 +257,18 @@
       ]
     },
     {
+      "title": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
+      "summary": "Colonel Ashutosh Sharma's move to Reliance marks a transition from military leadership and defence technology to corporate strategy, bringing together his experience in operations, project management, business development and strategic exec",
+      "source": "Livemint Companies",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Three extensions, no take-off: SpiceJet flights grounded till 21 January",
       "summary": "The airline has pushed back its restart deadline for a third time as funding remains elusive, while unpaid salaries, vendor dues, and aircraft repossessions compound its troubles.",
       "source": "Livemint Companies",
@@ -316,17 +328,6 @@
       ]
     },
     {
-      "title": "Ola, Uber, Rapido must get bike taxi permits by January 31: What Maharashtra Govt directive means for operators, drivers",
-      "summary": "Under the reported January 31 deadline, companies that continue to operate without the necessary permissions could face criminal proceedings. Company owners responsible for unauthorised services could also face action.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -380,7 +381,7 @@
     {
       "name": "USD/INR",
       "val": "\u20b993.57",
-      "chg": 0.79
+      "chg": 0.78
     }
   ],
   "history": {
