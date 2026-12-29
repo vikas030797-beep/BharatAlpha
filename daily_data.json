@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "29 Dec 2026, 09:05 PM IST",
+  "updated_at_ist": "29 Dec 2026, 10:17 PM IST",
   "market_total_listed": 5901,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,30 @@
   },
   "news": [
     {
+      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
+      "summary": "Motilal Oswal, Fortis Healthcare, ICICI Lombard and Allied Blenders feature among four trading picks for Wednesday. Analysts share entry levels, stop losses and targets for each stock.",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "8 remarkable trades in global markets in 2026",
+      "summary": "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading windfalls to prediction-market bets, Turkey's ",
+      "source": "Economic Times Markets",
+      "date": "Tue, 29 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
       "summary": "Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to over 127%. Here are their top bets across sectors.",
       "source": "Economic Times Markets",
@@ -155,34 +179,23 @@
       ]
     },
     {
-      "title": "US Stock Market live updates: US stocks open lower as AI concerns and rising yields weigh on sentiment",
+      "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Tue, 29 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-      "summary": "NBFC stocks have corrected sharply, with 17 of 21 Nifty NBFC constituents falling up to 30% in three months. InCred Equities sees up to 70% upside.",
-      "source": "Economic Times Markets",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-      "sentiment": "Watch",
-      "sectors": [
         "Financial Services"
       ]
     },
     {
-      "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-      "summary": "Four BSE 100 stocks, including Ashok Leyland, Coal India, Indus Towers and Tata Motors Passenger Vehicles, hit fresh 52-week lows on Tuesday amid weakness in the broader market.",
-      "source": "Economic Times Markets",
+      "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+      "summary": "Nvidia shares were flat on December 29 and are down about 24% in 2026, putting their three-year winning streak at risk. Higher Treasury yields, uncertainty over US-China chip restrictions and doubts about AI spending returns have weighed on",
+      "source": "Livemint Markets",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
-      "sentiment": "Watch",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html",
+      "sentiment": "Bullish",
       "sectors": [
         "Information Technology"
       ]
@@ -244,27 +257,26 @@
       ]
     },
     {
-      "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
-      "summary": "MCX gold rose  \u20b91,098 to  \u20b91,25,689 per 10 grams, while silver gained  \u20b93,376 to  \u20b91,51,990 per kg. A slight dollar retreat and a weaker rupee supported domestic prices, but traders remain cautious ahead of Federal Reserve minutes and possi",
-      "source": "Livemint Markets",
+      "title": "Three extensions, no take-off: SpiceJet flights grounded till 21 January",
+      "summary": "The airline has pushed back its restart deadline for a third time as funding remains elusive, while unpaid salaries, vendor dues, and aircraft repossessions compound its troubles.",
+      "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
+        "Capital Goods",
+        "Financial Services"
       ]
     },
     {
       "title": "Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure",
-      "summary": "The Charity Commissioner partly lifted a seven-month freeze on Sir Ratan Tata Trust, allowing it to meet and appoint three trustees by 15 January. The order also requires two of its three current lifetime trustees to relinquish permanent st",
+      "summary": "Maharashtra Charity Commissioner allows Sir Ratan Tata Trust to meet and add three new trustees, but two existing trustees must give up lifetime seats.",
       "source": "Livemint Companies",
       "date": "Tue, 29 Dec 2026",
       "url": "https://www.livemint.com/companies/sir-ratan-tata-trust-freeze-lifted-charity-commissioner-section-30a-tata-sons-agm-11798554034073.html",
-      "sentiment": "Bullish",
+      "sentiment": "Watch",
       "sectors": [
-        "Capital Goods",
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
@@ -312,17 +324,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
-      ]
-    },
-    {
-      "title": "Match Group\u2019s India business revives as Tinder takes dating offline",
-      "summary": "After five years of decline, Match Group\u2019s India revenue surged 89% in FY26 as the Tinder and Hinge owner steps up marketing and explores offline events to attract younger users.",
-      "source": "Livemint Companies",
-      "date": "Tue, 29 Dec 2026",
-      "url": "https://www.livemint.com/companies/company-results/match-group-s-india-business-revives-as-tinder-takes-dating-offline-11798514485927.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Automobiles"
       ]
     },
     {
