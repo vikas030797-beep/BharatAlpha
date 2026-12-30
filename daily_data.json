@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "30 Dec 2026, 08:21 PM IST",
+  "updated_at_ist": "30 Dec 2026, 10:00 PM IST",
   "market_total_listed": 5856,
   "my_holdings": [],
   "prices": {
@@ -121,12 +121,24 @@
   },
   "news": [
     {
-      "title": "US Stock Market live: Nasdaq, S&amp;P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+      "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50\u2019s 2026 scorecard",
+      "summary": "Adani Ports topped Nifty 50 stocks with a 24.9% gain in 2026, while ITC, TCS, Reliance Industries and Maruti Suzuki featured among the biggest losers.",
+      "source": "Economic Times Markets",
+      "date": "Wed, 30 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "US Stock Market live: S&amp;P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Wed, 30 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-      "sentiment": "Bullish",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
@@ -178,14 +190,38 @@
       ]
     },
     {
-      "title": "Softer oil, US yields buoy India bonds ahead of New Year",
-      "summary": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning trade, retreating from a three-week hig",
-      "source": "Economic Times Markets",
+      "title": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
+      "summary": "Infosys may offer FY27 salary hikes averaging 4% to 6%, depending on employee level, with nine months of arrears potentially paid in January 2027. The reported plan, eligibility rules and schedule have not been officially confirmed.",
+      "source": "Livemint Markets",
       "date": "Wed, 30 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+      "summary": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diver",
+      "source": "Livemint Markets",
+      "date": "Wed, 30 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Construction",
+        "Power"
+      ]
+    },
+    {
+      "title": "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&amp;P 500 and Dow Jones open or closed on New Year's Eve?",
+      "summary": "US markets will observe 10 full-day holidays in 2027, with an early close on November 26. New Year\u2019s Eve, December 31, 2027, will be a regular trading day. In 2026, the S&amp;amp;P 500 gained about 8% and the Nasdaq Composite about 7.3% thr",
+      "source": "Livemint Markets",
+      "date": "Wed, 30 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-holiday-31st-dec-2026-are-nasdaq-s-p-500-and-dow-jones-open-or-closed-on-new-years-eve-11798640525934.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
@@ -212,18 +248,6 @@
       ]
     },
     {
-      "title": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
-      "summary": "Rahul Ghose has said that Nifty has a crucial support in the range of 24,800 to 24,700 zone. If Nifty slips below this range, selling may intensify. The expert has also recommended 3 stocks to buy tomorrow for short term: HFCL, Netweb Techn",
-      "source": "Livemint Markets",
-      "date": "Wed, 30 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Capital Goods",
-        "FMCG"
-      ]
-    },
-    {
       "title": "RBL Bank shares to be in focus after Delhi tax authorities drop  \u20b9164 crore GST demand; stock up 30% in 2026",
       "summary": "RBL Bank received relief from a  \u20b9164.13 crore GST demand for FY23 after Delhi\u2019s Assistant Commissioner of State Tax dropped the full amount, including interest and penalties.&amp;nbsp;",
       "source": "Livemint Markets",
@@ -235,23 +259,12 @@
       ]
     },
     {
-      "title": "Nifty 50 prediction for tomorrow, 31 December: Can bulls stage a last-minute comeback before 2026 ends? Expert weigh in",
-      "summary": "The Nifty 50 is staring at a make-or-break test in the last trading session of 2026. A breach of 25,000 could drag the index towards 24,600, warn market experts.",
-      "source": "Livemint Markets",
+      "title": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
+      "summary": "The recommendation was made following interviews with six candidates for the senior management position on December 29, 2026, in New Delhi. Chaudhary emerged as the PESB's preferred candidate for the role at the Schedule B public sector ent",
+      "source": "Livemint Companies",
       "date": "Wed, 30 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-31-december-can-bulls-stage-a-last-minute-comeback-before-2026-ends-expert-weigh-in-11798632565086.html",
+      "url": "https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html",
       "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
-      "summary": "Cupid shares fell to  \u20b9292 on December 30, down 39% from their December 10 record high of  \u20b9475. The stock\u2019s slide intensified after its inclusion in the exchanges\u2019 LT-ASM framework and coincided with its entry into NSE\u2019s F&amp;amp;O segmen",
-      "source": "Livemint Markets",
-      "date": "Wed, 30 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
-      "sentiment": "Bullish",
       "sectors": [
         "Financial Services"
       ]
@@ -309,17 +322,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Kering shares dip after CEO calls top-spending Gucci clients \u2018crazies\u2019, says company \u2018milks them like cows\u2019",
-      "summary": "Kering is the parent company for brands like Gucci and Balenciaga. Its CEO was recently spotted calling top clients 'crazies' for spending \u20ac100,000 annually during an event.",
-      "source": "Livemint Companies",
-      "date": "Wed, 30 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/kering-shares-dip-after-ceo-calls-top-spending-gucci-clients-crazies-says-company-milks-them-like-cows-11798630876892.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles"
       ]
     },
     {
