@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "30 Dec 2026, 10:00 PM IST",
+  "updated_at_ist": "30 Dec 2026, 11:10 PM IST",
   "market_total_listed": 5856,
   "my_holdings": [],
   "prices": {
@@ -133,14 +133,14 @@
       ]
     },
     {
-      "title": "US Stock Market live: S&amp;P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
+      "title": "US Stock Market live: US stocks trade flat as megacaps and chipmakers swing ahead of Fed minutes",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Wed, 30 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
+        "Financial Services"
       ]
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
-      "summary": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diver",
+      "summary": "After a difficult and range-bound 2026, Indian stocks could find opportunities in financial services, healthcare, industrial capex, and power infrastructure in 2027, says Sandipan Roy. He also sees potential in IT and copper, while favourin",
       "source": "Livemint Markets",
       "date": "Wed, 30 Dec 2026",
       "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
@@ -259,6 +259,17 @@
       ]
     },
     {
+      "title": "From severance to sudden exits: How Meta and Oracle told employees \u2018today is your last working day\u2019",
+      "summary": "Instead of prior conversations or formal meetings, employees learnt about the elimination of their roles through emails sent in the early hours of the morning.",
+      "source": "Livemint Companies",
+      "date": "Wed, 30 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/from-severance-to-sudden-exits-how-meta-and-oracle-told-employees-today-is-your-last-working-day-11798645554717.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
       "summary": "The recommendation was made following interviews with six candidates for the senior management position on December 29, 2026, in New Delhi. Chaudhary emerged as the PESB's preferred candidate for the role at the Schedule B public sector ent",
       "source": "Livemint Companies",
@@ -311,40 +322,6 @@
       "sentiment": "Bullish",
       "sectors": [
         "Information Technology"
-      ]
-    },
-    {
-      "title": "A billion-dollar cybersecurity business takes shape at Infosys",
-      "summary": "Infosys\u2019s disclosure puts its cybersecurity business ahead of its bigger rival, Tata Consultancy Services.",
-      "source": "Livemint Companies",
-      "date": "Wed, 30 Dec 2026",
-      "url": "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
-      "source": "Moneycontrol Markets",
-      "date": "Tue, 23 Apr 2024",
-      "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/S/Share-Market-New-4-4_200.jpg\" alt=\"Sensex, Nifty gain for third day in a row; easing volatility to support bull trend\" title=\"Sensex, Nifty gain for third day in a row; ",
-      "source": "Moneycontrol Markets",
-      "date": "Tue, 23 Apr 2024",
-      "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
       ]
     }
   ],
