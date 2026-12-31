@@ -1,120 +1,120 @@
 {
-  "updated_at_ist": "31 Dec 2026, 11:22 PM IST",
+  "updated_at_ist": "01 Jan 2027, 02:25 AM IST",
   "market_total_listed": 5862,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
-      "cmp": 1104.1,
+      "cmp": NaN,
       "high52": 1176.4,
       "low52": 783.09,
-      "chg": -1.01
+      "chg": NaN
     },
     "BEL": {
-      "cmp": 406.3,
+      "cmp": NaN,
       "high52": 472.81,
       "low52": 354.55
     },
     "BHARTIARTL": {
-      "cmp": 1962.0,
+      "cmp": NaN,
       "high52": 2172.9,
       "low52": 1718.87,
-      "chg": 0.26
+      "chg": NaN
     },
     "GOLDBEES": {
-      "cmp": 101.44,
+      "cmp": NaN,
       "high52": 148.14,
       "low52": 99.88
     },
     "HAL": {
-      "cmp": 5433.0,
+      "cmp": NaN,
       "high52": 5965.0,
       "low52": 3472.06
     },
     "HCLTECH": {
-      "cmp": 1434.5,
+      "cmp": NaN,
       "high52": 1713.75,
       "low52": 1010.59,
-      "chg": 2.68
+      "chg": NaN
     },
     "HDFCBANK": {
-      "cmp": 847.9,
+      "cmp": NaN,
       "high52": 990.03,
       "low52": 669.2,
-      "chg": 1.94
+      "chg": NaN
     },
     "HINDUNILVR": {
-      "cmp": 2122.0,
+      "cmp": NaN,
       "high52": 2431.57,
       "low52": 1741.68
     },
     "ICICIBANK": {
-      "cmp": 1623.8,
+      "cmp": NaN,
       "high52": 1685.1,
       "low52": 1177.67,
-      "chg": 0.73
+      "chg": NaN
     },
     "INFY": {
-      "cmp": 1086.4,
+      "cmp": NaN,
       "high52": 1653.52,
       "low52": 958.44,
-      "chg": -0.15
+      "chg": NaN
     },
     "ITC": {
-      "cmp": 296.3,
+      "cmp": NaN,
       "high52": 384.97,
       "low52": 252.8
     },
     "LT": {
-      "cmp": 4200.0,
+      "cmp": NaN,
       "high52": 4397.05,
       "low52": 3256.29,
-      "chg": 0.3
+      "chg": NaN
     },
     "M&M": {
-      "cmp": 3480.3,
+      "cmp": NaN,
       "high52": 3799.99,
       "low52": 2744.3
     },
     "MARUTI": {
-      "cmp": 12878.0,
+      "cmp": NaN,
       "high52": 17197.29,
       "low52": 10985.0
     },
     "NTPC": {
-      "cmp": 316.0,
+      "cmp": NaN,
       "high52": 406.09,
       "low52": 289.28
     },
     "RELIANCE": {
-      "cmp": 1231.0,
+      "cmp": NaN,
       "high52": 1604.38,
       "low52": 1152.2,
-      "chg": 0.84
+      "chg": NaN
     },
     "RVNL": {
-      "cmp": 173.9,
+      "cmp": NaN,
       "high52": 368.43,
-      "low52": 170.3
+      "low52": 170.87
     },
     "SBIN": {
-      "cmp": 1083.0,
+      "cmp": NaN,
       "high52": 1212.84,
       "low52": 933.9,
-      "chg": 1.05
+      "chg": NaN
     },
     "SUNPHARMA": {
-      "cmp": 2136.0,
+      "cmp": NaN,
       "high52": 2206.2,
       "low52": 1569.37
     },
     "TCS": {
-      "cmp": 2518.9,
+      "cmp": NaN,
       "high52": 3269.78,
       "low52": 1955.62,
-      "chg": 3.56
+      "chg": NaN
     },
     "TITAN": {
-      "cmp": 4721.0,
+      "cmp": NaN,
       "high52": 5186.7,
       "low52": 3812.49
     }
@@ -188,6 +188,40 @@
       ]
     },
     {
+      "title": "Dollar posts best year in a decade",
+      "summary": "GLOBAL-FOREX/ (UPDATE 1):FOREX-Dollar posts best year in a decade",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+      "summary": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
+      "summary": "A historically bad year for direct lending has private credit giants leaning into one of the very things that helped fuel the downturn: artificial intelligence.",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-11798741950287.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
       "summary": "Indian pharmaceutical stocks surged in 2026, with the Nifty Pharma index gaining 38.5% to lead sectoral indices and outperform global healthcare benchmarks. Strong domestic demand, improving earnings, US generics, weight-loss drugs, and opp",
       "source": "Livemint Markets",
@@ -222,37 +256,36 @@
       ]
     },
     {
-      "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
-      "summary": "The primary concern for gold investors heading into 2027 is the Federal Reserve's monetary policy. Expectations of additional rate increases, persistent inflation and a stronger US dollar could continue to weigh on the non-yielding metal.",
-      "source": "Livemint Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
-      "sentiment": "Caution",
-      "sectors": [
-        "Gold & Commodities"
-      ]
-    },
-    {
-      "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
-      "summary": "Gold could climb beyond $4,500 an ounce in 2027, while silver may outperform, as changing Fed rate expectations and a weaker dollar support precious metals, Kitco reports.",
-      "source": "Livemint Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
-      "summary": "Stock market 2026 returns: The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50% slipped 3.33% to end 2026 at 25,259.50. With this, both the benchmark indices snapped a 10-year winning streak.",
-      "source": "Livemint Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
+      "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+      "summary": "SPICEJET-INDIA/RESULTS:India's SpiceJet delays overdue June-quarter results amid funding crisis",
+      "source": "Livemint Companies",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html",
       "sentiment": "Watch",
       "sectors": [
         "Financial Services"
+      ]
+    },
+    {
+      "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+      "summary": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+      "source": "Livemint Companies",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Who is Anand? Meet Mahanadi Coalfields\u2019 new Director (Technical), former Coal India executive",
+      "summary": "Anand who has joined Mahanadi Coalfields as new Director, is mining professional with over 33 years of experience in the coal mining industry. He previously served as the Executive Director of Coal India Limited, Kolkata.",
+      "source": "Livemint Companies",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
       ]
     },
     {
@@ -288,93 +321,34 @@
         "Financial Services",
         "Information Technology"
       ]
-    },
-    {
-      "title": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
-      "summary": "IBM has asked some US consulting employees to relocate overseas or leave by December 31, 2026, offering those who do not move three months\u2019 pay. Microsoft\u2019s Voluntary Exit Offer provided eligible employees in several countries with severanc",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/ibms-relocate-or-resign-ultimatum-microsofts-veo-how-two-employee-severance-packages-compare-amid-dec-31-deadline-11798720818869.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate \u2013 Which are they?",
-      "summary": "A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merge",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services",
-        "Telecommunication"
-      ]
-    },
-    {
-      "title": "New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise",
-      "summary": "YouTube is raising the bar for advertising revenue sharing in 2027, making it harder for new creators to monetise their content. With brand deals, affiliate links and shopping gaining importance, creators are looking for more ways to earn m",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
-      "source": "Moneycontrol Markets",
-      "date": "Tue, 23 Apr 2024",
-      "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/S/Share-Market-New-4-4_200.jpg\" alt=\"Sensex, Nifty gain for third day in a row; easing volatility to support bull trend\" title=\"Sensex, Nifty gain for third day in a row; ",
-      "source": "Moneycontrol Markets",
-      "date": "Tue, 23 Apr 2024",
-      "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods"
-      ]
     }
   ],
   "ipos": [],
   "indices": [
     {
       "name": "NIFTY 50",
-      "val": "25,309.90",
-      "chg": 0.92
+      "val": "25,078.65",
+      "chg": -0.78
     },
     {
       "name": "SENSEX",
-      "val": "82,115.24",
-      "chg": 0.7
+      "val": "81,546.42",
+      "chg": -0.77
     },
     {
       "name": "BANK NIFTY",
-      "val": "62,959.55",
-      "chg": 0.49
+      "val": "62,653.45",
+      "chg": -0.31
     },
     {
       "name": "INDIA VIX",
       "val": "13.39",
-      "chg": -0.02
+      "chg": 2.21
     },
     {
       "name": "GOLD BeES",
-      "val": "\u20b9101.44",
-      "chg": 0.39
+      "val": "\u20b9nan",
+      "chg": NaN
     },
     {
       "name": "USD/INR",
@@ -426,8 +400,8 @@
         1131.35,
         1103.5
       ],
-      "dma50": 1055.65,
-      "dma200": 993.71
+      "dma50": 1054.66,
+      "dma200": 993.16
     },
     "BEL": {
       "dates": [
@@ -472,8 +446,8 @@
         404.3,
         424.4
       ],
-      "dma50": 401.48,
-      "dma200": 410.08
+      "dma50": 401.38,
+      "dma200": 410.09
     },
     "BHARTIARTL": {
       "dates": [
@@ -518,8 +492,8 @@
         2117.5,
         2016.3
       ],
-      "dma50": 2031.1,
-      "dma200": 1893.3
+      "dma50": 2032.51,
+      "dma200": 1892.96
     },
     "GOLDBEES": {
       "dates": [
@@ -564,8 +538,8 @@
         100.11,
         103.17
       ],
-      "dma50": 108.33,
-      "dma200": 119.71
+      "dma50": 108.47,
+      "dma200": 119.8
     },
     "HAL": {
       "dates": [
@@ -610,8 +584,8 @@
         4936.0,
         5490.5
       ],
-      "dma50": 5163.49,
-      "dma200": 4650.35
+      "dma50": 5157.99,
+      "dma200": 4646.42
     },
     "HCLTECH": {
       "dates": [
@@ -656,8 +630,8 @@
         1380.0,
         1521.0
       ],
-      "dma50": 1428.35,
-      "dma200": 1282.22
+      "dma50": 1428.23,
+      "dma200": 1281.46
     },
     "HDFCBANK": {
       "dates": [
@@ -702,8 +676,8 @@
         846.2,
         875.0
       ],
-      "dma50": 810.77,
-      "dma200": 768.4
+      "dma50": 810.01,
+      "dma200": 768.0
     },
     "HINDUNILVR": {
       "dates": [
@@ -748,8 +722,8 @@
         2141.8,
         2184.8
       ],
-      "dma50": 2052.1,
-      "dma200": 2067.66
+      "dma50": 2050.67,
+      "dma200": 2067.39
     },
     "ICICIBANK": {
       "dates": [
@@ -794,8 +768,8 @@
         1640.0,
         1678.4
       ],
-      "dma50": 1570.53,
-      "dma200": 1395.24
+      "dma50": 1569.44,
+      "dma200": 1394.09
     },
     "INFY": {
       "dates": [
@@ -840,8 +814,8 @@
         1130.0,
         1189.2
       ],
-      "dma50": 1141.8,
-      "dma200": 1115.63
+      "dma50": 1142.93,
+      "dma200": 1115.78
     },
     "ITC": {
       "dates": [
@@ -886,8 +860,8 @@
         309.25,
         300.6
       ],
-      "dma50": 290.1,
-      "dma200": 284.48
+      "dma50": 289.97,
+      "dma200": 284.42
     },
     "LT": {
       "dates": [
@@ -932,8 +906,8 @@
         4156.0,
         4175.5
       ],
-      "dma50": 4082.14,
-      "dma200": 3947.44
+      "dma50": 4079.73,
+      "dma200": 3946.17
     },
     "M&M": {
       "dates": [
@@ -978,8 +952,8 @@
         3509.5,
         3525.0
       ],
-      "dma50": 3298.09,
-      "dma200": 3165.83
+      "dma50": 3294.37,
+      "dma200": 3164.25
     },
     "MARUTI": {
       "dates": [
@@ -1024,8 +998,8 @@
         14200.0,
         13655.0
       ],
-      "dma50": 12931.58,
-      "dma200": 13013.73
+      "dma50": 12932.67,
+      "dma200": 13014.42
     },
     "NTPC": {
       "dates": [
@@ -1070,8 +1044,8 @@
         318.0,
         319.0
       ],
-      "dma50": 317.31,
-      "dma200": 342.57
+      "dma50": 317.34,
+      "dma200": 342.7
     },
     "RELIANCE": {
       "dates": [
@@ -1116,8 +1090,8 @@
         1373.9,
         1283.7
       ],
-      "dma50": 1287.05,
-      "dma200": 1304.1
+      "dma50": 1288.19,
+      "dma200": 1304.47
     },
     "RVNL": {
       "dates": [
@@ -1162,8 +1136,8 @@
         184.02,
         184.27
       ],
-      "dma50": 186.64,
-      "dma200": 226.63
+      "dma50": 186.9,
+      "dma200": 226.9
     },
     "SBIN": {
       "dates": [
@@ -1208,8 +1182,8 @@
         1138.15,
         1127.1
       ],
-      "dma50": 1072.45,
-      "dma200": 1031.71
+      "dma50": 1072.23,
+      "dma200": 1031.46
     },
     "SUNPHARMA": {
       "dates": [
@@ -1254,8 +1228,8 @@
         1901.0,
         1991.0
       ],
-      "dma50": 1922.24,
-      "dma200": 1859.58
+      "dma50": 1917.88,
+      "dma200": 1858.19
     },
     "TCS": {
       "dates": [
@@ -1300,8 +1274,8 @@
         2517.3,
         2614.5
       ],
-      "dma50": 2514.81,
-      "dma200": 2326.1
+      "dma50": 2514.72,
+      "dma200": 2325.13
     },
     "TITAN": {
       "dates": [
@@ -1346,8 +1320,8 @@
         4686.6,
         4769.2
       ],
-      "dma50": 4683.4,
-      "dma200": 4557.87
+      "dma50": 4682.63,
+      "dma200": 4557.05
     }
   },
   "corp_actions": {
@@ -1378,57 +1352,57 @@
     {
       "sector": "Financial Services",
       "displayLabel": "Nifty Bank",
-      "chg": 0.49,
-      "note": "Close 62,959.55 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.31,
+      "note": "Close 62,653.45 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Information Technology",
       "displayLabel": "Nifty IT",
-      "chg": 1.09,
-      "note": "Close 32,097.05 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.01,
+      "note": "Close 31,749.55 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Automobiles",
       "displayLabel": "Nifty Auto",
-      "chg": 1.46,
-      "note": "Close 28,129.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.83,
+      "note": "Close 27,725.30 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Healthcare",
       "displayLabel": "Nifty Pharma",
-      "chg": -1.05,
-      "note": "Close 31,290.40 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.25,
+      "note": "Close 31,622.25 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "FMCG",
       "displayLabel": "Nifty FMCG",
-      "chg": 1.12,
-      "note": "Close 47,206.85 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.81,
+      "note": "Close 46,683.00 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Oil & Gas",
       "displayLabel": "Nifty Energy",
-      "chg": 1.17,
-      "note": "Close 36,065.60 \u00b7 Auto-synced via GitHub Action"
+      "chg": -1.15,
+      "note": "Close 35,647.00 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Construction",
       "displayLabel": "Nifty Infra",
-      "chg": 0.57,
-      "note": "Close 9,164.65 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.16,
+      "note": "Close 9,113.15 \u00b7 Auto-synced via GitHub Action"
     },
     {
       "sector": "Consumer Services",
       "displayLabel": "Nifty Consumption",
-      "chg": 0.98,
-      "note": "Close 12,224.55 \u00b7 Auto-synced via GitHub Action"
+      "chg": -0.56,
+      "note": "Close 12,105.40 \u00b7 Auto-synced via GitHub Action"
     }
   ],
   "market_mood": {
-    "score": 68,
-    "label": "Greed",
-    "nifty_chg": 0.92,
-    "bank_chg": 0.49,
+    "score": 31,
+    "label": "Fear",
+    "nifty_chg": -0.78,
+    "bank_chg": -0.31,
     "vix": 13.39
   }
 }
