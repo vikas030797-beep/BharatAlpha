@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "31 Dec 2026, 05:31 PM IST",
+  "updated_at_ist": "31 Dec 2026, 06:54 PM IST",
   "market_total_listed": 5862,
   "my_holdings": [],
   "prices": {
@@ -121,73 +121,117 @@
   },
   "news": [
     {
-      "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
-      "summary": "India's IPO market raised a record Rs 1.93 lakh crore in 2026, led by mega issues from Jio Platforms and NSE. While 84 IPOs now trade above their issue prices, listing-day gains have since reversed for some big offerings. NSE leads the five",
+      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in ",
       "source": "Economic Times Markets",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
-      "sentiment": "Bullish",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "sentiment": "Watch",
       "sectors": [
         "Financial Services",
-        "Telecommunication"
+        "Gold & Commodities"
       ]
     },
     {
-      "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
-      "summary": "Despite ending 2026 about four per cent lower, the rupee showed resilience, climbing back from record lows when oil prices eased and foreign investors returned. The Reserve Bank's mix of currency curbs, overseas funding and higher rates sec",
-      "source": "Economic Times Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
+      "title": "US Stock Market live: US stocks head for weakest year since 2022 as AI concerns and rate hikes weigh",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
-      "sentiment": "Caution",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Meta stock outlook: What should investors watch next?",
-      "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta\u2019s AI strategy, public messaging and technology\u2019s potential impact on jobs, soc",
-      "source": "Economic Times Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
       ]
     },
     {
-      "title": "India bonds buckle on last day of worst year in four",
-      "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2",
+      "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+      "summary": "Smallcap mutual funds topped equity category returns in 2026, averaging 11.4%. TRUSTMF Small Cap Fund led the pack with 30.8% gains, followed by Samco and Bank of India.",
       "source": "Economic Times Markets",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology",
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
+      "summary": "Eight BSE 500 stocks, including Aegis Logistics, Force Motors and Glenmark Pharmaceuticals, touched fresh 52-week highs on Thursday, with two gaining nearly 29% over the past month.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+      "summary": "The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with stricter rules for the physical storage of",
+      "source": "Economic Times Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles",
         "Gold & Commodities"
       ]
     },
     {
-      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-      "summary": "A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.",
+      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+      "summary": "Sebi notified SME IPO rules, lowering the minimum application to Rs 1 lakh from Rs 2 lakh. Investors must apply for four lots, each worth at least Rs 25,000. Issuers need average annual operating profit of Rs 3 crore over three years or a Q",
       "source": "Economic Times Markets",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
       "sentiment": "Bullish",
       "sectors": [
-        "FMCG",
-        "Consumer Services"
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+      "summary": "IKIO Technologies shares rose 8.01% to  \u20b9167.80 on December 31, 2026, amid higher trading activity. The company reported Q2 FY27 revenue growth of 27% and PAT growth of 18%, while expanding manufacturing capacity and international business.",
+      "source": "Livemint Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
+      "summary": "The primary concern for gold investors heading into 2027 is the Federal Reserve's monetary policy. Expectations of additional rate increases, persistent inflation and a stronger US dollar could continue to weigh on the non-yielding metal.",
+      "source": "Livemint Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Gold & Commodities"
+      ]
+    },
+    {
+      "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+      "summary": "Gold could climb beyond $4,500 an ounce in 2027, while silver may outperform, as changing Fed rate expectations and a weaker dollar support precious metals, Kitco reports.",
+      "source": "Livemint Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services",
+        "FMCG"
+      ]
+    },
+    {
+      "title": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
+      "summary": "Stock market 2026 returns: The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50% slipped 3.33% to end 2026 at 25,259.50. With this, both the benchmark indices snapped a 10-year winning streak.",
+      "source": "Livemint Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -213,53 +257,32 @@
       ]
     },
     {
-      "title": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year",
-      "summary": "India\u2019s decade-long stock-market winning streak ended in 2026, with the Nifty 50 down 3.14% and the Sensex down 3.49%. Geopolitical tensions, higher oil prices, foreign selling and late-year banking losses outweighed a strong November rally",
-      "source": "Livemint Markets",
+      "title": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate, says report \u2013 Which are they?",
+      "summary": "A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merge",
+      "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Financial Services",
+        "Telecommunication"
       ]
     },
     {
-      "title": "RR Kabel shares rally 5% after Trump\u2019s tariff order- Can copper rally revive the stock after 37% slump in 3 months?",
-      "summary": "RR Kabel shares rose 5.68% to  \u20b91,573 on Thursday as copper prices rallied after the US announced a 15% tariff on refined copper imports. Higher copper prices may improve realisations but increase working capital needs",
-      "source": "Livemint Markets",
+      "title": "New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise",
+      "summary": "YouTube is raising the bar for advertising revenue sharing in 2027, making it harder for new creators to monetise their content. With brand deals, affiliate links and shopping gaining importance, creators are looking for more ways to earn m",
+      "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html",
+      "url": "https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Capital Goods",
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Nifty 50 prediction for tomorrow: Decade-long winning streak ends in 2026; can bulls reclaim 25,500 on 1st January 2027?",
-      "summary": "Nifty prediction for tomorrow: Nifty 50 snapped its decade-long winning streak in 2026 despite a sharp recovery on the last trading day. Can the bulls take the index past 25,500 in the first session of 2027?",
-      "source": "Livemint Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-1st-january-2027-11798714386767.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
-      "summary": "Paytm shares: BofA has cut its Paytm share price target to  \u20b91,845 despite a strong Q3 earnings outlook. With the stock down nearly 8% in a month, should investors buy on dips?",
-      "source": "Livemint Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Meet Mira Kulkarni, who started Forest Essentials with  \u20b92 lakh at 45; now acquired by Est\u00e9e Lauder",
-      "summary": "Mira Kulkarni's brand initially offered handmade candles and soaps before launching their skincare range, made out of natural ingredients. In March 2026, Est\u00e9e Lauder took whole ownership of the multi-crore brand.",
+      "title": "Meet Mira Kulkarni, who started Forest Essentials with  \u20b92 lakh at 45; her brand now acquired by Est\u00e9e Lauder",
+      "summary": "Mira Kulkarni's brand initially offered handmade candles and soaps before launching its skincare range, made from natural ingredients. In March 2026, Est\u00e9e Lauder took full ownership of the multi-crore brand.",
       "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
       "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
@@ -302,29 +325,6 @@
       ]
     },
     {
-      "title": "Flipkart retains Sriram Venkataraman as group CFO, reversing March exit plan",
-      "summary": "Retaining Venkataraman is Walmart Inc.\u2019s latest effort to stabilize Flipkart\u2019s top deck after a wave of senior departures. Multiple executives at the vice-president level and above have left Flipkart since the start of 2025.",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Who is Sriram Venkataraman? Flipkart to retain him as CFO months after quitting Walmart-owned giant",
-      "summary": "Sriram Venkataraman returns as Walmart-owned Flipkart CFO a month after quitting as CEO: Report",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/sriram-venkataraman-returns-as-walmart-owned-flipkart-cfo-a-month-after-quitting-as-ceo-report-11798702474674.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -357,8 +357,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "82,249.19",
-      "chg": 0.86
+      "val": "82,115.24",
+      "chg": 0.7
     },
     {
       "name": "BANK NIFTY",
