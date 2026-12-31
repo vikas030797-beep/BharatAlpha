@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "31 Dec 2026, 08:31 PM IST",
+  "updated_at_ist": "31 Dec 2026, 10:15 PM IST",
   "market_total_listed": 5862,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,17 @@
   },
   "news": [
     {
+      "title": "Dollar may wrong-foot bears again in 2027, say investors",
+      "summary": "The dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains. Analysts point to rate outlooks, economic growth, and overseas buying of US stocks and bonds as key supports. After two",
+      "source": "Economic Times Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
       "summary": "Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group\u2019s combined market capitalisation rose 12% during the year.",
       "source": "Economic Times Markets",
@@ -144,12 +155,12 @@
       ]
     },
     {
-      "title": "US Stock Market live: US stocks head for weakest year since 2022 as AI concerns and rate hikes weigh",
+      "title": "US Stock Market live: US stocks fall as AI concerns, rising yields and Iran tensions weigh on Wall Street",
       "summary": "",
       "source": "Economic Times Markets",
       "date": "Thu, 31 Dec 2026",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
-      "sentiment": "Watch",
+      "sentiment": "Caution",
       "sectors": [
         "Information Technology"
       ]
@@ -174,18 +185,6 @@
       "sentiment": "Bullish",
       "sectors": [
         "Healthcare"
-      ]
-    },
-    {
-      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
-      "summary": "The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with stricter rules for the physical storage of",
-      "source": "Economic Times Markets",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
-      "sentiment": "Watch",
-      "sectors": [
-        "Automobiles",
-        "Gold & Commodities"
       ]
     },
     {
@@ -257,6 +256,28 @@
       ]
     },
     {
+      "title": "Exclusive: Nikhil Kamath never approached Goa govt for startup city land \u2014 sources | Why acquiring 2,000 acres is tough",
+      "summary": "Sources close to the Goa Industries Department tell Livemint that Nikhil Kamath's ambitious startup city plan near Goa might have been derailed due to complex land ownership and acquisition regulations. However, the Zerodha co-founder never",
+      "source": "Livemint Companies",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "\u2018If every decision waits for me, I\u2019m the delay\u2019: At  \u20b9400 crore, YesMadam CEO lists 5 habits he\u2019s dropping in 2027",
+      "summary": "Aditya Arya said the habits that worked when YesMadam was smaller have now begun to slow the business down at scale.",
+      "source": "Livemint Companies",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/companies/people/if-every-decision-waits-for-me-i-m-the-delay-at-400-crore-yesmadam-ceo-lists-5-habits-he-s-dropping-in-2027-11798726525427.html",
+      "sentiment": "Caution",
+      "sectors": [
+        "Automobiles"
+      ]
+    },
+    {
       "title": "Did Elon Musk\u2019s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla\u2019s Anthropic deal",
       "summary": "Elon Musk confirms Tesla's long-term deal with Anthropic after reports that SpaceX used Claude AI to train Grok, sparking a dispute over data use.",
       "source": "Livemint Companies",
@@ -302,28 +323,6 @@
       "sectors": [
         "Information Technology",
         "Automobiles"
-      ]
-    },
-    {
-      "title": "Meet Mira Kulkarni, who started Forest Essentials with  \u20b92 lakh at 45; her brand now acquired by Est\u00e9e Lauder",
-      "summary": "Mira Kulkarni's brand initially offered handmade candles and soaps before launching its skincare range, made from natural ingredients. In March 2026, Est\u00e9e Lauder took full ownership of the multi-crore brand.",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets",
-      "summary": "In December 2025, Formycon and Zydus entered into an exclusive licensing agreement for FYB206 in the US and Canada.",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/zydus-inks-deal-to-launch-keytruda-biosimilar-in-21-european-markets-11798713048954.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Healthcare"
       ]
     },
     {
@@ -379,8 +378,8 @@
     },
     {
       "name": "USD/INR",
-      "val": "\u20b993.46",
-      "chg": -0.12
+      "val": "\u20b993.58",
+      "chg": 0.01
     }
   ],
   "history": {
