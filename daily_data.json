@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "31 Dec 2026, 06:54 PM IST",
+  "updated_at_ist": "31 Dec 2026, 08:31 PM IST",
   "market_total_listed": 5862,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,17 @@
   },
   "news": [
     {
+      "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+      "summary": "Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group\u2019s combined market capitalisation rose 12% during the year.",
+      "source": "Economic Times Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Power"
+      ]
+    },
+    {
       "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
       "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in ",
       "source": "Economic Times Markets",
@@ -178,14 +189,25 @@
       ]
     },
     {
-      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
-      "summary": "Sebi notified SME IPO rules, lowering the minimum application to Rs 1 lakh from Rs 2 lakh. Investors must apply for four lots, each worth at least Rs 25,000. Issuers need average annual operating profit of Rs 3 crore over three years or a Q",
-      "source": "Economic Times Markets",
+      "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+      "summary": "Indian pharmaceutical stocks surged in 2026, with the Nifty Pharma index gaining 38.5% to lead sectoral indices and outperform global healthcare benchmarks. Strong domestic demand, improving earnings, US generics, weight-loss drugs, and opp",
+      "source": "Livemint Markets",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "Crypto hacks got 80% smaller in 2026 \u2014 but Binance heist pushed losses to a record $9 billion",
+      "summary": "Crypto hacks caused a record $9.06 billion in losses in 2026, more than tripling from 2025, as the $6.3 billion Binance heist drove up thefts.",
+      "source": "Livemint Markets",
+      "date": "Thu, 31 Dec 2026",
+      "url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -235,29 +257,31 @@
       ]
     },
     {
-      "title": "CUPID shares crash:  \u20b928,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
-      "summary": "CUPID share price crash: In one month, the healthcare stock has fallen around 50%, eroding nearly  \u20b928,550 crore wealth of shareholders",
-      "source": "Livemint Markets",
+      "title": "Did Elon Musk\u2019s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla\u2019s Anthropic deal",
+      "summary": "Elon Musk confirms Tesla's long-term deal with Anthropic after reports that SpaceX used Claude AI to train Grok, sparking a dispute over data use.",
+      "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Healthcare"
+        "Financial Services",
+        "Information Technology"
       ]
     },
     {
-      "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
-      "summary": "Indian stock markets rose in the final trading session of 2026. NSE and BSE will operate as usual on January 1, 2027, while MCX will hold its morning session but close for evening trading. January\u2019s sole exchange holiday is Republic Day, Ja",
-      "source": "Livemint Markets",
+      "title": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
+      "summary": "IBM has asked some US consulting employees to relocate overseas or leave by December 31, 2026, offering those who do not move three months\u2019 pay. Microsoft\u2019s Voluntary Exit Offer provided eligible employees in several countries with severanc",
+      "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
+      "url": "https://www.livemint.com/companies/news/ibms-relocate-or-resign-ultimatum-microsofts-veo-how-two-employee-severance-packages-compare-amid-dec-31-deadline-11798720818869.html",
       "sentiment": "Watch",
       "sectors": [
+        "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate, says report \u2013 Which are they?",
+      "title": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate \u2013 Which are they?",
       "summary": "A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merge",
       "source": "Livemint Companies",
       "date": "Thu, 31 Dec 2026",
@@ -300,28 +324,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Healthcare"
-      ]
-    },
-    {
-      "title": "Inside Tata Group's  \u20b9687 crore CEO salary bill",
-      "summary": "Some of the group\u2019s highest-paid executives lead loss-making businesses, while privately held companies pay more on average and Tata Administrative Services alumni occupy just five of 46 CEO roles.",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/inside-tata-groups-ceo-salary-bill-11798707130401.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Akasa Air wins relief in  \u20b91.08 crore dispute with AI over flight ticket cancellations | Here's what's the case",
-      "summary": "The Delhi High Court has laid down important guidelines for the use of artificial intelligence (AI) by trial courts and judicial officers, holding that while AI can be used as an assistive tool, judges must independently verify its output",
-      "source": "Livemint Companies",
-      "date": "Thu, 31 Dec 2026",
-      "url": "https://www.livemint.com/companies/news/akasa-air-wins-relief-in-1-08-crore-dispute-with-ai-over-flight-ticket-cancellations-heres-whats-the-case-11798708444905.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
       ]
     },
     {
