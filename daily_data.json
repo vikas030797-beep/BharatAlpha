@@ -1,6 +1,6 @@
 {
-  "updated_at_ist": "01 Jan 2027, 04:27 PM IST",
-  "market_total_listed": 5742,
+  "updated_at_ist": "01 Jan 2027, 05:54 PM IST",
+  "market_total_listed": 5734,
   "my_holdings": [],
   "prices": {
     "BAJFINANCE": {
@@ -121,6 +121,18 @@
   },
   "news": [
     {
+      "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+      "summary": "The rupee ended Friday at 93.55 per dollar, pressured by rising oil prices and a stronger US dollar. Trading was thin in the first session of 2027 as investors weighed Iran-related risks and Federal Reserve rate expectations. Oil jumped 7% ",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
       "summary": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competition weighed on sentiment. With historical ",
       "source": "Economic Times Markets",
@@ -178,14 +190,50 @@
       ]
     },
     {
-      "title": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
-      "summary": "Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.",
-      "source": "Economic Times Markets",
+      "title": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+      "summary": "The development raises fresh concerns over India's natural gas supply outlook as the disruption of shipping through the Strait of Hormuz and damage to Qatar's LNG production infrastructure continue to affect cargo movements from the Gulf.",
+      "source": "Livemint Markets",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
+      "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
       "sentiment": "Watch",
       "sectors": [
-        "Gold & Commodities"
+        "Construction",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+      "summary": "Adroit Industries shares jumped 12.32% to  \u20b9172, rebounding from a record low of  \u20b9150 and ending a two-session losing streak. Despite trading 28.7% above its IPO price, the stock remains 33.6% below its record high after a month-long decli",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Capital Goods",
+        "Information Technology"
+      ]
+    },
+    {
+      "title": "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
+      "summary": "Several companies sharply increased dividend payouts in 2026 compared with 2025. Chennai Petroleum Corporation led with a 1,640% rise to  \u20b987 per share, followed by Indo Borax &amp;amp; Chemicals at 900%",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
+      "summary": "Indian stock market in New Year 2027: On the first trading session of January 2027, the Nifty 50 index ended in red, triggering a debate whether key index will break January jinx or finish lower for the ninth straight year",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Financial Services"
       ]
     },
     {
@@ -212,49 +260,26 @@
       ]
     },
     {
-      "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
-      "summary": "Dixon Technologies shares have fallen over 12 per cent in a month. After the HKC JV called off, HDFC Securities has cut its target price and retained its \u2018reduce\u2019 rating.",
-      "source": "Livemint Markets",
+      "title": "Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4\u20136%",
+      "summary": "Employees who spent extended periods without project assignments make up a large share of those placed in the underperforming (UP) and needs improvement (NI) brackets.",
+      "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html",
-      "sentiment": "Caution",
+      "url": "https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Information Technology"
       ]
     },
     {
-      "title": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
-      "summary": "Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
-      "source": "Livemint Markets",
+      "title": "\u2018Today is your last working day\u2019: Early-morning layoff emails shock thousands at Meta and Oracle during AI push",
+      "summary": "Meta paired its cuts with a structured severance package and internal reassignments to AI teams; Oracle\u2019s messages cut off system access and ended workers\u2019 roles on the spot.",
+      "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html",
+      "sentiment": "Watch",
       "sectors": [
-        "Capital Goods",
-        "Power"
-      ]
-    },
-    {
-      "title": "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?",
-      "summary": "Syncom Formulations shares rose nearly 10% in Friday trading, reaching  \u20b931.68 and heading toward a break in a two-session losing streak. The company reported Q2FY27 revenue growth of 13.23% and net profit growth of 60.54%, alongside improv",
-      "source": "Livemint Markets",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Stock to buy in 2027: Brokerage gives a buy rating on this midcap stock, sees up to 28% returns; check target price",
-      "summary": "Stock to buy in 2027: Elara Capital has a buy rating on United Spirits, with a target price of  \u20b91,730, implying nearly 28 per cent upside. The brokerage expects the midcap stock\u2019s volume growth to recover to around 5.5 per cent on a low ba",
-      "source": "Livemint Markets",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-in-2027-buy-rating-midcap-stock-28-percent-returns-united-spirits-share-price-target-11798789704569.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services"
+        "Information Technology",
+        "Automobiles"
       ]
     },
     {
@@ -300,28 +325,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Information Technology"
-      ]
-    },
-    {
-      "title": "Epiq Capital to begin raising its third fund later this year",
-      "summary": "The growth investor, which has backed Lenskart and Zepto, has deployed two-thirds of its $225 million second fund and sees opportunities in AI and deep tech.",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/epiq-capital-rishi-navani-chinmay-katdare-indian-startups-venture-capital-growth-equity-lenskart-zepto-giva-ai-11798771730059.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Cocoa prices fall, but craft chocolate stays premium",
-      "summary": "Rather than pass on cost savings to consumers, brands are betting on gifting, distinctive flavours and quick-commerce sales to drive growth",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/news/cocoa-prices-fall-but-craft-chocolate-stays-premium-11798710228179.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Consumer Services"
       ]
     },
     {
