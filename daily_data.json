@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "01 Jan 2027, 05:54 PM IST",
+  "updated_at_ist": "01 Jan 2027, 07:23 PM IST",
   "market_total_listed": 5734,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,29 @@
   },
   "news": [
     {
+      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "summary": "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment. The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday\u2019s 7.3040% close. Brent gained 3.8% to $",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+      "sentiment": "Watch",
+      "sectors": [
+        "Information Technology",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+      "summary": "Five BSE 200 stocks, including Eternal, Eicher Motors and Meesho, hit fresh 52-week lows. Eternal led the decline, falling over 11% in the past month.",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
+      "sentiment": "Caution",
+      "sectors": [
+        "Information Technology"
+      ]
+    },
+    {
       "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
       "summary": "The rupee ended Friday at 93.55 per dollar, pressured by rising oil prices and a stronger US dollar. Trading was thin in the first session of 2027 as investors weighed Iran-related risks and Federal Reserve rate expectations. Oil jumped 7% ",
       "source": "Economic Times Markets",
@@ -167,26 +190,26 @@
       ]
     },
     {
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
-      "summary": "Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utili",
-      "source": "Economic Times Markets",
+      "title": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+      "summary": "Indian equities enter 2027 with domestic growth, infrastructure spending and corporate earnings offering support, while global rates, oil prices, currency swings and geopolitical risks could drive volatility.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Power",
-        "Information Technology"
+        "Capital Goods",
+        "Construction"
       ]
     },
     {
-      "title": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
-      "summary": "US earnings rose an estimated 34% in 2026, yet the S&amp;P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-",
-      "source": "Economic Times Markets",
+      "title": "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
+      "summary": "Indian equities fell for a third straight week as West Asia tensions pushed crude oil above $90 a barrel, offsetting renewed foreign investor buying. Auto stocks led gains, while capital goods lagged.&amp;nbsp;",
+      "source": "Livemint Markets",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
       "sentiment": "Bullish",
       "sectors": [
-        "Information Technology"
+        "Automobiles"
       ]
     },
     {
@@ -237,25 +260,13 @@
       ]
     },
     {
-      "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
-      "summary": "Elara Capital has maintained a positive outlook on the hotel industry over the next 12 to 15 months, and assigned buy rating on Indian Hotels Company, ITC Hotels, Leela Palaces, Lemon Tree Hotels, Juniper Hotels and Samhi Hotels.",
-      "source": "Livemint Markets",
+      "title": "Who is Jay Chaudhry? IIT graduate who built Zscaler, $43.9 billion cybersecurity empire",
+      "summary": "Jay Chaudhry's Zscaler was acquired by CrowdStrike for $43.9 billion. Chaudhry continue to lead his company after joining CrowdStrike\u2019s board.",
+      "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/people/who-is-jay-chaudhry-iit-graduate-who-built-zscaler-43-9-billion-cybersecurity-empire-11798805360901.html",
+      "sentiment": "Watch",
       "sectors": [
-        "FMCG"
-      ]
-    },
-    {
-      "title": "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details",
-      "summary": "Sai Silks (Kalamandir) shares surged nearly 18.9% intraday after the retailer reported third-quarter turnover of  \u20b9586 crore, up 42% year over year. Nine-month turnover rose 13% to  \u20b91,395 crore, and the company opened three stores during t",
-      "source": "Livemint Markets",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Financial Services",
         "Information Technology"
       ]
     },
@@ -317,17 +328,6 @@
       ]
     },
     {
-      "title": "Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees",
-      "summary": "Legal expert HP Ranina said the Charity Commissioner had given the trust until January 15 to fill three vacancies arising from the retirements of Mehli Mistry, Darius Khambata and Venu Srinivasan.",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/news/tata-trusts-deadlock-mumbai-charity-commissioner-sets-january-15-deadline-to-appoint-three-trustees-11798775861638.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "summary": "<img src=\"https://www.moneycontrol.com/news_image_files/2024/200x200/v/volatile_market1_200.jpg\" alt=\"Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher\" title=\"Taking Stock: Market fails to hold on to day#39;s ",
       "source": "Moneycontrol Markets",
@@ -360,8 +360,8 @@
     },
     {
       "name": "SENSEX",
-      "val": "82,154.55",
-      "chg": -0.12
+      "val": "82,228.83",
+      "chg": -0.02
     },
     {
       "name": "BANK NIFTY",
