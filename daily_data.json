@@ -1,5 +1,5 @@
 {
-  "updated_at_ist": "01 Jan 2027, 07:23 PM IST",
+  "updated_at_ist": "01 Jan 2027, 09:02 PM IST",
   "market_total_listed": 5734,
   "my_holdings": [],
   "prices": {
@@ -121,6 +121,40 @@
   },
   "news": [
     {
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "summary": "Sebi approved IPO plans for Royal Chain and Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore through an offer for sale, using proceeds to repay debt. Shreejikrupa p",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services",
+        "Construction"
+      ]
+    },
+    {
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+      "summary": "Wall Street's major indices posted a fourth straight year of gains in 2026, but ended the year on a weak note after a volatile final quarter.",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+      "summary": "Global markets delivered mixed returns in 2026, with Taiwan, South Korea and Japan leading gains while Indian, Chinese and Hong Kong indices declined. Here's how 14 indices performed.",
+      "source": "Economic Times Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+      "sentiment": "Bullish",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "title": "US Treasury selloff drags India bonds to 2-month low",
       "summary": "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment. The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday\u2019s 7.3040% close. Brent gained 3.8% to $",
       "source": "Economic Times Markets",
@@ -156,37 +190,27 @@
       ]
     },
     {
-      "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
-      "summary": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competition weighed on sentiment. With historical ",
-      "source": "Economic Times Markets",
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise  \u20b91,500 cr; key details of both issues",
+      "summary": "SEBI has issued observations allowing jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project to proceed with IPOs worth a combined  \u20b91,500 crore. Their shares are proposed to list on the BSE and NSE.",
+      "source": "Livemint Markets",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
-      "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yieldin",
-      "source": "Economic Times Markets",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Financial Services"
-      ]
-    },
-    {
-      "title": "Why are Anthropic shares falling? 10 things investors need to know",
-      "summary": "Anthropic shares slide amid cybersecurity concerns, intensifying AI competition, SpaceX-Grok controversy and valuation worries, as investors reassess artificial intelligence investment returns, technology risks and growth prospects.",
-      "source": "Economic Times Markets",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
       "sentiment": "Watch",
       "sectors": [
-        "Information Technology"
+        "Construction",
+        "Consumer Services"
+      ]
+    },
+    {
+      "title": "IRCON International shares to be in focus as JV bags  \u20b9920 crore Gujarat Metro order; stock down 71% from peak",
+      "summary": "IRCON shares drew attention after its 51%-owned joint venture with Patel Infra Engineering secured a  \u20b9919.62 crore Ahmedabad Metro construction contract. The stock has fallen nearly 70% from its July 2024 peak amid sector-wide concerns ove",
+      "source": "Livemint Markets",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Construction"
       ]
     },
     {
@@ -237,31 +261,43 @@
       ]
     },
     {
-      "title": "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
-      "summary": "Several companies sharply increased dividend payouts in 2026 compared with 2025. Chennai Petroleum Corporation led with a 1,640% rise to  \u20b987 per share, followed by Indo Borax &amp;amp; Chemicals at 900%",
-      "source": "Livemint Markets",
+      "title": "Deepinder Goyal\u2019s LAT Aerospace tests \u2018blown wing\u2019 aircraft that takes off in under 10 metres",
+      "summary": "Cutting down runway requirements is central to LAT\u2019s plan to launch regional flights to underserved towns from short airstrips, and the startup is already preparing to test fully autonomous flights next.",
+      "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html",
-      "sentiment": "Bullish",
+      "url": "https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html",
+      "sentiment": "Watch",
+      "sectors": [
+        "Capital Goods",
+        "Automobiles"
+      ]
+    },
+    {
+      "title": "Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus",
+      "summary": "Sajin Mangalathu was previously with companies including GE Consumer and Industrial, Hero FinCorp and more. He has joined the company in the new year.",
+      "source": "Livemint Companies",
+      "date": "Fri, 01 Jan 2027",
+      "url": "https://www.livemint.com/companies/people/who-is-sajin-mangalathu-air-indias-new-chief-digital-and-technology-officer-iit-madras-iim-bangalore-alumnus-11798809226026.html",
+      "sentiment": "Watch",
       "sectors": [
         "Information Technology",
         "Automobiles"
       ]
     },
     {
-      "title": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
-      "summary": "Indian stock market in New Year 2027: On the first trading session of January 2027, the Nifty 50 index ended in red, triggering a debate whether key index will break January jinx or finish lower for the ninth straight year",
-      "source": "Livemint Markets",
+      "title": "Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal",
+      "summary": "LAT Aerospace is an Indian aviation and aerospace startup co-founded by Deepinder Goyal and Surobhi Das in 2025.",
+      "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+      "url": "https://www.livemint.com/companies/people/who-is-surobhi-das-iim-graduate-and-former-zomato-employee-building-aircraft-with-deepinder-goyal-11798810140091.html",
       "sentiment": "Watch",
       "sectors": [
-        "Financial Services"
+        "Capital Goods"
       ]
     },
     {
-      "title": "Who is Jay Chaudhry? IIT graduate who built Zscaler, $43.9 billion cybersecurity empire",
-      "summary": "Jay Chaudhry's Zscaler was acquired by CrowdStrike for $43.9 billion. Chaudhry continue to lead his company after joining CrowdStrike\u2019s board.",
+      "title": "Who is Jay Chaudhry? The IIT graduate who built Zscaler, a $43.9 billion cybersecurity empire",
+      "summary": "Jay Chaudhry's Zscaler was acquired by CrowdStrike for $43.9 billion. Chaudhry continues to lead his company after joining CrowdStrike\u2019s board.",
       "source": "Livemint Companies",
       "date": "Fri, 01 Jan 2027",
       "url": "https://www.livemint.com/companies/people/who-is-jay-chaudhry-iit-graduate-who-built-zscaler-43-9-billion-cybersecurity-empire-11798805360901.html",
@@ -290,40 +326,6 @@
       "sentiment": "Watch",
       "sectors": [
         "Information Technology",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
-      "summary": "Tejas Networks signed an approximately $77 million international agreement to supply 4G base station equipment, software and services over three financial years starting FY28.&amp;nbsp;",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html",
-      "sentiment": "Watch",
-      "sectors": [
-        "Information Technology"
-      ]
-    },
-    {
-      "title": "'Setbacks charge very high fees': Anand Mahindra praises Minus Zero founder's candid account of shutting down startup",
-      "summary": "Mahindra Group Chairman Anand Mahindra l said on X, \u201cMost founders write their best narrative when they're raising money. @GagandeepReehal wrote his while winding his company down.\u201d",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/people/setbacks-charge-very-high-fees-anand-mahindra-praises-minus-zero-founders-candid-account-of-shutting-down-startup-11798780686871.html",
-      "sentiment": "Bullish",
-      "sectors": [
-        "Capital Goods",
-        "Automobiles"
-      ]
-    },
-    {
-      "title": "Zepto raises  \u20b9444 crore from existing backers in pre-IPO round, listing remains elusive",
-      "summary": "Glade Brook led the placement, which also saw participation from Goodwater Capital, Avra Fund and other existing investors. Zepto has no immediate plans to revive its IPO.",
-      "source": "Livemint Companies",
-      "date": "Fri, 01 Jan 2027",
-      "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
-      "sentiment": "Watch",
-      "sectors": [
         "Automobiles"
       ]
     },
